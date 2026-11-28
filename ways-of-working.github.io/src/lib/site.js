@@ -6,6 +6,5 @@ export const REPOSITORY = 'https://github.com/ways-of-working/ways-of-working';
 export const SOURCE_URL = `${REPOSITORY}/blob/main`;
 export const DEFAULT_THEME = 'light';
 export const DEFAULT_TEXT_SIZE = 'normal';
-export const LOCALE = 'en';
 /** localStorage keys; app.html reads the theme and text-size ones before first paint. */
 export const STORAGE = { theme: 'wow-theme', textSize: 'wow-text-size', locale: 'wow-locale' };

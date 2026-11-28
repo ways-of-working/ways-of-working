@@ -10,7 +10,7 @@
 
 # Ways Of Working
 
-<img src="README.png" alt="Ways Of Working" style="width: 100%;"/>
+<img src="../../README.png" alt="Ways Of Working" style="width: 100%;"/>
 
 Ways Of Working (WOW) describes how people work, especially together in teams.
 
@@ -18,7 +18,7 @@ You and your teammates can use this page to help your Ways Of Working. There are
 
 WOW can use principles, values, whys, tenets, ground rules, aspirations, norms, aspirations, working agreements, culture, and more.
 
-[Glossary](doc/glossary/)
+[Glossary](glossary/)
 
 ## Success looks like
 
@@ -34,8 +34,8 @@ Are your ways of working alertable? Example: do all your teammates all know quic
 
 Overviews:
 
-- [Team Norms, Working Agreements, and Simple Rules - by Esther Derby](doc/team-norms-by-esther-derby/)
-- [Working Agreements - by Jane Haskell](doc/working-agreements-by-jane-haskell/)
+- [Team Norms, Working Agreements, and Simple Rules - by Esther Derby](team-norms-by-esther-derby/)
+- [Working Agreements - by Jane Haskell](working-agreements-by-jane-haskell/)
 
 Supporting repositories:
 
@@ -44,32 +44,32 @@ Supporting repositories:
 
 Supporting files:
 
-- [Adult Principles - by John Perry Barlow](doc/adult-principles-by-john-perry-barlow/)
-- [Principles - by Nabeel S. Qureshi](doc/principles-by-nabeel-s-qureshi/)
-- [Ground rules at Tesla - by Elon Musk](doc/ground-rules-at-tesla-by-elon-musk/)
-- [Ground Rules - by Tree Bressen](doc/ground-rules-by-tree-bressen/)
-- [Ground rules for effective meetings - by Get The Picture](doc/ground-rules-for-effective-meetings-by-get-the-picture/)
-- [High-velocity decision making - by Amazon](doc/high-velocity-decision-making-by-amazon/)
-- [How to send progress updates - by Slava Akhmechet](how-to-send-progress-updates-by-slava-akhmechet)
-- [How we structure our work and teams at Basecamp](doc/how-we-structure-our-work-and-teams-at-basecamp/)
-- [People are package deals - by Steve Jobs](doc/people-are-package-deals-by-steve-jobs-and-terrible-software/)
-- [Project management practices - by Hacker News participants](doc/project-management-practices-by-hackernews/)
-- [Rules of the Road - by Jerry Perenchio](doc/rules-of-the-road-by-jerry-perenchio/)
-- [Scaled Agile Framework (SAFe)](doc/scaled-agile-framework-safe/)
-- [Software Engineering at Google](doc/software-engineering-at-google/)
-- [Software working advice - by Cyranix](doc/software-working-advice-by-cyranix/)
-- [Team working agreements example by giffconstable](doc/team-working-agreement-example-by-giffconstable/)
-- [The 7 Habits of Highly Effective People](doc/the-7-habits-of-highly-effective-people/)
-- [The Core Protocols - by McCarthy](doc/the-core-protocols-by-mccarthy/)
-- [The Five Keys to a Successful Google Team](doc/the-five-keys-to-a-successful-google-team/)
-- [The Pragmatic Open Source Contributor](doc/the-pragmatic-open-source-contributor/)
-- [The unwritten laws of engineering at Stedi](doc/the-unwritten-laws-of-engineering-at-stedi/)
-- [Engineering management checklist - by Patrick Newman](doc/engineering-management-checklist-by-patrick-newman/)
-- [Strategies to improve workplace communication - by Calm Business](doc/strategies-to-improve-workplace-communication-by-calm-business/)
-- [Onboarding and induction checklist - by employmenthero](doc/onboarding-and-induction-checklist-by-employme/)
-- [Our Values - What it Means to Work at ZOE](doc/our-values-what-it-means-to-work-at-zoe/)
-- [101 Additional Advices - by Kevin Kelly](doc/101-additional-advices-by-kevin-kelly/)
-- [Agenda for a day of sessions](doc/agenda-for-a-day-of-sessions/)
+- [Adult Principles - by John Perry Barlow](adult-principles-by-john-perry-barlow/)
+- [Principles - by Nabeel S. Qureshi](principles-by-nabeel-s-qureshi/)
+- [Ground rules at Tesla - by Elon Musk](ground-rules-at-tesla-by-elon-musk/)
+- [Ground Rules - by Tree Bressen](ground-rules-by-tree-bressen/)
+- [Ground rules for effective meetings - by Get The Picture](ground-rules-for-effective-meetings-by-get-the-picture/)
+- [High-velocity decision making - by Amazon](high-velocity-decision-making-by-amazon/)
+- [How to send progress updates - by Slava Akhmechet](how-to-send-progress-updates-by-slava-akhmechet/)
+- [How we structure our work and teams at Basecamp](how-we-structure-our-work-and-teams-at-basecamp/)
+- [People are package deals - by Steve Jobs](people-are-package-deals-by-steve-jobs-and-terrible-software/)
+- [Project management practices - by Hacker News participants](project-management-practices-by-hackernews/)
+- [Rules of the Road - by Jerry Perenchio](rules-of-the-road-by-jerry-perenchio/)
+- [Scaled Agile Framework (SAFe)](scaled-agile-framework-safe/)
+- [Software Engineering at Google](software-engineering-at-google/)
+- [Software working advice - by Cyranix](software-working-advice-by-cyranix/)
+- [Team working agreements example by giffconstable](team-working-agreement-example-by-giffconstable/)
+- [The 7 Habits of Highly Effective People](the-7-habits-of-highly-effective-people/)
+- [The Core Protocols - by McCarthy](the-core-protocols-by-mccarthy/)
+- [The Five Keys to a Successful Google Team](the-five-keys-to-a-successful-google-team/)
+- [The Pragmatic Open Source Contributor](the-pragmatic-open-source-contributor/)
+- [The unwritten laws of engineering at Stedi](the-unwritten-laws-of-engineering-at-stedi/)
+- [Engineering management checklist - by Patrick Newman](engineering-management-checklist-by-patrick-newman/)
+- [Strategies to improve workplace communication - by Calm Business](strategies-to-improve-workplace-communication-by-calm-business/)
+- [Onboarding and induction checklist - by employmenthero](onboarding-and-induction-checklist-by-employme/)
+- [Our Values - What it Means to Work at ZOE](our-values-what-it-means-to-work-at-zoe/)
+- [101 Additional Advices - by Kevin Kelly](101-additional-advices-by-kevin-kelly/)
+- [Agenda for a day of sessions](agenda-for-a-day-of-sessions/)
 
 ## Ideas
 
@@ -79,7 +79,7 @@ Be creative. Be constructive. Be collaborative.
 
 Be prepared. Be present. Be productive.
 
-[More…](doc/goodness/)
+[More…](goodness/)
 
 ### For focus
 
@@ -96,7 +96,7 @@ Focus yourself and your team with practices such as
 [SMART](https://github.com/joelparkerhenderson/smart-criteria),
 etc.
 
-[More…](doc/focus/)
+[More…](focus/)
 
 ### For respect
 
@@ -104,7 +104,7 @@ Debate the issue, not the person.
 
 Test assumptions and inferences.
 
-[More…](doc/respect/)
+[More…](respect/)
 
 ### For collaboration
 
@@ -112,7 +112,7 @@ View the issue as “we” not “me”.
 
 Create more understanding, and less conflict.
 
-[More…](doc/collaborators/)
+[More…](collaborators/)
 
 ### For discussions
 
@@ -120,7 +120,7 @@ Encourage everyone to participate fully.
 
 Listen actively and attentively.
 
-[More…](doc/discussions/)
+[More…](discussions/)
 
 ### For mutual participation
 
@@ -128,7 +128,7 @@ Emphasize mutual respect.
 
 Emphasize mutual purpose.
 
-[More…](doc/mutual/)
+[More…](mutual/)
 
 ### For team success
 
@@ -136,7 +136,7 @@ Psychological safety: Can we take risks on this team while feeling secure?
 
 Impact of work: Do we fundamentally know that the work we’re doing matters?
 
-[More…](doc/the-five-keys-to-a-successful-google-team/)
+[More…](the-five-keys-to-a-successful-google-team/)
 
 ### For communications
 
@@ -144,7 +144,7 @@ Communications are radiated when events happen, so teammates can be in the loop.
 
 Communications use relevant channels, such as chat, or email, or video, or wiki.
 
-[More…](doc/communications/)
+[More…](communications/)
 
 ### For messaging
 
@@ -152,7 +152,7 @@ Minimize first messages that are vague, such as "Hi" or "Have a minute?". Instea
 
 Prefer using topic channels over direct messaging, because topic channels can help more people, in more ways, over more timelines.
 
-[More…](doc/chat/)
+[More…](chat/)
 
 ### For feedback
 
@@ -160,7 +160,7 @@ Ask for feedback often. Give positive feedback often.
 
 Formal feedback works best when its SMART: Specific, Measurable, Actionable, Relatable, Timely.
 
-[More…](doc/feedback/)
+[More…](feedback/)
 
 ### For reflection
 
@@ -168,7 +168,7 @@ Ask simple questions. Example: "What's one thing that went really well, and one 
 
 Reflection works best when it motivates "What did you learn?" and how to encourage growth going forward.
 
-[More…](doc/reflection/)
+[More…](reflection/)
 
 ### For meetings and briefings
 
@@ -176,7 +176,7 @@ Set the stage. Example: "The purpose of this meeting is X because Y".
 
 Aim the outcome. Example "At the end of this meeting we want X because Y".
 
-[More…](doc/meetings/)
+[More…](meetings/)
 
 ### For asynchronous and remote
 
@@ -184,15 +184,15 @@ Structure work and communications for parallel work streams, so people can work 
 
 When a blocker happens, then work hard to unblock it.
 
-[More…](doc/asynchronous/)
+[More…](asynchronous/)
 
 ### For schedules and calendars
 
-Emphasize time for focus and deep work. Example: use the strengths of "[maker's schedule, manager's schedule](doc/makers-schedule-managers-schedule-by-paul-graham/)".
+Emphasize time for focus and deep work. Example: use the strengths of "[maker's schedule, manager's schedule](makers-schedule-managers-schedule-by-paul-graham/)".
 
 Verify all stakeholders know the expectations for availability, attendance, RSVP, and the like.
 
-[More…](doc/schedules/)
+[More…](schedules/)
 
 ### For hand signs and visual communication
 
@@ -200,7 +200,7 @@ For votes: thumb up means yes; thumb down means no; thumb sideways means maybe. 
 
 For clarification: anyone at any time can ask for clarification, by making the one-hand sign "C". Everyone pauses. The speaker takes charge. The speaker and the asker discuss.
 
-[More…](doc/signing/)
+[More…](signing/)
 
 ### For team bonding
 
@@ -208,7 +208,7 @@ Team bonding is good and valuable because it improves communication, trust, and 
 
 Respect people's differences if people can't come.
 
-[More…](doc/bonding/)
+[More…](bonding/)
 
 ### For orientation
 
@@ -216,7 +216,7 @@ We use a "people" document. It lists our names, contact information, roles, resp
 
 We use a "projects" document. It lists our projects, their purposes and progress, like startup pitch deck.
 
-[More…](doc/orientation/)
+[More…](orientation/)
 
 ### For credentials
 
@@ -224,7 +224,7 @@ Each teammate knows how to manage their credentials securely, such as by using a
 
 Each teammate fire-drills reporting their credentials as lost, or stolen, or otherwise at risk.
 
-[More…](doc/credentials/)
+[More…](credentials/)
 
 ### For shared spaces
 
@@ -232,7 +232,7 @@ Post relevant information prominently, such as phone numbers, wifi codes, room r
 
 If you use confidential information in the shared space, then you must ensure the information stays confidential.
 
-[More…](doc/shared-spaces/)
+[More…](shared-spaces/)
 
 ### For emailing
 
@@ -240,7 +240,7 @@ If you need the reader to be fast, then write "URGENT".
 
 If you need the reader to do something, then write "ACTION".
 
-[More…](doc/email/)
+[More…](email/)
 
 ### For safety
 
@@ -248,4 +248,4 @@ When there's an issue, then we have a way to triage it, handle it, learn from it
 
 When we have dangerous setups, we use lockout/tagout.
 
-[More…](doc/safety/)
+[More…](safety/)

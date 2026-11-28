@@ -1,11 +1,26 @@
-// Client-side search over static/search.json (see scripts/generate-search-index.mjs).
+// Client-side search over one locale's index, static/search/<code>.json
+// (see scripts/generate-search-index.mjs).
+import { toTag } from './locales.js';
 
 /** @param {string} s */
-const normalize = (s) => s.normalize('NFKC').toLocaleLowerCase('en');
+const normalize = (s) => s.normalize('NFKC').toLocaleLowerCase();
 
-/** Word tokens of `text`. @param {string} text @returns {string[]} */
-export function tokenize(text) {
-	return normalize(text).split(/[^\p{L}\p{M}\p{N}]+/u).filter(Boolean);
+/**
+ * Word tokens of `text`; Intl.Segmenter handles languages written without spaces.
+ * @param {string} text @param {string} [code] locale code @returns {string[]}
+ */
+export function tokenize(text, code = 'en-us') {
+	const norm = normalize(text);
+	if (typeof Intl !== 'undefined' && Intl.Segmenter) {
+		let segmenter;
+		try {
+			segmenter = new Intl.Segmenter(toTag(code), { granularity: 'word' });
+		} catch {
+			segmenter = new Intl.Segmenter('en', { granularity: 'word' });
+		}
+		return [...segmenter.segment(norm)].filter((s) => s.isWordLike).map((s) => s.segment);
+	}
+	return norm.split(/[^\p{L}\p{M}\p{N}]+/u).filter(Boolean);
 }
 
 /** Decode the part of location.search after "?"; never throws. @param {string} search */
@@ -29,16 +44,16 @@ function tokenMatches(q, tokens) {
 /**
  * Records matching every query token, best first: a title match scores 100,
  * a heading match 10, a body match 1.
- * @param {{records: SearchRecord[]}} index @param {string} query
+ * @param {{records: SearchRecord[]}} index @param {string} query @param {string} [code] locale code
  */
-export function search(index, query) {
-	const queryTokens = tokenize(query);
+export function search(index, query, code = 'en-us') {
+	const queryTokens = tokenize(query, code);
 	if (queryTokens.length === 0) return [];
 	const results = [];
 	for (const record of index.records) {
-		const title = tokenize(record.title);
-		const headings = tokenize(record.headings.join(' '));
-		const body = tokenize(record.text);
+		const title = tokenize(record.title, code);
+		const headings = tokenize(record.headings.join(' '), code);
+		const body = tokenize(record.text, code);
 		let score = 0;
 		let all = true;
 		for (const q of queryTokens) {
@@ -52,7 +67,7 @@ export function search(index, query) {
 		}
 		if (all) results.push({ record, score });
 	}
-	results.sort((a, b) => b.score - a.score || a.record.title.localeCompare(b.record.title, 'en'));
+	results.sort((a, b) => b.score - a.score || a.record.title.localeCompare(b.record.title, toTag(code)));
 	return results.map((r) => ({ ...r.record, score: r.score, snippet: snippet(r.record.text, queryTokens) }));
 }
 

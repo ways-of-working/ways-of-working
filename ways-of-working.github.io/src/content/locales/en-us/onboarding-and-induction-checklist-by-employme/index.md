@@ -16,11 +16,11 @@ This onboarding checklist helps when you have new employees starting in your bus
 
 - [ ] Communicate to your team(s) their start date
 
-- [ ] Assign a buddy or mentor in your organisation the new hire can rely on to show them the ropes and answer their questions
+- [ ] Assign a buddy or mentor in your organization the new hire can rely on to show them the ropes and answer their questions
 
 - [ ] Send a welcome email introducing the new starter to the team prior to their start date
 
-- [ ] Organise a personalised welcome pack with snacks, company merchandise, employee benefits and documents to give to your new starter on their first day or send via courier for remote workers
+- [ ] Organize a personalized welcome pack with snacks, company merchandise, employee benefits and documents to give to your new starter on their first day or send via courier for remote workers
 
 **Work Space**:
 

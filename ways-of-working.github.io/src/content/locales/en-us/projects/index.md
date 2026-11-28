@@ -40,7 +40,7 @@ Never ignore anything-- such as bugs that “solve themselves”.
 
 No story creep.
 
-We don't say “no” to story ideas. We say yes, add it on the backlog, and we will prioritise it later.”
+We don't say “no” to story ideas. We say yes, add it on the backlog, and we will prioritize it later.”
 
 We show what we have done to the business people who are impacted, not just our product owner (when appropriate).
 

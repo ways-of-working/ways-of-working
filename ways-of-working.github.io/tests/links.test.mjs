@@ -2,44 +2,60 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { resolveLink } from '../src/lib/links.js';
 import { queryFromSearch, search } from '../src/lib/search.js';
+import { localeLabel, pathForLocale, routeForLanguages, toTag } from '../src/lib/locales.js';
 
-const slugs = new Set(['chat', 'mutual', 'makers-schedule-managers-schedule-by-paul-graham', 'glossary']);
+const slugs = { 'en-us': new Set(['chat', 'mutual', 'makers-schedule-managers-schedule-by-paul-graham', 'glossary']), 'es-001': new Set(['charla']) };
 const SRC = 'https://github.com/ways-of-working/ways-of-working/blob/main';
-const r = (href, from) => resolveLink(href, from, slugs, SRC);
+const ASSETS = new Set(['README.png']);
+/** @param {string} href @param {string} from */
+const r = (href, from) => resolveLink(href, from, slugs, SRC, ASSETS);
 
-test('README links to doc directories', () => {
-	assert.equal(r('doc/glossary/', 'README.md'), '/doc/glossary/');
-	assert.equal(r('doc/chat', 'README.md'), '/doc/chat/');
-	assert.equal(r('doc/chat/index.md#top', 'README.md'), '/doc/chat/#top');
+test('locale home links to its topics', () => {
+	assert.equal(r('glossary/', 'locales/en-us/index.md'), '/en-us/glossary/');
+	assert.equal(r('chat', 'locales/en-us/index.md'), '/en-us/chat/');
+	assert.equal(r('chat/index.md#top', 'locales/en-us/index.md'), '/en-us/chat/#top');
+	assert.equal(r('charla/', 'locales/es-001/index.md'), '/es-001/charla/');
 });
 
-test('README link missing the doc/ prefix', () => {
-	assert.equal(r('chat', 'README.md'), '/doc/chat/');
+test('links between topics', () => {
+	assert.equal(r('../chat', 'locales/en-us/mutual/index.md'), '/en-us/chat/');
+	assert.equal(r('../mutual/index.md', 'locales/en-us/chat/index.md'), '/en-us/mutual/');
+	assert.equal(r('../makers-schedule-managers-schedule-by-paul-graham.md', 'locales/en-us/chat/index.md'), '/en-us/makers-schedule-managers-schedule-by-paul-graham/');
+	assert.equal(r('../index.md', 'locales/en-us/chat/index.md'), '/en-us/');
+	assert.equal(r('../../es-001/charla/', 'locales/en-us/chat/index.md'), '/es-001/charla/');
 });
 
-test('links between doc pages', () => {
-	assert.equal(r('../chat', 'doc/mutual/index.md'), '/doc/chat/');
-	assert.equal(r('../mutual/index.md', 'doc/chat/index.md'), '/doc/mutual/');
-	assert.equal(r('../makers-schedule-managers-schedule-by-paul-graham.md', 'doc/chat/index.md'), '/doc/makers-schedule-managers-schedule-by-paul-graham/');
-	assert.equal(r('../../README.md', 'doc/chat/index.md'), '/');
+test('repository root and old layout', () => {
+	assert.equal(r('../../../README.md', 'locales/en-us/chat/index.md'), '/en-us/');
+	assert.equal(r('../../../doc/chat/', 'locales/en-us/mutual/index.md'), '/en-us/chat/');
+	assert.equal(r('../../README.png', 'locales/en-us/index.md'), '/README.png');
 });
 
 test('absolute links and anchors are unchanged', () => {
-	assert.equal(r('https://example.com/x', 'README.md'), 'https://example.com/x');
-	assert.equal(r('#ideas', 'README.md'), '#ideas');
-	assert.equal(r('mailto:a@example.com', 'README.md'), 'mailto:a@example.com');
+	assert.equal(r('https://example.com/x', 'locales/en-us/index.md'), 'https://example.com/x');
+	assert.equal(r('#ideas', 'locales/en-us/index.md'), '#ideas');
+	assert.equal(r('mailto:a@example.com', 'locales/en-us/index.md'), 'mailto:a@example.com');
 });
 
 test('unpublished files link to the repository', () => {
-	assert.equal(r('README.png', 'README.md'), `${SRC}/README.png`);
-	assert.equal(r('../nope/', 'doc/chat/index.md'), `${SRC}/doc/nope/`);
+	assert.equal(r('../nope/', 'locales/en-us/chat/index.md'), `${SRC}/locales/en-us/nope/`);
+});
+
+test('locales', () => {
+	assert.equal(toTag('en-us'), 'en-US');
+	assert.equal(toTag('en-gb-oxendict'), 'en-GB-oxendict');
+	assert.equal(localeLabel('en-us'), 'English - United States');
+	assert.equal(routeForLanguages(['fr-FR', 'en-GB']), 'en-us');
+	assert.equal(routeForLanguages(['en-US']), 'en-us');
+	assert.equal(pathForLocale('/en-us/chat/', 'en-us'), '/en-us/chat/');
+	assert.equal(pathForLocale('/', 'en-us'), '/en-us/');
 });
 
 test('search', () => {
 	const index = {
 		records: [
-			{ id: 'a', title: 'Meetings', url: '/doc/meetings/', headings: ['Agenda'], text: 'Set the stage.' },
-			{ id: 'b', title: 'Chat', url: '/doc/chat/', headings: [], text: 'Prefer topic channels to meetings.' }
+			{ id: 'a', title: 'Meetings', url: '/en-us/meetings/', headings: ['Agenda'], text: 'Set the stage.' },
+			{ id: 'b', title: 'Chat', url: '/en-us/chat/', headings: [], text: 'Prefer topic channels to meetings.' }
 		]
 	};
 	assert.deepEqual(search(index, 'meetings').map((x) => x.id), ['a', 'b']);

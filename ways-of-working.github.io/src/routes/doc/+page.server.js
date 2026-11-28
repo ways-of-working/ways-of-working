@@ -1,5 +1,3 @@
-import { docs } from '#lib/server/content.js';
+import { DEFAULT_LOCALE } from '#lib/locales.js';
 
-export function load() {
-	return { docs };
-}
+export const load = () => ({ to: `/${DEFAULT_LOCALE}/` });

@@ -9,8 +9,11 @@ Guidance for coding agents working on this website.
   (`src/lib/data/themes.js`, `sortThemes: false`); stylesheets copied from `@lilydesignsystem/themes`
   by `scripts/copy-themes.mjs`. No custom themes.
   Text sizes: `DEFAULT_SIZES`. Share: copy link, email, LinkedIn, Reddit, Bluesky, Mastodon (mastodonshare.com).
-- Content is the parent repository's Markdown, copied into `src/content/` by `pnpm run content`.
-  Never edit `src/content/` by hand: edit `../README.md` or `../doc/<slug>/index.md` and re-sync.
+- Content is the parent repository's `locales/<code>/` Markdown, copied into `src/content/locales/`
+  (and peer ids into `src/lib/locale-pages.json`) by `pnpm run content`. Never edit those by hand:
+  edit `../locales/<code>/…` and re-sync. Locale rules: `../spec/locale/index.md`.
+- Locales: slugs differ per locale (match with `[^/]+`, never `\w`); switch pages by peer id; all UI
+  text via `ui(code)` in `src/lib/i18n.js`, never hard-coded in `.svelte` templates.
 - Before finishing: `pnpm test && pnpm run check && pnpm run build && pnpm run verify`, and
   `pnpm run a11y` for any visual change.
 - Spelling and style follow the parent repository.

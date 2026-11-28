@@ -1,26 +1,16 @@
 <script>
-	import { page } from '$app/state';
-	import { SITE_TITLE } from '#lib/site.js';
-	import { queryFromSearch } from '#lib/search.js';
-	import SearchResults from '#lib/components/SearchResults.svelte';
+	import { onMount } from 'svelte';
 
-	// The search picker navigates to /search/?<query>. location.search exists
-	// only in the browser, so the prerendered page shows the empty state.
-	let query = $state('');
-	$effect(() => {
-		query = queryFromSearch(page.url.search);
-	});
+	// Moved: this URL is from before the site had locales.
+	let { data } = $props();
+	onMount(() => location.replace(data.to + location.search));
 </script>
 
 <svelte:head>
-	<title>{query ? `${query} · Search` : 'Search'} · {SITE_TITLE}</title>
+	<title>Moved</title>
 	<meta name="robots" content="noindex" />
+	<noscript><meta http-equiv="refresh" content="0; url={data.to}" /></noscript>
+	<link rel="canonical" href="https://ways-of-working.github.io{data.to}" />
 </svelte:head>
 
-<div class="intro">
-	<h1>{query ? `Search: ${query}` : 'Search'}</h1>
-	{#if !query}
-		<p>Use the search button in the header, or browse the <a href="/doc/">list of articles</a>.</p>
-	{/if}
-</div>
-<SearchResults {query} />
+<p>This page has moved to <a href={data.to}>{data.to}</a>.</p>

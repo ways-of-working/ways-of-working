@@ -1,10 +1,6 @@
-import { error } from '@sveltejs/kit';
-import { docs, loadDoc } from '#lib/server/content.js';
+import { DEFAULT_LOCALE } from '#lib/locales.js';
+import { docsOf } from '#lib/server/content.js';
 
-export const entries = () => docs.map((d) => ({ slug: d.slug }));
+export const entries = () => docsOf(DEFAULT_LOCALE).map((d) => ({ slug: d.slug }));
 
-export function load({ params }) {
-	const doc = loadDoc(params.slug);
-	if (!doc) error(404, 'Page not found');
-	return { doc };
-}
+export const load = ({ params }) => ({ to: `/${DEFAULT_LOCALE}/${params.slug}/` });

@@ -50,7 +50,7 @@ Supporting files:
 - [Ground Rules - by Tree Bressen](locales/en-us/ground-rules-by-tree-bressen/)
 - [Ground rules for effective meetings - by Get The Picture](locales/en-us/ground-rules-for-effective-meetings-by-get-the-picture/)
 - [High-velocity decision making - by Amazon](locales/en-us/high-velocity-decision-making-by-amazon/)
-- [How to send progress updates - by Slava Akhmechet](how-to-send-progress-updates-by-slava-akhmechet)
+- [How to send progress updates - by Slava Akhmechet](locales/en-us/how-to-send-progress-updates-by-slava-akhmechet/)
 - [How we structure our work and teams at Basecamp](locales/en-us/how-we-structure-our-work-and-teams-at-basecamp/)
 - [People are package deals - by Steve Jobs](locales/en-us/people-are-package-deals-by-steve-jobs-and-terrible-software/)
 - [Project management practices - by Hacker News participants](locales/en-us/project-management-practices-by-hackernews/)

@@ -43,7 +43,7 @@ async function audit(page, label, options = AXE) {
 	return result.violations.length;
 }
 
-const PAGES = ['/', '/doc/', '/doc/glossary/', '/doc/meetings/', '/doc/the-core-protocols-by-mccarthy/', '/search/?meetings', '/no-such-page/'];
+const PAGES = ['/en-us/', '/en-us/glossary/', '/en-us/meetings/', '/en-us/the-core-protocols-by-mccarthy/', '/en-us/?meetings', '/no-such-page/'];
 
 let checks = 0;
 for (const width of [1200, 390]) {
@@ -56,11 +56,11 @@ for (const width of [1200, 390]) {
 		checks++;
 	}
 	if (width === 390) {
-		await page.goto(base + '/');
+		await page.goto(base + '/en-us/');
 		await page.waitForTimeout(700);
 		await page.locator('.site-header-controls .search-picker-button').click();
 		await page.waitForTimeout(300);
-		await audit(page, '/ @390px (search open)');
+		await audit(page, '/en-us/ @390px (search open)');
 		checks++;
 	}
 	await page.close();
@@ -72,7 +72,7 @@ for (const theme of themes) {
 	const context = await browser.newContext({ viewport: { width: 1200, height: 900 } });
 	await context.addInitScript((t) => localStorage.setItem('wow-theme', t), theme);
 	const page = await context.newPage();
-	for (const url of ['/', '/doc/meetings/']) {
+	for (const url of ['/en-us/', '/en-us/meetings/']) {
 		await page.goto(base + url);
 		await page.waitForTimeout(400);
 		await audit(page, `theme ${theme} ${url}`, { runOnly: ['color-contrast'] });

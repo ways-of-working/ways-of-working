@@ -1,19 +1,16 @@
 <script>
-	import { SITE_TITLE, SITE_URL, SOURCE_URL } from '#lib/site.js';
+	import { onMount } from 'svelte';
 
+	// Moved: this URL is from before the site had locales.
 	let { data } = $props();
-	const doc = $derived(data.doc);
+	onMount(() => location.replace(data.to));
 </script>
 
 <svelte:head>
-	<title>{doc.title} · {SITE_TITLE}</title>
-	{#if doc.description}<meta name="description" content={doc.description} />{/if}
-	<link rel="canonical" href="{SITE_URL}/doc/{doc.slug}/" />
+	<title>Moved</title>
+	<meta name="robots" content="noindex" />
+	<noscript><meta http-equiv="refresh" content="0; url={data.to}" /></noscript>
+	<link rel="canonical" href="https://ways-of-working.github.io{data.to}" />
 </svelte:head>
 
-<a class="back-link" href="/doc/">&larr; All articles</a>
-<article class="prose">
-	<h1>{doc.title}</h1>
-	{@html doc.html}
-</article>
-<p class="edit-link"><a href="{SOURCE_URL}/{doc.source}">Edit this page on GitHub</a></p>
+<p>This page has moved to <a href={data.to}>{data.to}</a>.</p>

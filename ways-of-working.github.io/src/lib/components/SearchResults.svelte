@@ -1,14 +1,18 @@
 <script lang="ts">
 	import { search, type SearchRecord } from '#lib/search.js';
+	import { fill, ui } from '#lib/i18n.js';
 
-	// Results for `query` from static/search.json, fetched once, in the browser.
-	let { query }: { query: string } = $props();
+	// Results for `query` from this locale's index, static/search/<code>.json,
+	// fetched in the browser. Only this locale's pages can match.
+	let { query, code }: { query: string; code: string } = $props();
 
+	const t = $derived(ui(code));
 	let status = $state<'idle' | 'loading' | 'ready' | 'unavailable'>('idle');
-	let index: { records: SearchRecord[] } | null = null;
+	/** @type {Record<string, {records: SearchRecord[]}>} */
+	const indexes: Record<string, { records: SearchRecord[] }> = {};
 	let results = $state<ReturnType<typeof search>>([]);
 
-	async function run(q: string) {
+	async function run(q: string, locale: string) {
 		results = [];
 		if (!q) {
 			status = 'idle';
@@ -16,33 +20,31 @@
 		}
 		status = 'loading';
 		try {
-			if (!index) {
-				const response = await fetch('/search.json');
+			if (!indexes[locale]) {
+				const response = await fetch(`/search/${locale}.json`);
 				if (!response.ok) throw new Error(String(response.status));
-				index = await response.json();
+				indexes[locale] = await response.json();
 			}
 		} catch {
 			status = 'unavailable';
 			return;
 		}
-		results = search(index!, q);
+		results = search(indexes[locale], q, locale);
 		status = 'ready';
 	}
 
 	$effect(() => {
-		run(query);
+		run(query, code);
 	});
+	const summary = $derived((results.length === 1 ? t.searchResult : t.searchResults).split('{query}'));
 </script>
 
 {#if status === 'loading'}
-	<p aria-live="polite">Searching…</p>
+	<p aria-live="polite">{t.searchLoading}</p>
 {:else if status === 'unavailable'}
-	<p>Search is unavailable right now. Try the <a href="/doc/">list of articles</a>.</p>
+	<p>{t.searchUnavailable} <a href="/{code}/#articles">{t.articlesHeading}</a></p>
 {:else if status === 'ready'}
-	<p aria-live="polite">
-		{results.length}
-		{results.length === 1 ? 'result' : 'results'} for <q>{query}</q>
-	</p>
+	<p aria-live="polite">{fill(summary[0], { count: results.length })}<q>{query}</q>{fill(summary[1] ?? '', { count: results.length })}</p>
 	{#if results.length}
 		<ol class="link-list results">
 			{#each results as result (result.id)}
@@ -53,6 +55,6 @@
 			{/each}
 		</ol>
 	{:else}
-		<p>Try fewer or different words, or browse the <a href="/doc/">list of articles</a>.</p>
+		<p><a href="/{code}/#articles">{t.searchNone}</a></p>
 	{/if}
 {/if}
