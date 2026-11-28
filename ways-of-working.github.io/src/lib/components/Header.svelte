@@ -11,14 +11,14 @@
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import { DEFAULT_TEXT_SIZE, DEFAULT_THEME, REPOSITORY, STORAGE } from '#lib/site.js';
-	import { DEFAULT_LOCALE, LOCALES, isLocale, localeLabel, pathForLocale, TREE } from '#lib/locales.js';
+	import { DEFAULT_LOCALE, LOCALES, isLocale, localeLabel, pathForLocale, topicPath } from '#lib/locales.js';
 	import { ui } from '#lib/i18n.js';
 	import { THEMES } from '#lib/data/themes.js';
 
 	const code = $derived(page.params.locale && isLocale(page.params.locale) ? page.params.locale : DEFAULT_LOCALE);
 	const t = $derived(ui(code));
 	const brand = $derived((page.data as { home?: { title?: string } })?.home?.title ?? 'Ways Of Working');
-	const glossary = $derived(TREE[code]?.pages.some((p) => p.slug === 'glossary') ? `/${code}/glossary/` : null);
+	const glossary = $derived(topicPath(code, 'glossary'));
 	const path = $derived.by(() => {
 		try {
 			return decodeURIComponent(page.url.pathname);

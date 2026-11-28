@@ -8,9 +8,12 @@ shared globally.
 | Code    | Language                  | Status                       |
 | ------- | ------------------------- | ---------------------------- |
 | `en-us` | English (United States)   | Source locale, complete      |
+| `en-gb` | English (United Kingdom)  | Complete; en-us with British spelling |
+| `en-001` | English (World)          | Complete; copy of en-gb      |
+| `cy-gb` | Cymraeg (Y Deyrnas Unedig) | Complete; Welsh translation, Welsh slugs |
 
-Planned order for new locales: en-001, en-gb, en-gb-oxendict, cy-gb (then
-cy-001), zh-cn (then zh-001), ar-001, hi-in (then hi-001).
+Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb),
+zh-cn (then zh-001), ar-001, hi-in (then hi-001).
 
 ## Layout
 
@@ -40,6 +43,12 @@ and slug matching accepts any characters except `/`.
 
 - en-us: American spelling (organization, license, program, canceled, analog).
 - en-gb: British spelling (organise, colour, centre, licence, programme, maths).
+  Computer "program" stays "program"; proper nouns ("Contributor License
+  Agreement", SAFe "Program" level) and quoted URLs stay as written.
+- en-001: same text as en-gb.
+- cy-gb: Welsh; slugs are Welsh (e.g. `cyfarfodydd`, `normau-tîm-gan-esther-derby`);
+  names, titles of cited works, and product names stay as written, with the
+  English term in brackets where it helps.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

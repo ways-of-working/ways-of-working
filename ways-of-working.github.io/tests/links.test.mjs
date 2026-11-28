@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { resolveLink } from '../src/lib/links.js';
 import { queryFromSearch, search } from '../src/lib/search.js';
-import { localeLabel, pathForLocale, routeForLanguages, toTag } from '../src/lib/locales.js';
+import { localeLabel, pathForLocale, routeForLanguages, toTag, topicPath } from '../src/lib/locales.js';
 
 const slugs = { 'en-us': new Set(['chat', 'mutual', 'makers-schedule-managers-schedule-by-paul-graham', 'glossary']), 'es-001': new Set(['charla']) };
 const SRC = 'https://github.com/ways-of-working/ways-of-working/blob/main';
@@ -45,9 +45,17 @@ test('locales', () => {
 	assert.equal(toTag('en-us'), 'en-US');
 	assert.equal(toTag('en-gb-oxendict'), 'en-GB-oxendict');
 	assert.equal(localeLabel('en-us'), 'English - United States');
-	assert.equal(routeForLanguages(['fr-FR', 'en-GB']), 'en-us');
+	assert.equal(localeLabel('en-001'), 'English');
+	assert.equal(routeForLanguages(['fr-FR', 'en-GB']), 'en-gb');
 	assert.equal(routeForLanguages(['en-US']), 'en-us');
+	assert.equal(routeForLanguages(['en-AU']), 'en-001');
+	assert.equal(routeForLanguages(['cy']), 'cy-gb');
+	assert.equal(routeForLanguages(['fr-FR']), 'en-us');
 	assert.equal(pathForLocale('/en-us/chat/', 'en-us'), '/en-us/chat/');
+	assert.equal(pathForLocale('/en-us/chat/', 'cy-gb'), '/cy-gb/sgwrsio/');
+	assert.equal(topicPath('cy-gb', 'glossary'), '/cy-gb/geirfa/');
+	assert.equal(topicPath('en-us', 'nope'), null);
+	assert.equal(pathForLocale('/cy-gb/normau-t%C3%AEm-gan-esther-derby/', 'en-gb'), '/en-gb/team-norms-by-esther-derby/');
 	assert.equal(pathForLocale('/', 'en-us'), '/en-us/');
 });
 

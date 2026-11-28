@@ -41,8 +41,50 @@ const EN_US = {
 	chooseLanguage: 'Choose a language'
 };
 
+/** @type {Partial<Strings>} */
+const CY_GB = {
+	tagline: "Sut mae pobl yn gweithio, yn enwedig gyda'i gilydd mewn timau: egwyddorion, gwerthoedd, rheolau sylfaenol, cytundebau gweithio, a dros 100 o awgrymiadau ar gyfer gwaith tîm.",
+	translations: 'Cyfieithiadau: ',
+	navHome: 'Hafan',
+	navArticles: 'Erthyglau',
+	navGlossary: 'Geirfa',
+	navMain: 'Prif',
+	browseArticles: "Pori'r {count} erthygl",
+	articlesHeading: 'Pob erthygl',
+	backToArticles: 'Pob erthygl',
+	editOnGitHub: "Golygu'r dudalen hon ar GitHub",
+	skipToContent: "Neidio i'r cynnwys",
+	pickerLinks: 'Tudalennau',
+	pickerSearch: 'Chwilio',
+	pickerSearchInput: 'Termau chwilio',
+	pickerSearchSubmit: 'Chwilio',
+	pickerTheme: 'Thema',
+	pickerLanguage: 'Iaith',
+	pickerTextSize: 'Maint testun',
+	pickerShare: 'Rhannu',
+	shareCopyLink: "Copïo'r ddolen",
+	shareCopied: "Dolen wedi'i chopïo",
+	shareCopyFailed: "Methu copïo'r ddolen",
+	shareEmail: "E-bostio'r ddolen",
+	shareLinkedin: 'Rhannu ar LinkedIn',
+	shareReddit: 'Rhannu ar Reddit',
+	shareBluesky: 'Rhannu ar Bluesky',
+	shareMastodon: 'Rhannu ar Mastodon',
+	searchTitle: 'Chwilio: {query}',
+	searchLoading: 'Yn chwilio…',
+	searchUnavailable: "Nid yw chwilio ar gael ar hyn o bryd.",
+	searchResults: '{count} canlyniad ar gyfer {query}',
+	searchResult: '1 canlyniad ar gyfer {query}',
+	searchNone: "Rhowch gynnig ar lai o eiriau neu eiriau gwahanol, neu porwch bob erthygl.",
+	footerAbout: "sut mae pobl yn gweithio, yn enwedig gyda'i gilydd mewn timau",
+	footerNote: 'Croesewir awgrymiadau a chywiriadau: agorwch broblem (issue) neu gais tynnu (pull request).',
+	notFoundTitle: "Heb ddod o hyd i'r dudalen",
+	notFoundText: "Nid yw'r dudalen honno'n bodoli. Efallai ei bod wedi symud, neu fod y ddolen wedi'i theipio'n anghywir.",
+	chooseLanguage: 'Dewiswch iaith'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

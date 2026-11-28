@@ -1,7 +1,7 @@
 <script>
 	import { page } from '$app/state';
 	import { SITE_URL } from '#lib/site.js';
-	import { LOCALES, isRtl, localeLabel, toTag } from '#lib/locales.js';
+	import { DEFAULT_LOCALE, LOCALES, isRtl, localeLabel, toTag, topicPath } from '#lib/locales.js';
 	import { fill, ui } from '#lib/i18n.js';
 	import { queryFromSearch } from '#lib/search.js';
 	import SearchResults from '#lib/components/SearchResults.svelte';
@@ -9,9 +9,15 @@
 	let { data } = $props();
 	const code = $derived(data.code);
 	const t = $derived(ui(code));
-	// "Translations:" lists the world (-001) locales, or every locale when there are none; only when there is a choice.
-	const world = LOCALES.filter((c) => c.endsWith('-001'));
-	const translations = world.length ? world : LOCALES;
+	const glossary = $derived(topicPath(code, 'glossary'));
+	// "Translations:" lists one locale per language (its world -001 locale when
+	// there is one, else the default, else the first), sorted by label; only when there is a choice.
+	const translations = [...new Set(LOCALES.map((c) => c.split('-')[0]))]
+		.map((lang) => {
+			const all = LOCALES.filter((c) => c.split('-')[0] === lang);
+			return all.find((c) => c.endsWith('-001')) ?? all.find((c) => c === DEFAULT_LOCALE) ?? all[0];
+		})
+		.sort((a, b) => localeLabel(a).localeCompare(localeLabel(b)));
 
 	// /<code>/?<query> is this locale's search. location.search exists only in
 	// the browser, so the prerendered page is the home page.
@@ -49,7 +55,7 @@
 			{/if}
 			<p class="button-row">
 				<a class="button" href="#articles">{fill(t.browseArticles, { count: data.docs.length })}</a>
-				{#if data.docs.some((d) => d.slug === 'glossary')}<a class="button secondary" href="/{code}/glossary/">{t.navGlossary}</a>{/if}
+				{#if glossary}<a class="button secondary" href={glossary}>{t.navGlossary}</a>{/if}
 			</p>
 		</div>
 		<div class="prose">

@@ -59,6 +59,17 @@ export function pathForLocale(pathname, target) {
 }
 
 /**
+ * A locale's page for a topic named by its default-locale slug (e.g. "glossary"),
+ * matched by peer id since slugs differ between locales; null when the locale
+ * has no such page. @param {string} code @param {string} slug
+ */
+export function topicPath(code, slug) {
+	const peer = TREE[DEFAULT_LOCALE]?.pages.find((p) => p.slug === slug)?.peer;
+	const match = peer && TREE[code]?.pages.find((p) => p.peer === peer);
+	return match ? `/${code}/${match.slug}/` : null;
+}
+
+/**
  * The best locale for a list of browser languages (navigator.languages):
  * an exact match, then the same language, else the default.
  * @param {readonly string[]} languages
