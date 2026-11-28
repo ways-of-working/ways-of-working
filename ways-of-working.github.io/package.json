@@ -1,0 +1,49 @@
+{
+	"name": "ways-of-working.github.io",
+	"version": "0.1.0",
+	"private": true,
+	"type": "module",
+	"description": "Ways Of Working (WOW) — published website (SvelteKit + Lily Design System)",
+	"engines": {
+		"node": ">=26"
+	},
+	"scripts": {
+		"generate": "node scripts/copy-themes.mjs && node scripts/generate-search-index.mjs && node scripts/generate-sitemap.mjs && node scripts/generate-llms.mjs",
+		"dev": "pnpm run generate && vite dev",
+		"build": "pnpm run generate && vite build",
+		"preview": "vite preview",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"content": "node scripts/sync-content.mjs",
+		"test": "node --test \"tests/*.test.mjs\"",
+		"verify": "node scripts/check-built-site.mjs",
+		"a11y": "node scripts/check-accessibility.mjs"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-static": "^4.0.1",
+		"@sveltejs/kit": "^3.4.1",
+		"@sveltejs/vite-plugin-svelte": "^7.3.2",
+		"axe-core": "^4.14.1",
+		"playwright": "^1.65.1",
+		"svelte": "^5.59.2",
+		"svelte-check": "^4.7.8",
+		"typescript": "^6.0.3",
+		"vite": "^8.4.0"
+	},
+	"dependencies": {
+		"@lilydesignsystem/svelte-headless": "^0.13.1",
+		"@lilydesignsystem/svelte-link-picker": "^0.2.2",
+		"@lilydesignsystem/svelte-locale-picker": "^0.3.3",
+		"@lilydesignsystem/svelte-picker-bar": "^0.11.0",
+		"@lilydesignsystem/svelte-search-picker": "^0.2.2",
+		"@lilydesignsystem/svelte-share-picker": "^0.3.2",
+		"@lilydesignsystem/svelte-text-size-picker": "^0.3.2",
+		"@lilydesignsystem/svelte-theme-picker": "^0.6.0",
+		"@lilydesignsystem/themes": "^0.10.0",
+		"marked": "^18.3.0"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"packageManager": "pnpm@12.10.1"
+}

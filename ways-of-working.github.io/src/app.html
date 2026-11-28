@@ -1,0 +1,37 @@
+<!doctype html>
+<!-- data-theme default kept in sync with DEFAULT_THEME in src/lib/site.js -->
+<html lang="en" data-theme="light">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="stylesheet" id="lily-theme" data-lily-theme-picker="theme" href="/themes/light.css" />
+		<meta
+			name="description"
+			content="Ways Of Working (WOW) describes how people work, especially together in teams: principles, values, ground rules, working agreements, and 100+ tips for teamwork."
+		/>
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<script>
+			// Apply the stored theme and text-size choices before first paint, so
+			// returning visitors never see a flash of the wrong theme or scale.
+			// Storage keys match STORAGE in src/lib/site.js.
+			(function () {
+				try {
+					var theme = localStorage.getItem('wow-theme');
+					if (theme && /^[a-z0-9-]+$/.test(theme)) {
+						document.documentElement.dataset.theme = theme;
+						var link = document.getElementById('lily-theme');
+						if (link) link.href = '/themes/' + theme + '.css';
+					}
+					var textSize = localStorage.getItem('wow-text-size');
+					if (textSize) document.documentElement.dataset.textSize = textSize;
+				} catch (e) {
+					// localStorage unavailable (private browsing, disabled storage): ignore.
+				}
+			})();
+		</script>
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

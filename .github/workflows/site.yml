@@ -1,0 +1,44 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    name: Build and verify the website
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ways-of-working.github.io
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: ways-of-working.github.io/package.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+          cache: pnpm
+          cache-dependency-path: ways-of-working.github.io/pnpm-lock.yaml
+      - run: pnpm install --frozen-lockfile
+
+      # The committed copies in src/content/ must match README.md and doc/.
+      - name: Content copies are up to date
+        run: |
+          pnpm run content
+          test -z "$(git status --porcelain -- .)" || { echo "::error::Run 'pnpm run content' in ways-of-working.github.io and commit"; git status --short -- .; exit 1; }
+
+      - run: pnpm test
+      - run: pnpm run check
+      - run: pnpm run build
+      - run: pnpm run verify
+      # axe-core (WCAG 2.2 AA) on key pages at desktop and phone width, plus colour
+      # contrast on every theme, using the runner's preinstalled Google Chrome.
+      - run: pnpm run a11y
+        env:
+          PW_CHANNEL: chrome
