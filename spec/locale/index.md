@@ -51,7 +51,11 @@ Planned order for new locales: en-gb-oxendict.
 Each locale is `locales/<code>/`:
 
 - `locales/<code>/sitemap.xml`: the locale's website routes, written by
-  `pnpm run content`.
+  `pnpm run content`, each with `xhtml:link` hreflang alternates to the same
+  page in every locale (matched by peer id) plus `x-default` (en-us). The
+  website serves the same file at `/<code>/sitemap.xml`, and its root
+  `/sitemap.xml` is a sitemap index listing every locale's sitemap. Every
+  build regenerates them, and each must stay under 50,000 URLs and 50 MB.
 - `locales/<code>/index.md`: the locale's own README (the website's home page
   for that locale), with `README.md` → `index.md` symlink and `.locale-peer-id`.
 - `locales/<code>/<slug>/index.md`: one topic, with `README.md` → `index.md`

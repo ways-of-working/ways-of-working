@@ -1,7 +1,8 @@
 <script>
 	import { page } from '$app/state';
 	import { SITE_URL } from '#lib/site.js';
-	import { DEFAULT_LOCALE, LOCALES, isRtl, localeLabel, toTag, topicPath } from '#lib/locales.js';
+	import { DEFAULT_LOCALE, LOCALES, TREE, isRtl, localeLabel, toTag, topicPath } from '#lib/locales.js';
+	import { alternates } from '#lib/sitemap.js';
 	import { fill, ui } from '#lib/i18n.js';
 	import { queryFromSearch } from '#lib/search.js';
 	import SearchResults from '#lib/components/SearchResults.svelte';
@@ -32,7 +33,7 @@
 	<meta name="description" content={data.home.description} />
 	<link rel="canonical" href="{SITE_URL}/{code}/" />
 	{#if query}<meta name="robots" content="noindex" />{/if}
-	{#each LOCALES as other (other)}<link rel="alternate" hreflang={toTag(other)} href="{SITE_URL}/{other}/" />{/each}
+	{#each alternates(TREE, code) as a (a.hreflang)}<link rel="alternate" hreflang={a.hreflang} href="{SITE_URL}{encodeURI(a.path)}" />{/each}
 </svelte:head>
 
 <div lang={toTag(code)} dir={isRtl(code) ? 'rtl' : 'ltr'}>

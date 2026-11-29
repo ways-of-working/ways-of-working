@@ -1,6 +1,7 @@
 <script>
 	import { SITE_URL, SOURCE_URL } from '#lib/site.js';
-	import { isRtl, toTag } from '#lib/locales.js';
+	import { TREE, isRtl, toTag } from '#lib/locales.js';
+	import { alternates } from '#lib/sitemap.js';
 	import { ui } from '#lib/i18n.js';
 
 	let { data } = $props();
@@ -13,6 +14,7 @@
 	<title>{doc.title} · {data.home.title}</title>
 	{#if doc.description}<meta name="description" content={doc.description} />{/if}
 	<link rel="canonical" href="{SITE_URL}/{code}/{doc.slug}/" />
+	{#each alternates(TREE, code, doc.slug) as a (a.hreflang)}<link rel="alternate" hreflang={a.hreflang} href="{SITE_URL}{encodeURI(a.path)}" />{/each}
 </svelte:head>
 
 <a class="back-link" href="/{code}/#articles">&larr; {t.backToArticles}</a>

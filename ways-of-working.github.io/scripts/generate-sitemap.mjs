@@ -1,26 +1,20 @@
 #!/usr/bin/env node
-// Writes static/sitemap.xml (every locale's pages) and static/<code>/sitemap.xml
-// (one locale's pages). URLs end in "/" to match trailingSlash = 'always'.
+// Writes static/sitemap.xml (a sitemap index listing every locale's sitemap)
+// and static/<code>/sitemap.xml (one locale's pages, each with hreflang links
+// to its versions in every locale). URLs end in "/" to match
+// trailingSlash = 'always'. Runs on every build (pnpm run generate).
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { SITE_URL } from '../src/lib/site.js';
-import { locales, site } from './content.mjs';
+import { TREE } from '../src/lib/locales.js';
+import { localeSitemap, sitemapIndex } from '../src/lib/sitemap.js';
+import { site } from './content.mjs';
 
-const xml = (/** @type {string[]} */ paths) =>
-	[
-		'<?xml version="1.0" encoding="UTF-8"?>',
-		'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-		...paths.map((p) => `  <url><loc>${SITE_URL}${encodeURI(p)}</loc></url>`),
-		'</urlset>',
-		''
-	].join('\n');
-
-const all = [];
-for (const { code, docs } of locales) {
-	const paths = [`/${code}/`, ...docs.map((d) => d.url)];
+let urls = 0;
+for (const code of Object.keys(TREE).sort()) {
 	mkdirSync(path.join(site, 'static', code), { recursive: true });
-	writeFileSync(path.join(site, 'static', code, 'sitemap.xml'), xml(paths));
-	all.push(...paths);
+	writeFileSync(path.join(site, 'static', code, 'sitemap.xml'), localeSitemap(TREE, code, SITE_URL));
+	urls += 1 + TREE[code].pages.length;
 }
-writeFileSync(path.join(site, 'static/sitemap.xml'), xml(all));
-console.log(`sitemap: ${all.length} URLs in ${locales.length} locale(s)`);
+writeFileSync(path.join(site, 'static/sitemap.xml'), sitemapIndex(TREE, SITE_URL));
+console.log(`sitemap: index of ${Object.keys(TREE).length} locale sitemap(s), ${urls} URLs`);
