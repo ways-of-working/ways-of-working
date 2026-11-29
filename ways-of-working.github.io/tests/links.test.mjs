@@ -72,7 +72,12 @@ test('locales', () => {
 	assert.equal(routeForLanguages(['hi-NP']), 'hi-np');
 	assert.equal(localeLabel('hi-np'), 'हिन्दी - नेपाल');
 	assert.equal(topicPath('hi-001', 'glossary'), '/hi-001/शब्दावली/');
-	assert.equal(routeForLanguages(['ar-EG']), 'ar-001');
+	assert.equal(routeForLanguages(['ar-EG']), 'ar-eg');
+	assert.equal(routeForLanguages(['ar-DZ']), 'ar-dz');
+	assert.equal(routeForLanguages(['ar-SA']), 'ar-001');
+	assert.equal(localeLabel('ar-eg'), 'العربية - مصر');
+	assert.equal(localeLabel('ar-dz'), 'العربية - الجزائر');
+	assert.equal(pathForLocale('/en-us/meetings/', 'ar-dz'), '/ar-dz/الاجتماعات/');
 	assert.equal(localeLabel('ar-001'), 'العربية');
 	assert.equal(pathForLocale('/en-us/meetings/', 'ar-001'), '/ar-001/الاجتماعات/');
 	assert.equal(topicPath('ar-001', 'glossary'), '/ar-001/المسرد/');

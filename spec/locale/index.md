@@ -20,6 +20,8 @@ shared globally.
 | `hi-001` | हिन्दी (विश्व)             | Complete; copy of hi-in      |
 | `hi-np` | हिन्दी (नेपाल)             | Complete; copy of hi-in (no India-only wording to change) |
 | `ar-001` | العربية (العالم)          | Complete; Modern Standard Arabic, Arabic slugs, right-to-left |
+| `ar-eg` | العربية (مصر)             | Complete; copy of ar-001 (no Egypt-only wording to change) |
+| `ar-dz` | العربية (الجزائر)         | Complete; ar-001 with Maghreb wording (الهاتف النقال) |
 | `es-mx` | Español (México)          | Complete; Mexican Spanish translation, Spanish slugs |
 | `es-001` | Español (mundo)          | Complete; es-mx with Mexico-only words made neutral |
 | `es-es` | Español (España)          | Complete; es-mx adapted to Spain (vosotros, ordenador, móvil) |
@@ -36,7 +38,7 @@ shared globally.
 | `ko-kr` | 한국어(대한민국)          | Complete; Korean translation, Hangul slugs |
 | `ko-001` | 한국어(세계)             | Complete; copy of ko-kr      |
 
-Planned order for new locales: ar-eg, ar-dz, fr-ca, ru-by, bn-bd, bn-001, bn-in, id-my, en-gb-oxendict.
+Planned order for new locales: fr-ca, ru-by, bn-bd, bn-001, bn-in, id-my, en-gb-oxendict.
 
 ## Layout
 
@@ -97,6 +99,10 @@ and slug matching accepts any characters except `/`.
   are Arabic (e.g. `الاجتماعات`, `المسرد`, `معايير-الفريق-من-إستر-ديربي`),
   NFC-normalized; people's names are transliterated with the original in
   brackets on first use, and company, product, and project names stay in Latin script.
+- ar-eg: same text as ar-001.
+- ar-dz: ar-001 with Maghreb wording: الهاتف النقال for a mobile phone.
+- ar-001, ar-eg, ar-dz: address the reader in the standard written register
+  (singular أنت, imperatives such as اختر), as Arabic interface text does.
 - es-mx: Mexican Spanish; address the reader as tú, and avoid plural
   "ustedes" commands (they become "vosotros" in Spain) except in formal speech;
   Spanish slugs with accents (e.g. `reuniones`, `reflexión`, `señas`).
