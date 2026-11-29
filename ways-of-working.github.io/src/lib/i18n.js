@@ -126,6 +126,48 @@ const ZH_CN = {
 };
 
 /** @type {Partial<Strings>} */
+const ZH_TW = {
+	tagline: '人們如何工作，尤其是在團隊中如何協作：原則、價值觀、基本規則、工作協議，以及 100 多條團隊協作建議。',
+	translations: '翻譯：',
+	navHome: '首頁',
+	navArticles: '文章',
+	navGlossary: '術語表',
+	navMain: '主導覽',
+	browseArticles: '瀏覽全部 {count} 篇文章',
+	articlesHeading: '全部文章',
+	backToArticles: '全部文章',
+	editOnGitHub: '在 GitHub 上編輯此頁',
+	skipToContent: '跳到主要內容',
+	pickerLinks: '頁面',
+	pickerSearch: '搜尋',
+	pickerSearchInput: '搜尋字詞',
+	pickerSearchSubmit: '搜尋',
+	pickerTheme: '主題',
+	pickerLanguage: '語言',
+	pickerTextSize: '文字大小',
+	pickerShare: '分享',
+	shareCopyLink: '複製連結',
+	shareCopied: '已複製連結',
+	shareCopyFailed: '無法複製連結',
+	shareEmail: '以電子郵件傳送連結',
+	shareLinkedin: '分享到 LinkedIn',
+	shareReddit: '分享到 Reddit',
+	shareBluesky: '分享到 Bluesky',
+	shareMastodon: '分享到 Mastodon',
+	searchTitle: '搜尋：{query}',
+	searchLoading: '搜尋中…',
+	searchUnavailable: '搜尋功能暫時無法使用。',
+	searchResults: '{query} 的搜尋結果共 {count} 筆',
+	searchResult: '{query} 的搜尋結果共 1 筆',
+	searchNone: '請嘗試較少或不同的字詞，或瀏覽全部文章。',
+	footerAbout: '人們如何工作，尤其是在團隊中如何協作',
+	footerNote: '歡迎提出建議與更正：請提交議題（issue）或拉取請求（pull request）。',
+	notFoundTitle: '找不到頁面',
+	notFoundText: '此頁面不存在。它可能已被移動，或連結輸入有誤。',
+	chooseLanguage: '選擇語言'
+};
+
+/** @type {Partial<Strings>} */
 const HI_IN = {
 	tagline: 'लोग कैसे काम करते हैं, ख़ासकर टीमों में एक साथ: सिद्धांत, मूल्य, बुनियादी नियम, कार्य समझौते, और टीमवर्क के लिए 100 से अधिक सुझाव।',
 	translations: 'अनुवाद: ',
@@ -501,7 +543,7 @@ const KO_STR = {
 };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

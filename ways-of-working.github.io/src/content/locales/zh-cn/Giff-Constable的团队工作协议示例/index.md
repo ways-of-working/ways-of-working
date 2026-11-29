@@ -2,7 +2,7 @@
 
 [务实起来：产品团队工作协议](https://giffconstable.com/2016/03/getting-tactical-product-team-working-agreements/)
 
-"我们常说商业中的假设会要了你的命。但团队中的假设也一样。保持透明、少政治文化的最好办法之一，就是让一切尽可能可见、明确。这适用于战略、愿景和价值观，也适用于工作方法。"
+"我们常说商业中的假设会要了您的命。但团队中的假设也一样。保持透明、少政治文化的最好办法之一，就是让一切尽可能可见、明确。这适用于战略、愿景和价值观，也适用于工作方法。"
 
 [团队工作协议示例](https://docs.google.com/spreadsheets/d/1EYkSwnKVh_Y9207c_2FYSILXA6U-vUVq73hHmIe-yT0/edit?usp=sharing)
 

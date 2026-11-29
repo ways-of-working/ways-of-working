@@ -4,7 +4,7 @@
 
 专注对深度工作至关重要，所以要约定表示"请勿打扰"的团队标识，并尊重它们。
 
-用这些实践帮助你和你的团队保持专注：
+用这些实践帮助您和您的团队保持专注：
 [TEAM FOCUS](https://github.com/joelparkerhenderson/team-focus)、
 [OKR](https://github.com/joelparkerhenderson/objectives-and-key-results)、
 [SBS](https://github.com/joelparkerhenderson/strategic-balanced-scorecard)、

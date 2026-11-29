@@ -52,7 +52,12 @@ test('locales', () => {
 	assert.equal(routeForLanguages(['cy']), 'cy-gb');
 	assert.equal(routeForLanguages(['sv-SE']), 'en-us');
 	assert.equal(routeForLanguages(['zh-CN']), 'zh-cn');
-	assert.equal(routeForLanguages(['zh-TW']), 'zh-001');
+	assert.equal(routeForLanguages(['zh-TW']), 'zh-tw');
+	assert.equal(routeForLanguages(['zh-HK']), 'zh-001');
+	assert.equal(localeLabel('zh-tw'), '中文 - 台灣');
+	assert.equal(localeLabel('en-gb'), 'English - Great Britain');
+	assert.equal(localeLabel('cy-gb'), 'Cymraeg - Prydain Fawr');
+	assert.equal(pathForLocale('/en-us/meetings/', 'zh-tw'), '/zh-tw/會議/');
 	assert.equal(localeLabel('zh-001'), '中文');
 	assert.equal(pathForLocale('/en-us/meetings/', 'zh-cn'), '/zh-cn/会议/');
 	assert.equal(topicPath('zh-001', 'glossary'), '/zh-001/术语表/');

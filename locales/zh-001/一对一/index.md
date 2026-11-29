@@ -22,11 +22,11 @@
 
 我会根据情况调整下一次回答。只需告诉我：
 
-* 你的具体角色（经理或员工）
+* 您的具体角色（经理或员工）
 * 团队的工作形式（远程、办公室或混合）
 * 当前的主要问题（投入度、陷入状态汇报，或日程安排）
 
-只需回复你的选择，或输入新的问题继续。
+只需回复您的选择，或输入新的问题继续。
 
 [1] [https://www.small-improvements.com](https://www.small-improvements.com/resources/1-on-1-meetings/)
 [2] [https://www.youtube.com](https://www.youtube.com/watch?v=zYBu6b3mgyE&t=5)

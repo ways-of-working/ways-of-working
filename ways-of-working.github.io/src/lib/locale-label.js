@@ -19,6 +19,24 @@ const LANGUAGE_NAMES = { id: 'Bahasa Indonesia' };
  * (world) locale drops the region: "English". @param {string} code
  */
 export function computeLocaleLabel(code) {
+	return relabel(baseLabel(code));
+}
+
+// Preferred wording for some region names in the picker.
+/** @type {[RegExp, string][]} */
+const RELABEL = [
+	[/^Sco - (United Kingdom|Great Britain)/, 'Scots - Great Britain'],
+	[/^English - (United Kingdom|Great Britain)( - |, )Ox(endict|ford English Dictionary spelling)$/, 'English - Great Britain - Oxford'],
+	[/^Cymraeg - (Y Deyrnas Unedig|United Kingdom|Great Britain)/, 'Cymraeg - Prydain Fawr'],
+	[/^Gàidhlig - (An Rìoghachd Aonaichte|United Kingdom|Great Britain)/, 'Gàidhlig - Breatainn Mhòr'],
+	[/^Kernewek - (An Rywvaneth Unys|Rywvaneth Unys|United Kingdom|Great Britain)/, 'Kernewek - Breten Veur'],
+	[/United Kingdom/g, 'Great Britain']
+];
+/** @param {string} label */
+const relabel = (label) => RELABEL.reduce((s, [re, to]) => s.replace(re, to), label);
+
+/** @param {string} code */
+function baseLabel(code) {
 	const tag = toTag(code);
 	try {
 		const name = new Intl.DisplayNames([tag], { type: 'language', languageDisplay: 'standard' }).of(tag) ?? code;

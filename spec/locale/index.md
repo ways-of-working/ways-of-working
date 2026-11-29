@@ -13,6 +13,7 @@ shared globally.
 | `cy-gb` | Cymraeg (Y Deyrnas Unedig) | Complete; Welsh translation, Welsh slugs |
 | `zh-cn` | 中文（中国）              | Complete; Simplified Chinese translation, Chinese slugs |
 | `zh-001` | 中文（世界）             | Complete; copy of zh-cn      |
+| `zh-tw` | 中文（台灣）              | Complete; Traditional Chinese, Taiwan wording, Traditional slugs |
 | `hi-in` | हिन्दी (भारत)              | Complete; Hindi translation, Devanagari slugs |
 | `hi-001` | हिन्दी (विश्व)             | Complete; copy of hi-in      |
 | `ar-001` | العربية (العالم)          | Complete; Modern Standard Arabic, Arabic slugs, right-to-left |
@@ -38,6 +39,8 @@ Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
 
 Each locale is `locales/<code>/`:
 
+- `locales/<code>/sitemap.xml`: the locale's website routes, written by
+  `pnpm run content`.
 - `locales/<code>/index.md`: the locale's own README (the website's home page
   for that locale), with `README.md` → `index.md` symlink and `.locale-peer-id`.
 - `locales/<code>/<slug>/index.md`: one topic, with `README.md` → `index.md`
@@ -73,6 +76,10 @@ and slug matching accepts any characters except `/`.
   people's names are transliterated with the original in brackets on first use,
   and company, product, and project names stay as written.
 - zh-001: same text as zh-cn.
+- zh-tw: zh-cn converted to Traditional Chinese with Taiwan wording (OpenCC
+  `cn` → `twp`, then hand fixes: 軟體, 品質, 回饋, 憑證, 使用者, Google,
+  賈伯斯); slugs are Traditional (e.g. `會議`, `術語表`, `埃絲特-德比的團隊規範`).
+- zh-cn, zh-001, zh-tw: address the reader formally as 您, and a group as 各位.
 - hi-in: Hindi in Devanagari; slugs are Hindi (e.g. `बैठकें`, `शब्दावली`,
   `एस्थर-डर्बी-के-टीम-मानदंड`), NFC-normalized; people's names are transliterated
   with the original in brackets on first use, and company, product, and project
