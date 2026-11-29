@@ -25,8 +25,8 @@ Felly beth allwn ni ei wneud am hyn? Mae tri pheth wedi fy helpu:
   naturiol yn helpu yn hytrach nag yn niweidio. Roedd un o fy mheirianwyr yn hynod o
   gydweithredol—fyddai e ddim yn gwneud un penderfyniad heb gael mewnbwn
   pawb. Dywedais wrtho'n union pryd roedd hyn yn gweithio a phryd nad oedd: “Ar gyfer
-  penderfyniadau pensaernïaeth? Cael yr holl fewnbwn rwyt ti eisiau. Ar gyfer penderfyniadau codio
-  o ddydd i ddydd? Mae gen ti ganiatâd i benderfynu a symud ymlaen.” Helpodd yr arweiniad
+  penderfyniadau pensaernïaeth? Cael yr holl fewnbwn rydych chi eisiau. Ar gyfer penderfyniadau codio
+  o ddydd i ddydd? Mae gennych chi ganiatâd i benderfynu a symud ymlaen.” Helpodd yr arweiniad
   clir hwn ef i ddatblygu ei farn ei hun ynghylch pryd i bwyso ar ei natur
   gydweithredol.
 

@@ -1,6 +1,6 @@
 # Ffyrdd o Weithio ar gyfer sgwrsio a negeseua
 
-Lleihewch negeseuon cyntaf sy'n amwys, fel "Helo" neu "Oes gen ti funud?". Yn hytrach, nodwch eich syniad, eich cwestiwn, ac ati.
+Lleihewch negeseuon cyntaf sy'n amwys, fel "Helo" neu "Oes gennych chi funud?". Yn hytrach, nodwch eich syniad, eich cwestiwn, ac ati.
 
 Ffafriwch lwybrau byr fel symbolau, hashnodau, emojis, ac ati. Enghraifft: mae "+1" yn golygu "Rwy'n cytuno", mae "#todo" yn golygu "Ar gyfer ein rhestr DASGAU", ac mae emoji tic gwyrdd yn golygu "Wedi'i wneud".
 

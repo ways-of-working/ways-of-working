@@ -10,7 +10,9 @@ shared globally.
 | `en-us` | English (United States)   | Source locale, complete      |
 | `en-gb` | English (United Kingdom)  | Complete; en-us with British spelling |
 | `en-001` | English (World)          | Complete; copy of en-gb      |
-| `cy-gb` | Cymraeg (Y Deyrnas Unedig) | Complete; Welsh translation, Welsh slugs |
+| `cy-gb` | Cymraeg (Prydain Fawr) | Complete; Welsh translation, Welsh slugs |
+| `cy-001` | Cymraeg (Byd)            | Complete; copy of cy-gb      |
+| `cy-ar` | Cymraeg (Yr Ariannin)     | Complete; copy of cy-gb (no Britain-only wording to change) |
 | `zh-cn` | 中文（中国）              | Complete; Simplified Chinese translation, Chinese slugs |
 | `zh-001` | 中文（世界）             | Complete; copy of zh-cn      |
 | `zh-tw` | 中文（台灣）              | Complete; Traditional Chinese, Taiwan wording, Traditional slugs |
@@ -34,7 +36,7 @@ shared globally.
 | `ko-kr` | 한국어(대한민국)          | Complete; Korean translation, Hangul slugs |
 | `ko-001` | 한국어(세계)             | Complete; copy of ko-kr      |
 
-Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
+Planned order for new locales: ar-eg, ar-dz, fr-ca, ru-by, bn-bd, bn-001, bn-in, id-my, en-gb-oxendict.
 
 ## Layout
 
@@ -71,7 +73,10 @@ and slug matching accepts any characters except `/`.
 - en-001: same text as en-gb.
 - cy-gb: Welsh; slugs are Welsh (e.g. `cyfarfodydd`, `normau-tîm-gan-esther-derby`);
   names, titles of cited works, and product names stay as written, with the
-  English term in brackets where it helps.
+  English term in brackets where it helps; address the reader formally as chi
+  (eich, rydych), including in quoted example questions.
+- cy-001: same text as cy-gb.
+- cy-ar: same text as cy-gb; the content has no Britain-specific references.
 - zh-cn: Simplified Chinese; slugs are Chinese (e.g. `会议`, `术语表`,
   `埃丝特-德比的团队规范`), with hyphens in place of spaces and the middle dot;
   people's names are transliterated with the original in brackets on first use,

@@ -102,7 +102,7 @@ Cymerwch gyfrifoldeb am eich teimladau a'ch profiadau eich hun.
 
 Beth sydd bwysicaf yn y drafodaeth hon?
 
-Defnyddiwch ddatganiadau "Fi", fel "Roeddwn i'n teimlo mor ddig pan welais i hynny", yn hytrach na datganiadau "Ti", fel "Fe wnest ti fy ngwneud i mor ddig pan wnest ti hynny."
+Defnyddiwch ddatganiadau "Fi", fel "Roeddwn i'n teimlo mor ddig pan welais i hynny", yn hytrach na datganiadau "Chi", fel "Fe wnaethoch chi fy ngwneud i mor ddig pan wnaethoch chi hynny."
 
 Croesewir mynegi emosiwn.
 

@@ -49,7 +49,12 @@ test('locales', () => {
 	assert.equal(routeForLanguages(['sv-SE', 'en-GB']), 'en-gb');
 	assert.equal(routeForLanguages(['en-US']), 'en-us');
 	assert.equal(routeForLanguages(['en-AU']), 'en-001');
-	assert.equal(routeForLanguages(['cy']), 'cy-gb');
+	assert.equal(routeForLanguages(['cy']), 'cy-001');
+	assert.equal(routeForLanguages(['cy-GB']), 'cy-gb');
+	assert.equal(localeLabel('cy-001'), 'Cymraeg');
+	assert.equal(routeForLanguages(['cy-AR']), 'cy-ar');
+	assert.equal(localeLabel('cy-ar'), 'Cymraeg - Yr Ariannin');
+	assert.equal(pathForLocale('/en-us/meetings/', 'cy-001'), '/cy-001/cyfarfodydd/');
 	assert.equal(routeForLanguages(['sv-SE']), 'en-us');
 	assert.equal(routeForLanguages(['zh-CN']), 'zh-cn');
 	assert.equal(routeForLanguages(['zh-TW']), 'zh-tw');

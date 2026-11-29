@@ -148,7 +148,7 @@ Mae cyfathrebu'n defnyddio sianeli perthnasol, fel sgwrsio, neu e-bost, neu fide
 
 ### Ar gyfer negeseua
 
-Lleihewch negeseuon cyntaf sy'n amwys, fel "Helo" neu "Oes gen ti funud?". Yn hytrach, nodwch eich syniad, eich cwestiwn, ac ati.
+Lleihewch negeseuon cyntaf sy'n amwys, fel "Helo" neu "Oes gennych chi funud?". Yn hytrach, nodwch eich syniad, eich cwestiwn, ac ati.
 
 Mae'n well defnyddio sianeli pwnc yn hytrach na negeseuon uniongyrchol, oherwydd gall sianeli pwnc helpu mwy o bobl, mewn mwy o ffyrdd, dros fwy o amserlenni.
 
@@ -164,9 +164,9 @@ Mae adborth ffurfiol yn gweithio orau pan fydd yn SMART: Specific (Penodol), Mea
 
 ### Ar gyfer myfyrio
 
-Gofynnwch gwestiynau syml. Enghraifft: "Beth yw un peth a aeth yn dda iawn, ac un peth rwyt ti'n dymuno y byddet ti wedi'i wneud yn wahanol?"
+Gofynnwch gwestiynau syml. Enghraifft: "Beth yw un peth a aeth yn dda iawn, ac un peth rydych chi'n dymuno y byddech chi wedi'i wneud yn wahanol?"
 
-Mae myfyrio'n gweithio orau pan fydd yn ysgogi "Beth ddysgaist ti?" a sut i annog twf wrth symud ymlaen.
+Mae myfyrio'n gweithio orau pan fydd yn ysgogi "Beth ddysgoch chi?" a sut i annog twf wrth symud ymlaen.
 
 [Mwy…](myfyrio/)
 

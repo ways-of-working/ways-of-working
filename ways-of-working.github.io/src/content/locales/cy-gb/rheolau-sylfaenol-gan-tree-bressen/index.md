@@ -14,7 +14,7 @@ Ar ddechrau cyfarfod, mae'n aml yn ddefnyddiol nodi'n glir beth yw'r disgwyliada
 
 3. Byddwch yn benodol. Defnyddiwch enghreifftiau os oes angen fel bod pobl yn gwybod am beth rydych chi'n siarad. (Os byddwch yn gorgyffredinoli, byddwch yn colli diddordeb pobl.)
 
-4. Cymerwch gyfrifoldeb am eich teimladau a'ch profiadau eich hun. Defnyddiwch ddatganiadau "Fi". (E.E.: “Roeddwn i'n teimlo mor ddig pan welais i hynny,” Nid “Fe wnest ti fy ngwneud i mor ddig pan wnest ti hynny.”)
+4. Cymerwch gyfrifoldeb am eich teimladau a'ch profiadau eich hun. Defnyddiwch ddatganiadau "Fi". (E.E.: “Roeddwn i'n teimlo mor ddig pan welais i hynny,” Nid “Fe wnaethoch chi fy ngwneud i mor ddig pan wnaethoch chi hynny.”)
 
 5. Ewch am y galon, yn ystyr y canol ac yn ystyr teimladau. Am beth y mae angen i chi siarad fwyaf? Trafodwch faterion na chânt eu trafod fel arfer. Byddwch yn ddilys, rhannwch yr hyn sydd fwyaf perthnasol. Byddwch yn uniongyrchol, ond yn garedig.
 

@@ -198,8 +198,8 @@ Defnyddiwch Gwirio Bwriad i egluro diben eich ymddygiad chi neu ymddygiad rhywun
 
 ### Camau
 
-* Gofynnwch “Beth yw dy/fy mwriad gyda X?” lle mae X yn rhyw fath o ymddygiad gwirioneddol neu arfaethedig, i'r person rydych eisiau gwybod ei fwriad.
-* Os byddai'n ddefnyddiol, gofynnwch “Pa ymateb neu ymddygiad roeddet ti ei eisiau gan bwy fel X?”
+* Gofynnwch “Beth yw eich/fy mwriad gyda X?” lle mae X yn rhyw fath o ymddygiad gwirioneddol neu arfaethedig, i'r person rydych eisiau gwybod ei fwriad.
+* Os byddai'n ddefnyddiol, gofynnwch “Pa ymateb neu ymddygiad roeddech chi ei eisiau gan bwy fel X?”
 
 
 ### Ymrwymiadau
@@ -230,7 +230,7 @@ Defnyddiwch Penderfynwr unrhyw bryd rydych eisiau symud grŵp ar unwaith ac yn u
 * Mae'r Cynigydd yn tynnu'r cynnig yn ôl os yw cyfuniad o eithriadau (pleidleisiau Na) a phleidleisiau Cefnogi yn rhy fawr neu os yw'r cynigydd yn disgwyl peidio â chwblhau Datrysiad (isod) yn llwyddiannus. Gallwch amcangyfrif “rhy fawr” drwy ddefnyddio'r hewristeg ganlynol:
 * tua 50% (neu fwy) o'r pleidleisiau yn Cefnogi, NEU
 * mae'r budd a ragwelir os yw'r cynnig yn pasio yn llai na chost debygol yr ymdrech Datrysiad
-* Mae'r Cynigydd yn defnyddio'r protocol Datrysiad gyda phob eithriad i ddod ag ef i mewn drwy ofyn, “Beth fydd ei angen i dy gael di i mewn?”
+* Mae'r Cynigydd yn defnyddio'r protocol Datrysiad gyda phob eithriad i ddod ag ef i mewn drwy ofyn, “Beth fydd ei angen i'ch cael chi i mewn?”
 * Mae'r Cynigydd yn datgan bod y cynnig wedi'i dderbyn os yw pob eithriad yn newid ei bleidlais i Ie neu Cefnogi.
 * Mae'r tîm bellach wedi ymrwymo i'r canlyniad arfaethedig.
 
@@ -271,7 +271,7 @@ Pan fydd pleidlais Penderfynwr yn rhoi lleiafrif bach o eithriadau, mae'r cynigy
 
 ### Camau
 
-* Mae'r Cynigydd yn gofyn i'r eithriad “Beth fydd ei angen i dy gael di i mewn?”
+* Mae'r Cynigydd yn gofyn i'r eithriad “Beth fydd ei angen i'ch cael chi i mewn?”
 * Mae'r eithriad yn nodi mewn un frawddeg fer, ddatganiadol yr union addasiad sydd ei angen i fod i mewn.
 * Mae'r Cynigydd yn cynnig mabwysiadu newidiadau'r eithriad neu'n tynnu'r cynnig yn ôl.
 
@@ -280,7 +280,7 @@ Pan fydd pleidlais Penderfynwr yn rhoi lleiafrif bach o eithriadau, mae'r cynigy
 
 * Os yw newidiadau'r eithriad yn syml, cynhelir Gwiriad Llygad syml i benderfynu a yw pawb yn dal i mewn.
 * Os yw newidiadau'r eithriad yn gymhleth, rhaid i'r cynigydd dynnu'r cynnig presennol yn ôl ac yna cyflwyno cynnig newydd sy'n ymgorffori newidiadau'r eithriad.
-* Os yw'r eithriad yn dechrau dweud pam y pleidleisiodd Na neu'n esbonio unrhyw beth heblaw'r hyn fydd ei angen i'w gael i mewn, rhaid i'r cynigydd dorri ar draws yr eithriad gyda “Beth fydd ei angen i dy gael di i mewn?”
+* Os yw'r eithriad yn dechrau dweud pam y pleidleisiodd Na neu'n esbonio unrhyw beth heblaw'r hyn fydd ei angen i'w gael i mewn, rhaid i'r cynigydd dorri ar draws yr eithriad gyda “Beth fydd ei angen i'ch cael chi i mewn?”
 
 
 ## Gêm Perffeithrwydd
@@ -293,7 +293,7 @@ Bydd y protocol Gêm Perffeithrwydd yn eich cefnogi yn eich awydd i gasglu'r syn
 * Mae'r Perffeithiedig yn perfformio gweithred neu'n cyflwyno gwrthrych i'w berffeithio, gan ddweud “Dechrau” a “Diwedd” yn ddewisol i roi gwybod i'r Perffeithiwr am ddechrau a diwedd y perfformiad.
 * Mae'r Perffeithiwr yn graddio gwerth y perfformiad neu'r gwrthrych ar raddfa o 1 i 10 yn seiliedig ar faint o werth y mae'r Perffeithiwr yn credu y gall ef neu hi ei ychwanegu.
 * Mae'r Perffeithiwr yn dweud “Yr hyn roeddwn i'n ei hoffi am y perfformiad neu'r gwrthrych oedd X,” ac yn mynd ymlaen i restru'r rhinweddau yn y gwrthrych yr oedd y Perffeithiwr yn meddwl oedd o ansawdd uchel neu y dylid eu chwyddo.
-* Mae'r Perffeithiwr yn cynnig y gwelliannau i'r perfformiad neu'r gwrthrych sydd eu hangen er mwyn ei raddio'n 10 drwy ddweud “I'w wneud yn ddeg, byddai'n rhaid i ti wneud X.”
+* Mae'r Perffeithiwr yn cynnig y gwelliannau i'r perfformiad neu'r gwrthrych sydd eu hangen er mwyn ei raddio'n 10 drwy ddweud “I'w wneud yn ddeg, byddai'n rhaid i chi wneud X.”
 
 
 ### Ymrwymiadau
@@ -309,7 +309,7 @@ Bydd y protocol Gêm Perffeithrwydd yn eich cefnogi yn eich awydd i gasglu'r syn
 ### Nodiadau
 
 * Mae gradd o 10 yn golygu na allwch ychwanegu gwerth, ac mae gradd o 5 yn golygu y byddwch yn disgrifio'n benodol sut i wneud y gwrthrych o leiaf ddwywaith cystal.
-* Mae'r wybodaeth bwysig i'w throsglwyddo yn y protocol Gêm Perffeithrwydd yn gwella'r perfformiad neu'r gwrthrych. Er enghraifft, “Y sain ddelfrydol o glicio bysedd i mi yw un sy'n siarp, sydd â digon o sain, ac sy'n fy nychryn rhywfaint. I gael 10, byddai'n rhaid i ti gynyddu dy siarpter.”
+* Mae'r wybodaeth bwysig i'w throsglwyddo yn y protocol Gêm Perffeithrwydd yn gwella'r perfformiad neu'r gwrthrych. Er enghraifft, “Y sain ddelfrydol o glicio bysedd i mi yw un sy'n siarp, sydd â digon o sain, ac sy'n fy nychryn rhywfaint. I gael 10, byddai'n rhaid i chi gynyddu eich siarpter.”
 * Fel perffeithiedig, dim ond cwestiynau i egluro neu i gasglu mwy o wybodaeth ar gyfer gwella y cewch eu gofyn. Os ydych yn anghytuno â'r syniadau a roddir i chi, peidiwch â'u cynnwys.
 
 
@@ -375,12 +375,12 @@ Mae Ymchwilio yn caniatáu i chi ddysgu am ffenomen sy'n digwydd mewn rhywun ara
 
 * Peidiwch â damcaniaethu am y person na rhoi unrhyw fath o ddiagnosis.
 * Ystyriwch ddefnyddio'r ffurfiau canlynol ar gyfer eich cwestiynau:
-* Beth am X sy'n gwneud i ti Y Z?
+* Beth am X sy'n gwneud i chi Y Z?
 * A wnei di esbonio enghraifft benodol?
 * Sut mae X yn mynd pan fydd yn digwydd?
-* Beth yw'r un peth rwyt ti ei eisiau fwyaf o ddatrys X?
-* Beth yw'r broblem fwyaf rwyt ti'n ei gweld ynghylch X nawr?
-* Beth yw'r peth pwysicaf y gallet ti ei wneud nawr i dy helpu gyda X?
+* Beth yw'r un peth rydych chi ei eisiau fwyaf o ddatrys X?
+* Beth yw'r broblem fwyaf rydych chi'n ei gweld ynghylch X nawr?
+* Beth yw'r peth pwysicaf y gallech chi ei wneud nawr i'ch helpu gyda X?
 * Mae ymholiadau aneffeithiol yn cynnwys y canlynol:
 * Cwestiynau sy'n arwain neu'n adlewyrchu agenda.
 * Cwestiynau sy'n ceisio cuddio ateb rydych yn credu sy'n wir.

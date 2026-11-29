@@ -20,4 +20,4 @@ Pan fyddwn yn dda am gywiro penderfyniadau, gall bod yn anghywir gostio llai, tr
 
 Defnyddiwch yr ymadrodd “anghytuno ac ymrwymo” (disagree and commit) i fynd yn gyflym: os oes gennych argyhoeddiad am gyfeiriad penodol er nad oes consensws, dywedwch, “Edrych, rwy'n gwybod ein bod yn anghytuno ar hyn ond a wnei di fentro gyda mi arno? Anghytuno ac ymrwymo?”
 
-Adnabyddwch wir broblemau camaliniad yn gynnar a'u huwchgyfeirio ar unwaith. Peidiwch â gadael i benderfyniadau aros yn eu hunfan nes cyrraedd “Rwyt ti wedi fy mlino i”, sy'n broses gwneud penderfyniadau ofnadwy, yn araf ac yn draenio egni.
+Adnabyddwch wir broblemau camaliniad yn gynnar a'u huwchgyfeirio ar unwaith. Peidiwch â gadael i benderfyniadau aros yn eu hunfan nes cyrraedd “Rydych chi wedi fy mlino i”, sy'n broses gwneud penderfyniadau ofnadwy, yn araf ac yn draenio egni.
