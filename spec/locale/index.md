@@ -16,6 +16,7 @@ shared globally.
 | `zh-tw` | 中文（台灣）              | Complete; Traditional Chinese, Taiwan wording, Traditional slugs |
 | `hi-in` | हिन्दी (भारत)              | Complete; Hindi translation, Devanagari slugs |
 | `hi-001` | हिन्दी (विश्व)             | Complete; copy of hi-in      |
+| `hi-np` | हिन्दी (नेपाल)             | Complete; copy of hi-in (no India-only wording to change) |
 | `ar-001` | العربية (العالم)          | Complete; Modern Standard Arabic, Arabic slugs, right-to-left |
 | `es-mx` | Español (México)          | Complete; Mexican Spanish translation, Spanish slugs |
 | `es-001` | Español (mundo)          | Complete; es-mx with Mexico-only words made neutral |
@@ -85,6 +86,8 @@ and slug matching accepts any characters except `/`.
   with the original in brackets on first use, and company, product, and project
   names stay in Latin script.
 - hi-001: same text as hi-in.
+- hi-np: same text as hi-in; the content has no India-specific references.
+- hi-in, hi-001, hi-np: address the reader formally as आप.
 - ar-001: Modern Standard Arabic, written right to left (`dir="rtl"`); slugs
   are Arabic (e.g. `الاجتماعات`, `المسرد`, `معايير-الفريق-من-إستر-ديربي`),
   NFC-normalized; people's names are transliterated with the original in
