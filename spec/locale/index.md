@@ -29,6 +29,7 @@ shared globally.
 | `de-001` | Deutsch (Welt)           | Complete; copy of de-de      |
 | `id-id` | Bahasa Indonesia (Indonesia) | Complete; Indonesian translation, Indonesian slugs |
 | `id-001` | Bahasa Indonesia (Dunia) | Complete; copy of id-id      |
+| `id-my` | Bahasa Indonesia (Malaysia) | Complete; copy of id-id (no Indonesia-only wording to change) |
 | `ru-ru` | Русский (Россия)          | Complete; Russian translation, Cyrillic slugs |
 | `ru-001` | Русский (мир)            | Complete; copy of ru-ru      |
 | `ru-by` | Русский (Беларусь)        | Complete; copy of ru-ru (no Russia-only wording to change) |
@@ -43,7 +44,7 @@ shared globally.
 | `bn-001` | বাংলা (বিশ্ব)             | Complete; bn-bd with a Friday-based work week |
 | `bn-in` | বাংলা (ভারত)              | Complete; same text as bn-001 |
 
-Planned order for new locales: id-my, en-gb-oxendict.
+Planned order for new locales: en-gb-oxendict.
 
 ## Layout
 
@@ -124,6 +125,7 @@ and slug matching accepts any characters except `/`.
 - id-id: Indonesian, addressing the reader as Anda; Indonesian slugs
   (e.g. `rapat`, `glosarium`, `norma-tim-dari-esther-derby`).
 - id-001: same text as id-id.
+- id-my: same text as id-id; the content has no Indonesia-specific references.
 - ru-ru: Russian, addressing the reader as вы; Cyrillic slugs (e.g. `встречи`,
   `глоссарий`, `командные-нормы-от-эстер-дерби`), NFC-normalized; people's names
   are transliterated with the original in brackets on first use, and company,
