@@ -418,8 +418,49 @@ const FR_STR = {
 	chooseLanguage: 'Choisir une langue'
 };
 
+const JA_STR = {
+	tagline: '人がどのように働くか、とくにチームとして一緒にどう働くか：原則、価値観、基本ルール、ワーキングアグリーメント、そしてチームワークのための100以上のヒント。',
+	translations: '翻訳：',
+	navHome: 'ホーム',
+	navArticles: '記事',
+	navGlossary: '用語集',
+	navMain: 'メインナビゲーション',
+	browseArticles: 'すべての記事（{count}）',
+	articlesHeading: 'すべての記事',
+	backToArticles: 'すべての記事',
+	editOnGitHub: 'GitHub でこのページを編集',
+	skipToContent: 'コンテンツへスキップ',
+	pickerLinks: 'ページ',
+	pickerSearch: '検索',
+	pickerSearchInput: '検索語',
+	pickerSearchSubmit: '検索',
+	pickerTheme: 'テーマ',
+	pickerLanguage: '言語',
+	pickerTextSize: '文字サイズ',
+	pickerShare: '共有',
+	shareCopyLink: 'リンクをコピー',
+	shareCopied: 'リンクをコピーしました',
+	shareCopyFailed: 'リンクをコピーできませんでした',
+	shareEmail: 'リンクをメールで送る',
+	shareLinkedin: 'LinkedIn で共有',
+	shareReddit: 'Reddit で共有',
+	shareBluesky: 'Bluesky で共有',
+	shareMastodon: 'Mastodon で共有',
+	searchTitle: '検索：{query}',
+	searchLoading: '検索中…',
+	searchUnavailable: '現在、検索は利用できません。',
+	searchResults: '{query} の検索結果：{count} 件',
+	searchResult: '{query} の検索結果：1 件',
+	searchNone: '語を減らすか別の語を試すか、すべての記事を見てください。',
+	footerAbout: '人がどのように働くか、とくにチームとして一緒にどう働くか',
+	footerNote: '提案や修正を歓迎します。issue またはプルリクエストを作成してください。',
+	notFoundTitle: 'ページが見つかりません',
+	notFoundText: 'このページは存在しません。移動したか、リンクに誤字があるのかもしれません。',
+	chooseLanguage: '言語を選択'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'ja-jp': JA_STR, 'ja-001': JA_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

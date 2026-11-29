@@ -46,11 +46,11 @@ test('locales', () => {
 	assert.equal(toTag('en-gb-oxendict'), 'en-GB-oxendict');
 	assert.equal(localeLabel('en-us'), 'English - United States');
 	assert.equal(localeLabel('en-001'), 'English');
-	assert.equal(routeForLanguages(['ja-JP', 'en-GB']), 'en-gb');
+	assert.equal(routeForLanguages(['sv-SE', 'en-GB']), 'en-gb');
 	assert.equal(routeForLanguages(['en-US']), 'en-us');
 	assert.equal(routeForLanguages(['en-AU']), 'en-001');
 	assert.equal(routeForLanguages(['cy']), 'cy-gb');
-	assert.equal(routeForLanguages(['ja-JP']), 'en-us');
+	assert.equal(routeForLanguages(['sv-SE']), 'en-us');
 	assert.equal(routeForLanguages(['zh-CN']), 'zh-cn');
 	assert.equal(routeForLanguages(['zh-TW']), 'zh-001');
 	assert.equal(localeLabel('zh-001'), '中文');
@@ -84,6 +84,10 @@ test('locales', () => {
 	assert.equal(routeForLanguages(['fr-CA']), 'fr-001');
 	assert.equal(localeLabel('fr-001'), 'Français');
 	assert.equal(pathForLocale('/en-us/meetings/', 'fr-fr'), '/fr-fr/réunions/');
+	assert.equal(routeForLanguages(['ja-JP']), 'ja-jp');
+	assert.equal(routeForLanguages(['ja']), 'ja-001');
+	assert.equal(localeLabel('ja-001'), '日本語');
+	assert.equal(pathForLocale('/en-us/meetings/', 'ja-jp'), '/ja-jp/会議/');
 	assert.equal(pathForLocale('/en-us/the-7-habits-of-highly-effective-people/', 'de-de'), '/de-de/die-7-wege-zur-effektivität/');
 	assert.equal(pathForLocale('/en-us/chat/', 'en-us'), '/en-us/chat/');
 	assert.equal(pathForLocale('/en-us/chat/', 'cy-gb'), '/cy-gb/sgwrsio/');

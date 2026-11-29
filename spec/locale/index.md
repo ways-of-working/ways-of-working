@@ -27,6 +27,8 @@ shared globally.
 | `ru-001` | Русский (мир)            | Complete; copy of ru-ru      |
 | `fr-fr` | Français (France)         | Complete; French translation, French slugs |
 | `fr-001` | Français (monde)         | Complete; copy of fr-fr      |
+| `ja-jp` | 日本語（日本）            | Complete; Japanese translation, Japanese slugs |
+| `ja-001` | 日本語（世界）           | Complete; copy of ja-jp      |
 
 Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
 
@@ -101,6 +103,12 @@ and slug matching accepts any characters except `/`.
   with hyphens in place of apostrophes; guillemets « » and a no-break space before
   `:` `;` `?` `!`; names, titles of cited works, and product names stay as written.
 - fr-001: same text as fr-fr.
+- ja-jp: Japanese in the polite です/ます style; slugs are Japanese (e.g. `会議`,
+  `用語集`, `エスター-ダービーのチーム規範`), NFC-normalized, with hyphens in place of
+  spaces and the middle dot; full-width punctuation (：？！（）); people's names are
+  in katakana with the original in brackets in page titles, and company, product,
+  and project names stay in Latin script.
+- ja-001: same text as ja-jp.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
