@@ -29,6 +29,8 @@ shared globally.
 | `fr-001` | Français (monde)         | Complete; copy of fr-fr      |
 | `ja-jp` | 日本語（日本）            | Complete; Japanese translation, Japanese slugs |
 | `ja-001` | 日本語（世界）           | Complete; copy of ja-jp      |
+| `ko-kr` | 한국어(대한민국)          | Complete; Korean translation, Hangul slugs |
+| `ko-001` | 한국어(세계)             | Complete; copy of ko-kr      |
 
 Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
 
@@ -109,6 +111,15 @@ and slug matching accepts any characters except `/`.
   in katakana with the original in brackets in page titles, and company, product,
   and project names stay in Latin script.
 - ja-001: same text as ja-jp.
+- ko-kr: Korean, polite style (-세요 / -습니다), addressing readers as 여러분 where
+  needed; slugs are Hangul with hyphens for spaces (e.g. `회의`, `용어집`,
+  `에스더-더비의-팀-규범`), NFC-normalized; people's names are in Hangul with the
+  original in brackets in page titles, and company, product, and project names
+  stay in Latin script.
+- ko-001: same text as ko-kr.
+- ja-jp, ko-kr: in Markdown, keep a bracketed original outside bold text
+  (`**원칙**(Principles)은`), because CommonMark does not close `**` after
+  punctuation that is followed directly by a letter.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

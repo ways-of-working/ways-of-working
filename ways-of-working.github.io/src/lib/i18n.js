@@ -459,8 +459,49 @@ const JA_STR = {
 	chooseLanguage: '言語を選択'
 };
 
+const KO_STR = {
+	tagline: '사람들이 어떻게 일하는지, 특히 팀으로 함께 어떻게 일하는지: 원칙, 가치, 기본 규칙, 업무 협약, 그리고 팀워크를 위한 100가지가 넘는 팁.',
+	translations: '번역: ',
+	navHome: '홈',
+	navArticles: '글',
+	navGlossary: '용어집',
+	navMain: '주 메뉴',
+	browseArticles: '모든 글 ({count})',
+	articlesHeading: '모든 글',
+	backToArticles: '모든 글',
+	editOnGitHub: 'GitHub에서 이 페이지 편집',
+	skipToContent: '본문으로 건너뛰기',
+	pickerLinks: '페이지',
+	pickerSearch: '검색',
+	pickerSearchInput: '검색어',
+	pickerSearchSubmit: '검색',
+	pickerTheme: '테마',
+	pickerLanguage: '언어',
+	pickerTextSize: '글자 크기',
+	pickerShare: '공유',
+	shareCopyLink: '링크 복사',
+	shareCopied: '링크를 복사했습니다',
+	shareCopyFailed: '링크를 복사할 수 없습니다',
+	shareEmail: '링크를 이메일로 보내기',
+	shareLinkedin: 'LinkedIn에 공유',
+	shareReddit: 'Reddit에 공유',
+	shareBluesky: 'Bluesky에 공유',
+	shareMastodon: 'Mastodon에 공유',
+	searchTitle: '검색: {query}',
+	searchLoading: '검색 중…',
+	searchUnavailable: '지금은 검색을 사용할 수 없습니다.',
+	searchResults: '{query} 검색 결과 {count}개',
+	searchResult: '{query} 검색 결과 1개',
+	searchNone: '검색어를 줄이거나 다른 단어를 써 보거나, 모든 글을 둘러보세요.',
+	footerAbout: '사람들이 어떻게 일하는지, 특히 팀으로 함께 어떻게 일하는지',
+	footerNote: '제안과 수정을 환영합니다. 이슈나 풀 리퀘스트를 열어 주세요.',
+	notFoundTitle: '페이지를 찾을 수 없습니다',
+	notFoundText: '이 페이지는 존재하지 않습니다. 옮겨졌거나 링크에 오타가 있을 수 있습니다.',
+	chooseLanguage: '언어 선택'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'ja-jp': JA_STR, 'ja-001': JA_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

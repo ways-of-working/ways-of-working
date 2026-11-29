@@ -4211,6 +4211,474 @@
 			}
 		]
 	},
+	"ko-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "한국어",
+		"pages": [
+			{
+				"slug": "Amazon의-빠른-의사-결정",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "Basecamp의-일과-팀-구성-방식",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "Calm-Business의-직장-커뮤니케이션-개선-전략",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "Cyranix의-소프트웨어-업무-조언",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "Employment-Hero의-온보딩-및-입문-체크리스트",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "Get-The-Picture의-효과적인-회의를-위한-기본-규칙",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "Giff-Constable의-팀-업무-협약-예시",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "Google의-소프트웨어-엔지니어링",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "Hacker-News의-프로젝트-관리-실천법",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "Stedi의-엔지니어링-불문율",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "가족인가-동료인가",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "공용-공간",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "나빌-S-쿠레시의-원칙",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "날짜-시간-형식",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "데이브-패커드의-11가지-간단한-규칙",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "데이브-패커드의-휴렛-패커드-관리자-대상-연설",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "매카시의-코어-프로토콜",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "비동기",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "상태-표시",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "상호성",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "선함",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "성공하는-Google-팀의-5가지-열쇠",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "성공하는-사람들의-7가지-습관",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "성찰",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "수신호",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "스케일드-애자일-프레임워크-SAFe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "스티브-잡스의-사람은-통째로-온다",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "슬라바-아흐메체트의-진행-상황-보고-방법",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "실용적인-오픈-소스-기여자",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "안전",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "에스더-더비의-팀-규범",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "오리엔테이션",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "용어집",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "우리의-가치-ZOE에서-일한다는-것",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "유대감-형성",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "이메일",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "일대일-면담",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "일론-머스크의-테슬라-기본-규칙",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "일정",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "자격-증명",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "제리-페렌치오의-행동-규칙",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "제인-해스컬의-업무-협약",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "존-페리-발로의-어른의-원칙",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "존중",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "집중",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "채팅",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "커뮤니케이션",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "케빈-켈리의-101가지-추가-조언",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "토론",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "트리-브레센의-기본-규칙",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "패트릭-뉴먼의-엔지니어링-관리-체크리스트",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "폴-그레이엄의-메이커의-일정-매니저의-일정",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "프로젝트",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "피드백",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "하루-세션-일정표",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "협력자",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "회의",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			}
+		]
+	},
+	"ko-kr": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "한국어 - 대한민국",
+		"pages": [
+			{
+				"slug": "Amazon의-빠른-의사-결정",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "Basecamp의-일과-팀-구성-방식",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "Calm-Business의-직장-커뮤니케이션-개선-전략",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "Cyranix의-소프트웨어-업무-조언",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "Employment-Hero의-온보딩-및-입문-체크리스트",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "Get-The-Picture의-효과적인-회의를-위한-기본-규칙",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "Giff-Constable의-팀-업무-협약-예시",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "Google의-소프트웨어-엔지니어링",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "Hacker-News의-프로젝트-관리-실천법",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "Stedi의-엔지니어링-불문율",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "가족인가-동료인가",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "공용-공간",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "나빌-S-쿠레시의-원칙",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "날짜-시간-형식",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "데이브-패커드의-11가지-간단한-규칙",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "데이브-패커드의-휴렛-패커드-관리자-대상-연설",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "매카시의-코어-프로토콜",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "비동기",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "상태-표시",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "상호성",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "선함",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "성공하는-Google-팀의-5가지-열쇠",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "성공하는-사람들의-7가지-습관",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "성찰",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "수신호",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "스케일드-애자일-프레임워크-SAFe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "스티브-잡스의-사람은-통째로-온다",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "슬라바-아흐메체트의-진행-상황-보고-방법",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "실용적인-오픈-소스-기여자",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "안전",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "에스더-더비의-팀-규범",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "오리엔테이션",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "용어집",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "우리의-가치-ZOE에서-일한다는-것",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "유대감-형성",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "이메일",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "일대일-면담",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "일론-머스크의-테슬라-기본-규칙",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "일정",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "자격-증명",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "제리-페렌치오의-행동-규칙",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "제인-해스컬의-업무-협약",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "존-페리-발로의-어른의-원칙",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "존중",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "집중",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "채팅",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "커뮤니케이션",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "케빈-켈리의-101가지-추가-조언",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "토론",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "트리-브레센의-기본-규칙",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "패트릭-뉴먼의-엔지니어링-관리-체크리스트",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "폴-그레이엄의-메이커의-일정-매니저의-일정",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "프로젝트",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "피드백",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "하루-세션-일정표",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "협력자",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "회의",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			}
+		]
+	},
 	"ru-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "Русский",
