@@ -33,12 +33,13 @@ shared globally.
 | `ru-001` | Русский (мир)            | Complete; copy of ru-ru      |
 | `fr-fr` | Français (France)         | Complete; French translation, French slugs |
 | `fr-001` | Français (monde)         | Complete; copy of fr-fr      |
+| `fr-ca` | Français (Canada)         | Complete; fr-fr adapted to Quebec (courriel, cellulaire, gestionnaire) |
 | `ja-jp` | 日本語（日本）            | Complete; Japanese translation, Japanese slugs |
 | `ja-001` | 日本語（世界）           | Complete; copy of ja-jp      |
 | `ko-kr` | 한국어(대한민국)          | Complete; Korean translation, Hangul slugs |
 | `ko-001` | 한국어(세계)             | Complete; copy of ko-kr      |
 
-Planned order for new locales: fr-ca, ru-by, bn-bd, bn-001, bn-in, id-my, en-gb-oxendict.
+Planned order for new locales: ru-by, bn-bd, bn-001, bn-in, id-my, en-gb-oxendict.
 
 ## Layout
 
@@ -129,6 +130,9 @@ and slug matching accepts any characters except `/`.
   with hyphens in place of apostrophes; guillemets « » and a no-break space before
   `:` `;` `?` `!`; names, titles of cited works, and product names stay as written.
 - fr-001: same text as fr-fr.
+- fr-ca: fr-fr adapted to Quebec usage: courriel (slug `courriel`), téléphone
+  cellulaire, stationnement, fin de semaine, dîner (lunch) and souper (dinner),
+  gestionnaire (slugs too), remue-méninges, billets, balados; still vous.
 - ja-jp: Japanese in the polite です/ます style; slugs are Japanese (e.g. `会議`,
   `用語集`, `エスター-ダービーのチーム規範`), NFC-normalized, with hyphens in place of
   spaces and the middle dot; full-width punctuation (：？！（）); people's names are
