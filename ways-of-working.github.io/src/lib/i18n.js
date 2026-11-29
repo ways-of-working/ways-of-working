@@ -167,8 +167,50 @@ const HI_IN = {
 	chooseLanguage: 'भाषा चुनें'
 };
 
+/** @type {Partial<Strings>} */
+const AR_001 = {
+	tagline: 'كيف يعمل الناس، ولا سيما معًا ضمن فرق: المبادئ، والقيم، والقواعد الأساسية، واتفاقيات العمل، وأكثر من 100 نصيحة للعمل الجماعي.',
+	translations: 'الترجمات: ',
+	navHome: 'الرئيسية',
+	navArticles: 'المقالات',
+	navGlossary: 'المسرد',
+	navMain: 'الرئيسي',
+	browseArticles: 'تصفّح جميع المقالات ({count})',
+	articlesHeading: 'جميع المقالات',
+	backToArticles: 'جميع المقالات',
+	editOnGitHub: 'حرّر هذه الصفحة على GitHub',
+	skipToContent: 'انتقل إلى المحتوى',
+	pickerLinks: 'الصفحات',
+	pickerSearch: 'البحث',
+	pickerSearchInput: 'كلمات البحث',
+	pickerSearchSubmit: 'ابحث',
+	pickerTheme: 'السمة',
+	pickerLanguage: 'اللغة',
+	pickerTextSize: 'حجم النص',
+	pickerShare: 'مشاركة',
+	shareCopyLink: 'انسخ الرابط',
+	shareCopied: 'تم نسخ الرابط',
+	shareCopyFailed: 'تعذّر نسخ الرابط',
+	shareEmail: 'أرسل الرابط بالبريد الإلكتروني',
+	shareLinkedin: 'شارك على LinkedIn',
+	shareReddit: 'شارك على Reddit',
+	shareBluesky: 'شارك على Bluesky',
+	shareMastodon: 'شارك على Mastodon',
+	searchTitle: 'البحث: {query}',
+	searchLoading: 'جارٍ البحث…',
+	searchUnavailable: 'البحث غير متاح حاليًا.',
+	searchResults: '{count} نتيجة لـ {query}',
+	searchResult: 'نتيجة واحدة لـ {query}',
+	searchNone: 'جرّب كلمات أقل أو مختلفة، أو تصفّح جميع المقالات.',
+	footerAbout: 'كيف يعمل الناس، ولا سيما معًا ضمن فرق',
+	footerNote: 'نرحّب بالاقتراحات والتصحيحات: افتح مسألة (issue) أو طلب سحب (pull request).',
+	notFoundTitle: 'الصفحة غير موجودة',
+	notFoundText: 'هذه الصفحة غير موجودة. ربما نُقلت، أو كُتب الرابط خطأً.',
+	chooseLanguage: 'اختر لغة'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001 };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

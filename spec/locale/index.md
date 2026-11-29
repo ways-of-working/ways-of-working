@@ -15,9 +15,9 @@ shared globally.
 | `zh-001` | 中文（世界）             | Complete; copy of zh-cn      |
 | `hi-in` | हिन्दी (भारत)              | Complete; Hindi translation, Devanagari slugs |
 | `hi-001` | हिन्दी (विश्व)             | Complete; copy of hi-in      |
+| `ar-001` | العربية (العالم)          | Complete; Modern Standard Arabic, Arabic slugs, right-to-left |
 
-Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb),
-ar-001.
+Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
 
 ## Layout
 
@@ -63,6 +63,10 @@ and slug matching accepts any characters except `/`.
   with the original in brackets on first use, and company, product, and project
   names stay in Latin script.
 - hi-001: same text as hi-in.
+- ar-001: Modern Standard Arabic, written right to left (`dir="rtl"`); slugs
+  are Arabic (e.g. `الاجتماعات`, `المسرد`, `معايير-الفريق-من-إستر-ديربي`),
+  NFC-normalized; people's names are transliterated with the original in
+  brackets on first use, and company, product, and project names stay in Latin script.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

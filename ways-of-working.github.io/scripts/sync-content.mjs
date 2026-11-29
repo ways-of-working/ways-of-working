@@ -9,6 +9,7 @@
 // parent repository; the copies are committed.
 //   pnpm run content
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { computeLocaleLabel } from '../src/lib/locale-label.js';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
@@ -35,7 +36,7 @@ const peer = (/** @type {string} */ dir) => {
 };
 
 rmSync(out, { recursive: true, force: true });
-/** @type {Record<string, {peer: string, pages: {slug: string, peer: string}[]}>} */
+/** @type {Record<string, {peer: string, label: string, pages: {slug: string, peer: string}[]}>} */
 const tree = {};
 for (const code of dirs(locales).filter((d) => /^[a-z]{2,3}(-[a-z0-9]{2,8})*$/.test(d))) {
 	const src = path.join(locales, code);
@@ -49,7 +50,7 @@ for (const code of dirs(locales).filter((d) => /^[a-z]{2,3}(-[a-z0-9]{2,8})*$/.t
 		copyFileSync(path.join(src, slug, 'index.md'), path.join(out, code, slug, 'index.md'));
 		pages.push({ slug, peer: peer(path.join(src, slug)) });
 	}
-	tree[code] = { peer: peer(src), pages };
+	tree[code] = { peer: peer(src), label: computeLocaleLabel(code), pages };
 	console.log(`sync-content: ${code}: index.md and ${pages.length} topics`);
 }
 writeFileSync(path.join(site, 'src/lib/locale-pages.json'), JSON.stringify(tree, null, '\t') + '\n');
