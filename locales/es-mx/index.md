@@ -39,8 +39,8 @@ Panoramas generales:
 
 Repositorios de apoyo:
 
-- [Liderazgo (Leadership)](https://github.com/joelparkerhenderson/leadership/)
-- [Principios (Principles)](https://github.com/joelparkerhenderson/principles/)
+- [Liderazgo](https://github.com/joelparkerhenderson/leadership/)
+- [Principios](https://github.com/joelparkerhenderson/principles/)
 
 Artículos de apoyo:
 
