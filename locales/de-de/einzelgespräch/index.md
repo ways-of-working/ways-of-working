@@ -2,12 +2,12 @@
 
 Einzelgespräche (1:1) sind die Grundlage einer wirksamen Teamkultur: ein geschützter Raum, um Vertrauen aufzubauen, Blockaden zu beseitigen und sich auf Ziele auszurichten, statt nur den Status zu berichten. Wer diese Termine als gemeinsame "Arbeitsweise" statt als Routine-Checkliste behandelt, verbessert direkt Leistung, Engagement und Bindung der Mitarbeitenden. [1, 2, 3, 4]
 
-- Der Mensch zuerst: Widme die ersten Minuten dem persönlichen Wohlbefinden und dem Leben außerhalb der Arbeit.
+- Der Mensch zuerst: Widmen Sie die ersten Minuten dem persönlichen Wohlbefinden und dem Leben außerhalb der Arbeit.
 - Die Mitarbeiterin oder der Mitarbeiter führt: Die berichtende Person sollte den Großteil des Gesprächs lenken.
-- Kein Statusbericht: Nutze asynchrone Kanäle für tägliche Aufgaben; nutze 1:1s für tiefere Abstimmung.
-- Psychologische Sicherheit: Halte den Raum streng vertraulich, um ehrliche, offene Gespräche zu fördern.
+- Kein Statusbericht: Nutzen Sie asynchrone Kanäle für tägliche Aufgaben; nutzen Sie 1:1s für tiefere Abstimmung.
+- Psychologische Sicherheit: Halten Sie den Raum streng vertraulich, um ehrliche, offene Gespräche zu fördern.
 
-Sorge für einen ausgewogenen Informationsfluss:
+Sorgen Sie für einen ausgewogenen Informationsfluss:
 
 * Der Check-in (5 Min.): menschliche Verbindung, Wohlbefinden und Stimmung.
 * Die Liste der Mitarbeiterin oder des Mitarbeiters (10 Min.): Hindernisse, dringende Fragen, benötigte Unterstützung und jüngste Erfolge.
@@ -16,17 +16,17 @@ Sorge für einen ausgewogenen Informationsfluss:
 
 ## Bewährte Praktiken für hybride Teams
 
-* Gemeinsame Dokumente: Pflegt eine fortlaufende digitale Agenda, in die beide Seiten vor dem Treffen Themen eintragen.
-* Formate passend zur Energie: Probiere andere Formate aus, etwa Telefonate beim Spazierengehen, um Bildschirmmüdigkeit entgegenzuwirken.
-* Radikale Offenheit (Radical Candor): Baue kontinuierliche Feedbackschleifen auf, damit Leistungskorrekturen sofort ankommen und Jahresgespräche vorhersehbar werden. [1, 3, 6, 12, 13]
+* Gemeinsame Dokumente: Pflegen Sie eine fortlaufende digitale Agenda, in die beide Seiten vor dem Treffen Themen eintragen.
+* Formate passend zur Energie: Probieren Sie andere Formate aus, etwa Telefonate beim Spazierengehen, um Bildschirmmüdigkeit entgegenzuwirken.
+* Radikale Offenheit (Radical Candor): Bauen Sie kontinuierliche Feedbackschleifen auf, damit Leistungskorrekturen sofort ankommen und Jahresgespräche vorhersehbar werden. [1, 3, 6, 12, 13]
 
-Ich passe meine nächste Antwort an. Sag mir einfach:
+Ich passe meine nächste Antwort an. Sagen Sie mir einfach:
 
-* Deine konkrete Rolle (Führungskraft oder Mitarbeitende)
+* Ihre konkrete Rolle (Führungskraft oder Mitarbeitende)
 * Den Arbeitsstil des Teams (remote, im Büro oder hybrid)
 * Das aktuelle Hauptproblem (Engagement, die Statusbericht-Falle oder Terminplanung)
 
-Antworte einfach mit deiner Wahl oder gib eine neue Frage ein, um fortzufahren.
+Antworten Sie einfach mit Ihrer Wahl oder geben Sie eine neue Frage ein, um fortzufahren.
 
 [1] [https://www.small-improvements.com](https://www.small-improvements.com/resources/1-on-1-meetings/)
 [2] [https://www.youtube.com](https://www.youtube.com/watch?v=zYBu6b3mgyE&t=5)

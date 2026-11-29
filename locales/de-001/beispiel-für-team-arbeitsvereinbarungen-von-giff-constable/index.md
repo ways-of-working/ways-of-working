@@ -2,7 +2,7 @@
 
 [Taktisch werden: Arbeitsvereinbarungen für Produktteams](https://giffconstable.com/2016/03/getting-tactical-product-team-working-agreements/)
 
-"Wir reden viel darüber, wie Annahmen im Geschäft dich umbringen können. Aber Annahmen im Team können dasselbe tun. Eine der besten Möglichkeiten, eine transparente Kultur mit wenig Politik zu bewahren, ist, alles so sichtbar und explizit wie möglich zu halten. Das gilt für Strategie, Vision und Werte, aber auch für Arbeitsmethoden."
+"Wir reden viel darüber, wie Annahmen im Geschäft Sie umbringen können. Aber Annahmen im Team können dasselbe tun. Eine der besten Möglichkeiten, eine transparente Kultur mit wenig Politik zu bewahren, ist, alles so sichtbar und explizit wie möglich zu halten. Das gilt für Strategie, Vision und Werte, aber auch für Arbeitsmethoden."
 
 [Beispiel für die Team-Arbeitsvereinbarung](https://docs.google.com/spreadsheets/d/1EYkSwnKVh_Y9207c_2FYSILXA6U-vUVq73hHmIe-yT0/edit?usp=sharing)
 
@@ -84,5 +84,5 @@ Deployment:
 
 Weitere Vereinbarungen:
 
-* Unterstelle gute Absichten, aber halte immer Ausschau nach Möglichkeiten, den Prozess zu verbessern
-* Seid füreinander präsent, auch wenn ihr remote arbeitet
+* Unterstellen Sie gute Absichten, aber halten Sie immer Ausschau nach Möglichkeiten, den Prozess zu verbessern
+* Seien Sie füreinander präsent, auch wenn Sie remote arbeiten

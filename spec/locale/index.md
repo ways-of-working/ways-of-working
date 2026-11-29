@@ -119,7 +119,7 @@ and slug matching accepts any characters except `/`.
   such as "Use", "Sea", "Hágase"), and a group as ustedes, including in quoted
   example phrases; proverbs such as "Zapatero, a tus zapatos" and cited
   titles stay as written.
-- de-de: German, addressing the reader as du (the Packard speech uses Sie);
+- de-de: German, addressing the reader formally as Sie throughout;
   German slugs with umlauts (e.g. `meetings`, `glossar`, `die-7-wege-zur-effektivität`).
 - de-001: same text as de-de.
 - id-id: Indonesian, addressing the reader as Anda; Indonesian slugs

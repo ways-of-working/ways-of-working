@@ -38,7 +38,7 @@ Meiner Erfahrung nach ist es sehr schwer, all das gleichzeitig zu erreichen, abe
 
 2. Gruppen, die von der Arbeit des Teams abhängen, können sich auf die Zusagen des Teams verlassen.
 
-3. Wichtige Partnerteams wissen genau, wie sie dein Team bitten können, eine Arbeit zu priorisieren, und sehen transparent, welche Abwägungen damit verbunden sind.
+3. Wichtige Partnerteams wissen genau, wie sie Ihr Team bitten können, eine Arbeit zu priorisieren, und sehen transparent, welche Abwägungen damit verbunden sind.
 
 4. Das Team kann erreichen, dass Teams, von denen es abhängt, benötigte Arbeit priorisieren, mit der vernünftigen Erwartung, dass Zusagen eingehalten werden.
 
@@ -59,17 +59,17 @@ Meiner Erfahrung nach ist es sehr schwer, all das gleichzeitig zu erreichen, abe
 
 2. Die direkte Führung/Führungskette ist angemessen in Probleme eingebunden, die besondere Aufmerksamkeit brauchen
 
-3. Du kannst dich für bestimmte Priorisierungsentscheidungen einsetzen; Prioritäten werden transparent gesetzt
+3. Sie können sich für bestimmte Priorisierungsentscheidungen einsetzen; Prioritäten werden transparent gesetzt
 
 4. Klare Einigkeit über Ziele und die Definition von Erfolg.
 
 
-## Abschnitt 4: Dich selbst führen
+## Abschnitt 4: Sich selbst führen
 
-1. Deine eigenen Grenzen zwischen Arbeit und Privatleben werden respektiert.
+1. Ihre eigenen Grenzen zwischen Arbeit und Privatleben werden respektiert.
 
-2. Deine kurz- und langfristigen beruflichen Ziele sind schriftlich festgehalten.
+2. Ihre kurz- und langfristigen beruflichen Ziele sind schriftlich festgehalten.
 
-3. Du stagnierst nicht, auch wenn deine kurzfristigen beruflichen Ziele keine Beförderung beinhalten.
+3. Sie stagnieren nicht, auch wenn Ihre kurzfristigen beruflichen Ziele keine Beförderung beinhalten.
 
 4. Wirkung zeigt sich vor allem in den Erfolgen des Teams und im Wachstum der Teammitglieder.

@@ -8,18 +8,18 @@ Für Rückfragen: Alle können jederzeit um Klärung bitten, indem sie mit einer
 
 Für eine Auszeit: Alle können jederzeit um eine Auszeit bitten, indem sie mit beiden Händen das Zeichen "T" formen. Alle halten an. Die Moderation übernimmt. Die Moderation und die bittende Person klären es miteinander.
 
-Um das Wort bitten: Hebe die offene Hand. Alle lassen die Person sprechen, wenn sie an der Reihe ist.
+Um das Wort bitten: Heben Sie die offene Hand. Alle lassen die Person sprechen, wenn sie an der Reihe ist.
 
-Ich verstehe: Mache das "OK"-Zeichen.
+Ich verstehe: Machen Sie das "OK"-Zeichen.
 
-Ich verstehe nicht: Hebe die offene Hand vor die Brust, Handfläche nach vorn, und bewege sie hin und her.
+Ich verstehe nicht: Heben Sie die offene Hand vor die Brust, Handfläche nach vorn, und bewegen Sie sie hin und her.
 
-Bitte lauter: Hebe die offene Hand ans Ohr, Handfläche nach vorn, damit die Moderation und/oder die sprechende Person es bemerkt. Das kann "Bitte schalte dein Mikrofon ein" bedeuten.
+Bitte lauter: Heben Sie die offene Hand ans Ohr, Handfläche nach vorn, damit die Moderation und/oder die sprechende Person es bemerkt. Das kann "Bitte schalten Sie Ihr Mikrofon ein" bedeuten.
 
-Bitte leiser: Mache mit dem Zeigefinger an den Lippen das "Pst"-Zeichen. Das kann "Bitte schalte dein Mikrofon aus" bedeuten.
+Bitte leiser: Machen Sie mit dem Zeigefinger an den Lippen das "Pst"-Zeichen. Das kann "Bitte schalten Sie Ihr Mikrofon aus" bedeuten.
 
-Bitte stopp/anhalten/warten: Halte die geschlossene Faust hoch, Finger nach vorn.
+Bitte stopp/anhalten/warten: Halten Sie die geschlossene Faust hoch, Finger nach vorn.
 
-Ich tippe im Chat: Zeige deine Hand und bewege die Finger, als würdest du auf einer Tastatur tippen.
+Ich tippe im Chat: Zeigen Sie Ihre Hand und bewegen Sie die Finger, als würden Sie auf einer Tastatur tippen.
 
-Zeitcheck: Zeige auf dein Handgelenk. Das bedeutet: Bitte beachtet, dass ein Zeitlimit naht.
+Zeitcheck: Zeigen Sie auf Ihr Handgelenk. Das bedeutet: Bitte beachten Sie, dass ein Zeitlimit naht.

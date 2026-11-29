@@ -2,9 +2,9 @@
 
 Teambildung ist gut und wertvoll, weil sie Kommunikation, Vertrauen und Teamarbeit verbessert.
 
-Probiere verschiedene Arten von Teamevents aus, etwa All-Hands, Kick-offs, Offsites, Ausflüge, unterhaltsame Events usw.
+Probieren Sie verschiedene Arten von Teamevents aus, etwa All-Hands, Kick-offs, Offsites, Ausflüge, unterhaltsame Events usw.
 
-Respektiere die Unterschiede der Menschen. Beispiele: Wer bei den Anonymen Alkoholikern ist, kann vielleicht nicht auf ein Bier in eine Bar gehen; wer Kinder hat, kann vielleicht nicht an Events nach Feierabend teilnehmen; wer andere Verpflichtungen hat, kann vielleicht nicht an spontanen Events teilnehmen.
+Respektieren Sie die Unterschiede der Menschen. Beispiele: Wer bei den Anonymen Alkoholikern ist, kann vielleicht nicht auf ein Bier in eine Bar gehen; wer Kinder hat, kann vielleicht nicht an Events nach Feierabend teilnehmen; wer andere Verpflichtungen hat, kann vielleicht nicht an spontanen Events teilnehmen.
 
 
 ## All-Hands

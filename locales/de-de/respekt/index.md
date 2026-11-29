@@ -1,22 +1,22 @@
 # Arbeitsweisen für Respekt
 
-Unterstelle gute Absichten.
+Unterstellen Sie gute Absichten.
 
-Diskutiere über das Thema, nicht über die Person.
+Diskutieren Sie über das Thema, nicht über die Person.
 
-Prüfe Annahmen und Schlussfolgerungen.
+Prüfen Sie Annahmen und Schlussfolgerungen.
 
-Kritisiere die Idee, nicht die Person, die sie vorschlägt.
+Kritisieren Sie die Idee, nicht die Person, die sie vorschlägt.
 
-Fordert einander respektvoll heraus.
+Fordern Sie einander respektvoll heraus.
 
 Schweigen bedeutet weder Zustimmung noch Ablehnung.
 
-Versuche, die Stärken und auch die Schwächen der anderen zu verstehen.
+Versuchen Sie, die Stärken und auch die Schwächen der anderen zu verstehen.
 
-Wenn dich etwas verwirrt, stelle so bald wie möglich Fragen.
+Wenn Sie etwas verwirrt, stellen Sie so bald wie möglich Fragen.
 
-Wenn dich etwas kränkt, sprich es so bald wie möglich an.
+Wenn Sie etwas kränkt, sprechen Sie es so bald wie möglich an.
 
 Aggression oder persönliche Angriffe sind nicht in Ordnung und werden sofort unterbunden.
 

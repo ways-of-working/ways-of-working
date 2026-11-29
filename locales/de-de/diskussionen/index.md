@@ -1,54 +1,54 @@
 # Arbeitsweisen für Diskussionen, Foren, Chats usw.
 
-Ermutige alle, sich voll zu beteiligen.
+Ermutigen Sie alle, sich voll zu beteiligen.
 
-Höre aktiv und aufmerksam zu.
+Hören Sie aktiv und aufmerksam zu.
 
-Baue auf den Beiträgen der anderen auf, um zu einem gemeinsamen Verständnis zu kommen.
+Bauen Sie auf den Beiträgen der anderen auf, um zu einem gemeinsamen Verständnis zu kommen.
 
-Respektiere Vertraulichkeit.
+Respektieren Sie Vertraulichkeit.
 
-Suche die Debatte.
+Suchen Sie die Debatte.
 
-Halte Ablenkungen gering.
+Halten Sie Ablenkungen gering.
 
-Sag, was du denkst.
+Sagen Sie, was Sie denken.
 
 Meinungsverschiedenheiten sind natürlich und nützlich.
 
-Widersprich unter vier Augen und tritt öffentlich geschlossen auf.
+Widersprechen Sie unter vier Augen und treten Sie öffentlich geschlossen auf.
 
-Bitte um Klärung, wenn du verwirrt bist.
+Bitten Sie um Klärung, wenn Sie verwirrt sind.
 
-Unterbrich nicht, es sei denn, du moderierst.
+Unterbrechen Sie nicht, es sei denn, Sie moderieren.
 
-Übernimm Verantwortung für die Qualität der Diskussion.
+Übernehmen Sie Verantwortung für die Qualität der Diskussion.
 
-Bleib beim Thema, schweife nicht ab.
+Bleiben Sie beim Thema, schweifen Sie nicht ab.
 
-Achte darauf, wie detailliert die Diskussion sein muss.
+Achten Sie darauf, wie detailliert die Diskussion sein muss.
 
-Erkenne, wann eine Diskussion außerhalb des Meetings weitergeführt werden sollte.
+Erkennen Sie, wann eine Diskussion außerhalb des Meetings weitergeführt werden sollte.
 
-Äußere keine Meinungen ohne Belege.
+Äußern Sie keine Meinungen ohne Belege.
 
-Vermeide Herabsetzungen, auch scherzhafte.
+Vermeiden Sie Herabsetzungen, auch scherzhafte.
 
 Keine Nebengespräche.
 
-Teile die Redezeit; dominiere die Diskussion nicht.
+Teilen Sie die Redezeit; dominieren Sie die Diskussion nicht.
 
-Sprich für dich, nicht im Namen anderer.
+Sprechen Sie für sich, nicht im Namen anderer.
 
-Sprich aus deiner eigenen Erfahrung, ohne zu verallgemeinern.
+Sprechen Sie aus Ihrer eigenen Erfahrung, ohne zu verallgemeinern.
 
-Höre mit offenem Geist zu, bevor du sprichst.
+Hören Sie mit offenem Geist zu, bevor Sie sprechen.
 
 Es spricht immer nur eine Person.
 
-Übernimm Verantwortung für das, was du im Meeting brauchst.
+Übernehmen Sie Verantwortung für das, was Sie im Meeting brauchen.
 
-Lass die Gruppe wissen, ob und wann du teilnimmst.
+Lassen Sie die Gruppe wissen, ob und wann Sie teilnehmen.
 
 Handys sind aus oder stumm geschaltet.
 

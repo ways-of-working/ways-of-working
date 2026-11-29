@@ -327,9 +327,9 @@ const DE_STR = {
 	searchUnavailable: 'Die Suche ist gerade nicht verfügbar.',
 	searchResults: '{count} Ergebnisse für {query}',
 	searchResult: '1 Ergebnis für {query}',
-	searchNone: 'Versuche es mit weniger oder anderen Wörtern, oder sieh dir alle Artikel an.',
+	searchNone: 'Versuchen Sie es mit weniger oder anderen Wörtern, oder sehen Sie sich alle Artikel an.',
 	footerAbout: 'wie Menschen arbeiten, vor allem gemeinsam in Teams',
-	footerNote: 'Vorschläge und Korrekturen sind willkommen: Eröffne ein Issue oder einen Pull Request.',
+	footerNote: 'Vorschläge und Korrekturen sind willkommen: Eröffnen Sie ein Issue oder einen Pull Request.',
 	notFoundTitle: 'Seite nicht gefunden',
 	notFoundText: 'Diese Seite gibt es nicht. Vielleicht wurde sie verschoben, oder der Link ist falsch geschrieben.',
 	chooseLanguage: 'Sprache wählen'

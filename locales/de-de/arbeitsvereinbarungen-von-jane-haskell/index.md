@@ -30,56 +30,56 @@ Arbeitsvereinbarungen sind am wirksamsten, wenn sie:
 
 Weitere Beispiele für Arbeitsvereinbarungen sind:
 
-* Teile alle relevanten Informationen
+* Teilen Sie alle relevanten Informationen
 
-* Wenn du ein Meeting verpasst, trage die in deiner Abwesenheit getroffenen Entscheidungen mit
+* Wenn Sie ein Meeting verpassen, tragen Sie die in Ihrer Abwesenheit getroffenen Entscheidungen mit
 
-* Bleib beim Thema; bleib bei der Aufgabe
+* Bleiben Sie beim Thema; bleiben Sie bei der Aufgabe
 
-* Sei konstruktiv
+* Seien Sie konstruktiv
 
-* Hört einander zu
+* Hören Sie einander zu
 
-* Halte Zeitrahmen ein
+* Halten Sie Zeitrahmen ein
 
-* Halte Zeit und Agenda ein
+* Halten Sie Zeit und Agenda ein
 
-* Beginne und beende Meetings pünktlich
+* Beginnen und beenden Sie Meetings pünktlich
 
-* Geh Risiken ein
+* Gehen Sie Risiken ein
 
 * Alle Ideen sind gültig
 
 * Für Zuspätkommende wird nichts wiederholt
 
-* Höre mit offenem Geist zu, bevor du sprichst
+* Hören Sie mit offenem Geist zu, bevor Sie sprechen
 
 * Keine Nebengespräche
 
-* Beteilige dich voll
+* Beteiligen Sie sich voll
 
-* Denke kreativ
+* Denken Sie kreativ
 
-* Teile die Verantwortung für die Wirksamkeit des Meetings; erinnere die Gruppe bei Bedarf an ihre eigenen Leitlinien
+* Teilen Sie die Verantwortung für die Wirksamkeit des Meetings; erinnern Sie die Gruppe bei Bedarf an ihre eigenen Leitlinien
 
-* Respektiere und teile die Redezeit
+* Respektieren und teilen Sie die Redezeit
 
-* Fasse dich kurz: Teile die Redezeit
+* Fassen Sie sich kurz: Teilen Sie die Redezeit
 
-* Sprich für dich, nicht im Namen anderer
+* Sprechen Sie für sich, nicht im Namen anderer
 
 * Meinungsverschiedenheiten sind natürlich und nützlich
 
 * Es spricht immer nur eine Person
 
-* Übernimm Verantwortung für das, was du im Meeting brauchst
+* Übernehmen Sie Verantwortung für das, was Sie im Meeting brauchen
 
-* Ermutige alle, sich zu beteiligen
+* Ermutigen Sie alle, sich zu beteiligen
 
-* Lass die Gruppe wissen, ob und wann du teilnimmst
+* Lassen Sie die Gruppe wissen, ob und wann Sie teilnehmen
 
 * Handys sind aus oder stumm geschaltet
 
-* Respektiere Vertraulichkeit, wo angebracht
+* Respektieren Sie Vertraulichkeit, wo angebracht
 
-* Hab Spaß
+* Haben Sie Spaß

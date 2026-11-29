@@ -2,102 +2,102 @@
 
 [Quelle](https://employmenthero.com/wp-content/uploads/2021/06/Onboarding-Checklist-Employment-Hero.pdf)
 
-Diese Onboarding-Checkliste hilft, wenn neue Mitarbeitende in deinem Unternehmen anfangen.
+Diese Onboarding-Checkliste hilft, wenn neue Mitarbeitende in Ihrem Unternehmen anfangen.
 
 ## Vor dem ersten Arbeitstag
 
 **Allgemeine Kommunikation**:
 
-- [ ] Schicke den Vertrag und weitere Richtlinien für Mitarbeitende
+- [ ] Schicken Sie den Vertrag und weitere Richtlinien für Mitarbeitende
 
-- [ ] Schicke eine Willkommensnachricht der Personalabteilung mit Unternehmenshintergrund, Kultur, Vision, Mission, Werten, Zielen, Teamstruktur, Benefits usw.
+- [ ] Schicken Sie eine Willkommensnachricht der Personalabteilung mit Unternehmenshintergrund, Kultur, Vision, Mission, Werten, Zielen, Teamstruktur, Benefits usw.
 
-- [ ] Informiere die betroffenen Teams, dass du einer Kandidatin oder einem Kandidaten ein Angebot geschickt hast
+- [ ] Informieren Sie die betroffenen Teams, dass Sie einer Kandidatin oder einem Kandidaten ein Angebot geschickt hast
 
-- [ ] Teile deinen Teams den Starttermin mit
+- [ ] Teilen Sie Ihren Teams den Starttermin mit
 
-- [ ] Benenne in deiner Organisation eine Patin, einen Paten oder eine Mentorin bzw. einen Mentor, auf die sich die neue Person verlassen kann, um sich zurechtzufinden und Fragen zu klären
+- [ ] Benennen Sie in Ihrer Organisation eine Patin, einen Paten oder eine Mentorin bzw. einen Mentor, auf die sich die neue Person verlassen kann, um sich zurechtzufinden und Fragen zu klären
 
-- [ ] Schicke vor dem Starttermin eine Willkommens-E-Mail, in der du die neue Person dem Team vorstellst
+- [ ] Schicken Sie vor dem Starttermin eine Willkommens-E-Mail, in der Sie die neue Person dem Team vorstellst
 
-- [ ] Stelle ein persönliches Willkommenspaket mit Snacks, Firmenartikeln, Benefits und Unterlagen zusammen, das die neue Person am ersten Tag bekommt oder das remote Arbeitenden per Kurier geschickt wird
+- [ ] Stellen Sie ein persönliches Willkommenspaket mit Snacks, Firmenartikeln, Benefits und Unterlagen zusammen, das die neue Person am ersten Tag bekommt oder das remote Arbeitenden per Kurier geschickt wird
 
 **Arbeitsplatz**:
 
-- [ ] Bereite den Arbeitsbereich und das Büro der neuen Person vor und stattet sie mit Material aus
+- [ ] Bereiten Sie den Arbeitsbereich und das Büro der neuen Person vor und statten Sie sie mit Material aus
 
-- [ ] Bestelle passende Zugangsschlüssel/Sicherheitskarten und stelle sicher, dass sie funktionieren
+- [ ] Bestellen Sie passende Zugangsschlüssel/Sicherheitskarten und stellen Sie sicher, dass sie funktionieren
 
-- [ ] Bestelle Visitenkarten (falls zutreffend)
+- [ ] Bestellen Sie Visitenkarten (falls zutreffend)
 
-- [ ] Kümmere dich bei Bedarf um einen Parkplatz
+- [ ] Kümmern Sie sich bei Bedarf um einen Parkplatz
 
-- [ ] Bei Remote-Arbeit bestelle die Ausstattung fürs Homeoffice oder informiere über das Homeoffice-Budget
+- [ ] Bei Remote-Arbeit bestellen Sie die Ausstattung fürs Homeoffice oder informieren Sie über das Homeoffice-Budget
 
-- [ ] Schicke Geräte und Technik für remote Arbeitende per Kurier
+- [ ] Schicken Sie Geräte und Technik für remote Arbeitende per Kurier
 
 **Technischer Zugang**:
 
-- [ ] Bestelle die Büroausstattung (denke an Laptop, iPad, Telefon, Software, Schreibtisch, Stuhl, Kabel, Ladegeräte, Kopfhörer, Bildschirm und Laptopständer)
+- [ ] Bestellen Sie die Büroausstattung (denken Sie an Laptop, iPad, Telefon, Software, Schreibtisch, Stuhl, Kabel, Ladegeräte, Kopfhörer, Bildschirm und Laptopständer)
 
-- [ ] Erfasse alle Geräte im Inventarverzeichnis des Unternehmens
+- [ ] Erfassen Sie alle Geräte im Inventarverzeichnis des Unternehmens
 
-- [ ] Richte das System vorab ein und weise einen Drucker zu
+- [ ] Richten Sie das System vorab ein und weisen Sie einen Drucker zu
 
-- [ ] Sorge für den Zugriff auf gemeinsame Laufwerke
+- [ ] Sorgen Sie für den Zugriff auf gemeinsame Laufwerke
 
-- [ ] Richte die geschäftliche E-Mail-Adresse ein und füge sie allen relevanten Online-Kommunikationskanälen und Verteilern hinzu
+- [ ] Richten Sie die geschäftliche E-Mail-Adresse ein und fügen Sie sie allen relevanten Online-Kommunikationskanälen und Verteilern hinzu
 
 **Einarbeitungsplan**:
 
-- [ ] Erstelle einen Einarbeitungsplan und trage ihn in den Kalender des neuen Teammitglieds ein.
+- [ ] Erstellen Sie einen Einarbeitungsplan und tragen Sie ihn in den Kalender des neuen Teammitglieds ein.
 
-- [ ] Plane 1:1s mit jedem relevanten Mitglied des Teams
+- [ ] Planen Sie 1:1s mit jedem relevanten Mitglied des Teams
 
-- [ ] Plane 1:1s mit wichtigen Geschäftspartnern, mit denen die Person zusammenarbeiten wird
+- [ ] Planen Sie 1:1s mit wichtigen Geschäftspartnern, mit denen die Person zusammenarbeiten wird
 
 - [ ] Termine, um sich in alle Technik und Software einzuarbeiten, die benötigt wird
 
 - [ ] Eine Schulung dazu, wie das Produkt und/oder die Dienstleistung funktioniert (falls relevant)
 
-- [ ] Schicke den Einarbeitungsplan in der Woche vor dem Start
+- [ ] Schicken Sie den Einarbeitungsplan in der Woche vor dem Start
 
 
 ## Erster Tag
 
 
-- [ ] Mache eine Führung durch das Büro oder den Arbeitsplatz und stelle die neue Person wichtigen Teammitgliedern vor
+- [ ] Machen Sie eine Führung durch das Büro oder den Arbeitsplatz und stellen Sie die neue Person wichtigen Teammitgliedern vor
 
-- [ ] Wenn du das Onboarding-Paket nicht schon vor dem Start übergeben hast, überreiche es am ersten Tag und gib in der folgenden Woche Zeit für den Papierkram
+- [ ] Wenn Sie das Onboarding-Paket nicht schon vor dem Start übergeben haben, überreichen Sie es am ersten Tag und geben Sie in der folgenden Woche Zeit für den Papierkram
 
-- [ ] Triff dich mit der Person und ihrer Führungskraft, um die Erwartungen an die Rolle zu erklären. Neue Mitarbeitende müssen wissen, was sie tun sollen und wie das zum Geschäftsergebnis beiträgt
+- [ ] Treffen Sie sich mit der Person und ihrer Führungskraft, um die Erwartungen an die Rolle zu erklären. Neue Mitarbeitende müssen wissen, was sie tun sollen und wie das zum Geschäftsergebnis beiträgt
 
-- [ ] Geh mit ihr und ihrer Führungskraft, Patin/Paten oder Mentorin/Mentor zum Mittagessen
+- [ ] Gehen Sie mit ihr und ihrer Führungskraft, Patin/Paten oder Mentorin/Mentor zum Mittagessen
 
 
 ## Erste Woche
 
 
-- [ ] Stelle die Person Mitarbeitenden aus verschiedenen Bereichen des Unternehmens vor und lass sie mitlaufen, damit sie das Unternehmen aus vielen verschiedenen Blickwinkeln erlebt
+- [ ] Stellen Sie die Person Mitarbeitenden aus verschiedenen Bereichen des Unternehmens vor und lassen Sie sie mitlaufen, damit sie das Unternehmen aus vielen verschiedenen Blickwinkeln erlebt
 
-- [ ] Triff dich, um zu prüfen, ob der Papierkram unterschrieben ist und die Unternehmensrichtlinien aufgerufen, gelesen und bestätigt wurden
+- [ ] Treffen Sie sich, um zu prüfen, ob der Papierkram unterschrieben ist und die Unternehmensrichtlinien aufgerufen, gelesen und bestätigt wurden
 
-- [ ] Lass die Führungskraft einfache Aufgaben zuweisen
+- [ ] Lassen Sie die Führungskraft einfache Aufgaben zuweisen
 
-- [ ] Sprich mit der Person und ihrer Führungskraft über die ersten Aufgaben
+- [ ] Sprechen Sie mit der Person und ihrer Führungskraft über die ersten Aufgaben
 
-- [ ] Lass die Führungskraft das erste Projekt zuweisen
+- [ ] Lassen Sie die Führungskraft das erste Projekt zuweisen
 
-- [ ] Lege im Kalender wiederkehrende Einzelgespräche (1:1) mit den direkten Führungskräften an
+- [ ] Legen Sie im Kalender wiederkehrende Einzelgespräche (1:1) mit den direkten Führungskräften an
 
 
 ## Erster Monat
 
 
-- [ ] Halte regelmäßige Check-ins ab und bewerte den Fortschritt nach einem Monat im Unternehmen
+- [ ] Halten Sie regelmäßige Check-ins ab und bewerten Sie den Fortschritt nach einem Monat im Unternehmen
 
-- [ ] Achte darauf, wie die Person mit dem restlichen Team zurechtkommt und ob ihr die Arbeit Freude macht
+- [ ] Achten Sie darauf, wie die Person mit dem restlichen Team zurechtkommt und ob ihr die Arbeit Freude macht
 
-- [ ] Ermittle Schulungsbedarf und handle entsprechend
+- [ ] Ermitteln Sie Schulungsbedarf und handeln Sie entsprechend
 
-- [ ] Bitte um Feedback zum Onboarding- und Einarbeitungsprozess
+- [ ] Bitten Sie um Feedback zum Onboarding- und Einarbeitungsprozess

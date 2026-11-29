@@ -4,11 +4,11 @@ http://paulgraham.com/makersschedule.html (Auszüge)
 
 Es gibt zwei Arten von Zeitplänen, die ich den Zeitplan des Managers und den Zeitplan des Machers nenne. Der Zeitplan des Managers ist für Chefs. Er steckt im klassischen Terminkalender, in dem jeder Tag in Einstundenblöcke zerlegt ist.
 
-Wenn du Zeit so nutzt, ist ein Treffen mit jemandem nur eine praktische Frage. Du suchst eine freie Lücke in deinem Kalender, trägst die Person ein, und fertig.
+Wenn Sie Zeit so nutzen, ist ein Treffen mit jemandem nur eine praktische Frage. Sie suchen eine freie Lücke in Ihrem Kalender, tragen die Person ein, und fertig.
 
 Aber es gibt eine andere Art, Zeit zu nutzen, die unter Menschen verbreitet ist, die Dinge machen, etwa Programmierer und Autoren. Sie nutzen Zeit meist lieber in Einheiten von mindestens einem halben Tag. In Einheiten von einer Stunde kann man nicht gut schreiben oder programmieren. Das reicht kaum, um überhaupt anzufangen.
 
-Wenn du nach dem Zeitplan des Machers arbeitest, sind Meetings eine Katastrophe. Ein einziges Meeting kann einen ganzen Nachmittag ruinieren, weil es ihn in zwei Teile zerlegt, die jeweils zu klein sind, um etwas Schwieriges zu tun.
+Wenn Sie nach dem Zeitplan des Machers arbeiten, sind Meetings eine Katastrophe. Ein einziges Meeting kann einen ganzen Nachmittag ruinieren, weil es ihn in zwei Teile zerlegt, die jeweils zu klein sind, um etwas Schwieriges zu tun.
 
 Jede Art von Zeitplan funktioniert für sich allein gut. Probleme entstehen, wenn sie aufeinandertreffen. Da die meisten mächtigen Menschen nach dem Zeitplan des Managers arbeiten, sind sie in der Lage, alle in ihrer Frequenz schwingen zu lassen, wenn sie wollen. Aber die Klügeren halten sich zurück, wenn sie wissen, dass manche ihrer Leute lange Zeitblöcke zum Arbeiten brauchen.
 

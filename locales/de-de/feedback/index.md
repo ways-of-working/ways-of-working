@@ -1,16 +1,16 @@
 # Arbeitsweisen für Feedback, Ratschläge, Coaching usw.
 
-Bitte oft um Feedback.
+Bitten Sie oft um Feedback.
 
-Achte darauf, viel positives Feedback zu geben.
+Achten Sie darauf, viel positives Feedback zu geben.
 
 Es ist großartig, etwas positives Feedback zu geben und es dabei zu belassen.
 
-Fang klein an.
+Fangen Sie klein an.
 
-Zeige die Wirkung.
+Zeigen Sie die Wirkung.
 
-Bestrafe nicht.
+Bestrafen Sie nicht.
 
 
 ## SMART-Kriterien für Feedback
@@ -65,22 +65,22 @@ Es ist in Ordnung, Nein zu sagen, Feedback zu geben oder zu erhalten.
 
 Führungskräfte müssen eine starke Feedbackkultur ausdrücklich vorleben.
 
-Erkläre den Nutzen von Feedback.
+Erklären Sie den Nutzen von Feedback.
 
-Erkläre die Kriterien hinter Entscheidungen rund um Feedback.
+Erklären Sie die Kriterien hinter Entscheidungen rund um Feedback.
 
-Sprich mit dem Team ausdrücklich über die Feedbackkultur, die du schaffen willst.
+Sprechen Sie mit dem Team ausdrücklich über die Feedbackkultur, die Sie schaffen wollen.
 
-Mache offen und transparent, was passiert, damit alle verstehen, wie das Feedbacksystem funktioniert und welchem Zweck es dient.
+Machen Sie offen und transparent, was passiert, damit alle verstehen, wie das Feedbacksystem funktioniert und welchem Zweck es dient.
 
-Mache es einfach und sicher, Feedback zu geben und zu erhalten, damit sich alle bereit und in der Lage fühlen, mitzumachen.
+Machen Sie es einfach und sicher, Feedback zu geben und zu erhalten, damit sich alle bereit und in der Lage fühlen, mitzumachen.
 
-Schaffe Feedbacknormen für das Team.
+Schaffen Sie Feedbacknormen für das Team.
 
-Etabliere Feedbackkultur als Normalität.
+Etablieren Sie Feedbackkultur als Normalität.
 
-Systematisiere die Wege, Feedback zu geben.
+Systematisieren Sie die Wege, Feedback zu geben.
 
-Biete vielfältige Feedbackkanäle, die für unterschiedliche Persönlichkeiten gut funktionieren.
+Bieten Sie vielfältige Feedbackkanäle, die für unterschiedliche Persönlichkeiten gut funktionieren.
 
-Fördere positives wie negatives Feedback.
+Fördern Sie positives wie negatives Feedback.

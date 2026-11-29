@@ -30,13 +30,13 @@ Wir haben einen Plan für den Umgang mit Bugs, Problemen, Notfällen usw.
 
 ## Faustregeln
 
-Respektiere Schätzungen.
+Respektieren Sie Schätzungen.
 
-Hilf, wenn Hilfe gebraucht wird.
+Helfen Sie, wenn Hilfe gebraucht wird.
 
 Code ist fertig, wenn alle Tests bestehen, der Code in Produktion deployt ist und die Kundin oder der Kunde ihn abnimmt.
 
-Ignoriere nie etwas, etwa Bugs, die "sich von selbst erledigen".
+Ignorieren Sie nie etwas, etwa Bugs, die "sich von selbst erledigen".
 
 Kein schleichendes Aufblähen von Storys.
 

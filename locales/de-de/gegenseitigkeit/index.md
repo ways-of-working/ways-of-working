@@ -1,15 +1,15 @@
 # Arbeitsweisen für gegenseitige Interaktionen
 
-Betone gegenseitigen Respekt.
+Betonen Sie gegenseitigen Respekt.
 
-Betone den gemeinsamen Zweck.
+Betonen Sie den gemeinsamen Zweck.
 
-Betone gegenseitige Kommunikation.
+Betonen Sie gegenseitige Kommunikation.
 
-Betone gegenseitige Verpflichtungen.
+Betonen Sie gegenseitige Verpflichtungen.
 
-Betone gegenseitige Rücksichtnahme.
+Betonen Sie gegenseitige Rücksichtnahme.
 
-Betone gegenseitiges Verständnis.
+Betonen Sie gegenseitiges Verständnis.
 
-Betone gemeinsame Retrospektiven.
+Betonen Sie gemeinsame Retrospektiven.

@@ -1,43 +1,43 @@
 # Arbeitsweisen für Güte, Wohlbefinden, Positivität usw.
 
-Sei freundlich.
+Seien Sie freundlich.
 
-Sei höflich.
+Seien Sie höflich.
 
-Sei kreativ.
+Seien Sie kreativ.
 
-Sei konstruktiv.
+Seien Sie konstruktiv.
 
-Sei kooperativ.
+Seien Sie kooperativ.
 
-Sei vorbereitet.
+Seien Sie vorbereitet.
 
-Sei präsent.
+Seien Sie präsent.
 
-Sei produktiv.
+Seien Sie produktiv.
 
-Sei ermutigend.
+Seien Sie ermutigend.
 
-Sei neugierig.
+Seien Sie neugierig.
 
-Sei offen und ehrlich.
+Seien Sie offen und ehrlich.
 
-Sei aufrichtig.
+Seien Sie aufrichtig.
 
-Sei pünktlich.
+Seien Sie pünktlich.
 
-Sei aufgeschlossen.
+Seien Sie aufgeschlossen.
 
-Sei warmherzig.
+Seien Sie warmherzig.
 
-Sei bescheiden.
+Seien Sie bescheiden.
 
-Sei respektvoll.
+Seien Sie respektvoll.
 
-Sei vertrauenswürdig.
+Seien Sie vertrauenswürdig.
 
-Sei wahrhaftig.
+Seien Sie wahrhaftig.
 
-Sei ehrenhaft.
+Seien Sie ehrenhaft.
 
-Sei dankbar.
+Seien Sie dankbar.

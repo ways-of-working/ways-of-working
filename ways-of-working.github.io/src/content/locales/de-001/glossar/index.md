@@ -2,10 +2,10 @@
 
 **Prinzipien** (Principles) sind grundlegende Wahrheiten, die die Basis für Überzeugungen,
   Verhalten und Denken bilden. Prinzipien sollen universell und dauerhaft sein.
-  Beispiele: "Sei freundlich", "Handeln hat Vorrang", "Fördere Beteiligung",
-  "Strebe nach Verbesserung", "Trainiert als Team", "Denke groß" und "Sag die Wahrheit".
+  Beispiele: "Seien Sie freundlich", "Handeln hat Vorrang", "Fördern Sie Beteiligung",
+  "Streben Sie nach Verbesserung", "Trainieren Sie als Team", "Denken Sie groß" und "Sagen Sie die Wahrheit".
 
-**Werte** (Values) sind Tugenden, die du anstrebst, etwa: Freundlichkeit, Innovation,
+**Werte** (Values) sind Tugenden, die Sie anstreben, etwa: Freundlichkeit, Innovation,
   Gemeinschaft, Lernen, Teamarbeit, Ehrlichkeit. Werte können subjektiv und
   vergänglich sein, etwa "dieses Jahr zufriedene Kunden, nächstes Jahr hohe Gewinne".
   Werte können vergleichend sein, etwa "Reagieren auf Veränderung mehr als das Befolgen eines Plans".
@@ -17,13 +17,13 @@
 **Leitsätze** (Tenets) sind wünschenswerte Eigenschaften, die in alle Pläne einfließen sollen
   und direkt mit dem operativen Konzept zusammenhängen. Leitsätze sollen Planenden
   Kriterien geben, um einzuschätzen, ob ihre Pläne wahrscheinlich Erfolg haben. Beispiele:
-  "Beziehe Nutzende früh und oft ein", "Nutze Domain-Driven Design", "Triff
+  "Beziehen Sie Nutzende früh und oft ein", "Nutzen Sie Domain-Driven Design", "Treffen Sie
   Entscheidungen anhand von Kennzahlen".
 
 **Grundregeln** (Ground rules) sind Leitlinien dafür, wie sich Menschen in bestimmten
   Situationen verhalten sollen, etwa in Meetings, bei Aktivitäten oder Aufgaben. Beispiele: "In unseren
-  Meetings bekommen alle die Gelegenheit zu sprechen", "Lies deine Arbeit Korrektur",
-  "Kommuniziere direkt, unabhängig von Hierarchien", "Trage hier Schutzausrüstung".
+  Meetings bekommen alle die Gelegenheit zu sprechen", "Lesen Sie Ihre Arbeit Korrektur",
+  "Kommunizieren Sie direkt, unabhängig von Hierarchien", "Tragen Sie hier Schutzausrüstung".
 
 **Bestrebungen** (Aspirations) sind Aussagen, die Interaktionen und Entscheidungen
   innerhalb der Gruppe und auch mit anderen Gruppen der Organisation leiten sollen.

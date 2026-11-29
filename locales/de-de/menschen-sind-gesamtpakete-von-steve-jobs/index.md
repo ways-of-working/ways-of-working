@@ -1,8 +1,8 @@
 # Menschen sind Gesamtpakete - von Steve Jobs und Terrible Software
 
-"Menschen sind Gesamtpakete; du nimmst das Gute mit dem Verwirrten. In den meisten Fällen sind Stärken und Schwächen zwei Seiten derselben Medaille." — Steve Jobs
+"Menschen sind Gesamtpakete; Sie nehmen das Gute mit dem Verwirrten. In den meisten Fällen sind Stärken und Schwächen zwei Seiten derselben Medaille." — Steve Jobs
 
-Der Essay dazu unten ist [Deine Stärken sind deine Schwächen](https://terriblesoftware.org/2025/03/31/your-strengths-are-your-weaknesses/)
+Der Essay dazu unten ist [Ihre Stärken sind Ihre Schwächen](https://terriblesoftware.org/2025/03/31/your-strengths-are-your-weaknesses/)
 
 Mir ist bei fast allen Engineers, die ich geführt habe, etwas Interessantes aufgefallen: Ihre größten Stärken und ihre frustrierendsten Schwächen sind oft genau dieselbe Eigenschaft, die sich in unterschiedlichen Zusammenhängen zeigt.
 
@@ -14,10 +14,10 @@ Das gilt nicht nur für mich oder ein paar Leute: Es ist fast universell. Die Ei
 
 Was können wir also tun? Drei Dinge haben mir geholfen:
 
-* **Sprich diese Dualität in deinen 1:1s offen an.** Die meisten Menschen sehen ihre Stärken
+* **Sprechen Sie diese Dualität in Ihren 1:1s offen an.** Die meisten Menschen sehen ihre Stärken
   und Schwächen als getrennte Dinge. Das sind sie nicht. In 1:1s sage ich etwa:
-  "Deine Fähigkeit, tief in Probleme einzutauchen, ist der Grund, warum du Lösungen findest,
-  die sonst niemand findet. Sie ist auch der Grund, warum du manchmal Fristen verpasst. Dieselbe Eigenschaft,
+  "Ihre Fähigkeit, tief in Probleme einzutauchen, ist der Grund, warum Sie Lösungen finden,
+  die sonst niemand findet. Sie ist auch der Grund, warum Sie manchmal Fristen verpassen. Dieselbe Eigenschaft,
   unterschiedliche Ergebnisse." Diese einfache Umdeutung hilft Menschen, aufzuhören, sich wegen ihrer
   "Fehler" fertigzumachen.
 
@@ -25,8 +25,8 @@ Was können wir also tun? Drei Dinge haben mir geholfen:
   helfen und wann sie schaden. Einer meiner Engineers war unglaublich
   kooperativ: Er traf keine einzige Entscheidung, ohne alle nach ihrer Meinung zu fragen.
   Ich sagte ihm genau, wann das funktionierte und wann nicht: "Bei Architektur-
-  entscheidungen? Hol so viele Meinungen ein, wie du willst. Bei alltäglichen Programmier-
-  entscheidungen? Du hast die Erlaubnis, einfach zu entscheiden und weiterzumachen." Diese klare
+  entscheidungen? Holen Sie so viele Meinungen ein, wie Sie wollen. Bei alltäglichen Programmier-
+  entscheidungen? Sie haben die Erlaubnis, einfach zu entscheiden und weiterzumachen." Diese klare
   Anleitung half ihm, ein eigenes Urteil dafür zu entwickeln, wann er sich auf seine kooperative
   Art stützen sollte.
 

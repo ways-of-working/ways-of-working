@@ -3,16 +3,16 @@
 
 ## Das Wichtigste
 
-Schaffe den Rahmen. Beispiel: "Der Zweck dieses Meetings ist X, weil Y."
+Schaffen Sie den Rahmen. Beispiel: "Der Zweck dieses Meetings ist X, weil Y."
 
-Kündige die Agenda an. Beispiel: "Der Plan für dieses Meeting ist X, weil Y."
+Kündigen Sie die Agenda an. Beispiel: "Der Plan für dieses Meeting ist X, weil Y."
 
-Ziele auf das Ergebnis. Beispiel: "Am Ende dieses Meetings wollen wir X, weil Y."
+Zielen Sie auf das Ergebnis. Beispiel: "Am Ende dieses Meetings wollen wir X, weil Y."
 
 
 ## Um ein Meeting zu fokussieren
 
-Um ein Meeting und seine Ziele zu fokussieren, wähle einen Zweck: informieren, Lösungen finden, Neues entwickeln oder Zusammenhalt stärken.
+Um ein Meeting und seine Ziele zu fokussieren, wählen Sie einen Zweck: informieren, Lösungen finden, Neues entwickeln oder Zusammenhalt stärken.
 
 Beispiele für Informieren: Statusberichte, Inhalte teilen, Keynotes, Vorträge usw.
 
@@ -25,9 +25,9 @@ Beispiele für Zusammenhalt stärken: All-Hands, Kick-offs, Ausflüge, Offsites,
 
 ## Um ein Meeting zu planen
 
-Lade rechtzeitig ein.
+Laden Sie rechtzeitig ein.
 
-Nenne in der Einladung die Teilnehmenden, das Ziel des Meetings, das gewünschte Ergebnis und jede Vorbereitung, die die Teilnehmenden leisten sollen.
+Nennen Sie in der Einladung die Teilnehmenden, das Ziel des Meetings, das gewünschte Ergebnis und jede Vorbereitung, die die Teilnehmenden leisten sollen.
 
 Sind allen die Ziele und Ergebnisse klar?
 
@@ -35,9 +35,9 @@ Ist allen klar, welche Rolle sie im Meeting haben?
 
 Wer kommt? Welche Rollen haben sie? Wissen sie, dass das ihre Rolle ist?
 
-Welche Materialien brauchst du im Meeting? Hast du sie?
+Welche Materialien brauchen Sie im Meeting? Haben Sie sie?
 
-Welche Aktivitäten machst du, um zum gewünschten Ergebnis zu kommen? Nicht theoretisch. Praktisch.
+Welche Aktivitäten machen Sie, um zum gewünschten Ergebnis zu kommen? Nicht theoretisch. Praktisch.
 
 Wollen wir Zeit für eine Retrospektive einplanen? Wenn ja, mit wem, wann und wo?
 
@@ -53,72 +53,72 @@ Funktioniert alles, etwa Beamer, Bildschirme und Telefonanlagen?
 
 ## Um ein Meeting zu beginnen
 
-Beginne pünktlich.
+Beginnen Sie pünktlich.
 
-Nenne die Agenda. Zum Beispiel: "Darum sind wir hier."
+Nennen Sie die Agenda. Zum Beispiel: "Darum sind wir hier."
 
-Nenne das Ergebnis. Zum Beispiel: "Am Ende dieses Meetings wollen wir X haben."
+Nennen Sie das Ergebnis. Zum Beispiel: "Am Ende dieses Meetings wollen wir X haben."
 
-Nenne den Ablauf. Zum Beispiel: "Um dahin zu kommen, werden wir X (erkläre den Ablauf dessen, was wir gleich tun)."
+Nennen Sie den Ablauf. Zum Beispiel: "Um dahin zu kommen, werden wir X (erklären Sie den Ablauf dessen, was wir gleich tun)."
 
-Erinnere die Gruppe bei Bedarf an die Grundregeln. Zum Beispiel: "Das sind unsere Grundregeln. Sind wir uns noch einig? Wollen wir für dieses Meeting etwas hinzufügen, streichen oder ändern?"
+Erinnern Sie die Gruppe bei Bedarf an die Grundregeln. Zum Beispiel: "Das sind unsere Grundregeln. Sind wir uns noch einig? Wollen wir für dieses Meeting etwas hinzufügen, streichen oder ändern?"
 
-Erinnere bei Bedarf alle daran, fokussiert zu bleiben. Zum Beispiel: "Wenn etwas nicht in dieses Meeting passt, stellen wir es zurück, indem wir es aufschreiben und nach diesem Meeting nachfassen."
+Erinnern Sie bei Bedarf alle daran, fokussiert zu bleiben. Zum Beispiel: "Wenn etwas nicht in dieses Meeting passt, stellen wir es zurück, indem wir es aufschreiben und nach diesem Meeting nachfassen."
 
-Teilt die Verantwortung dafür, dass das Meeting wirksam ist.
+Teilen Sie die Verantwortung dafür, dass das Meeting wirksam ist.
 
-Schalte alle Geräte stumm, die stören könnten; bitte zum Beispiel alle, die Klingeltöne ihrer Handys auszuschalten.
+Schalten Sie alle Geräte stumm, die stören könnten; bitten Sie zum Beispiel alle, die Klingeltöne ihrer Handys auszuschalten.
 
 
 ## Um an einem Meeting teilzunehmen
 
-Nutze dein Handy, Tablet, Laptop usw. nur für berechtigte Meetingaktivitäten wie Notizen machen, präsentieren, moderieren usw.
+Nutzen Sie Ihr Handy, Tablet, Laptop usw. nur für berechtigte Meetingaktivitäten wie Notizen machen, präsentieren, moderieren usw.
 
-Wenn mehr als eine Person gleichzeitig sprechen möchte, hebt die Hand und wartet, bis ihr aufgerufen werdet.
+Wenn mehr als eine Person gleichzeitig sprechen möchte, heben Sie die Hand und warten Sie, bis Sie aufgerufen werden.
 
-Unterbrich nicht, wenn jemand anderes spricht. (Die Moderation kann bei Bedarf unterbrechen, um den Ablauf zu unterstützen.)
+Unterbrechen Sie nicht, wenn jemand anderes spricht. (Die Moderation kann bei Bedarf unterbrechen, um den Ablauf zu unterstützen.)
 
-Alle konzentrieren sich auf ein Gespräch; wenn du ein Nebengespräch führen musst, verlass dafür den Raum.
+Alle konzentrieren sich auf ein Gespräch; wenn Sie ein Nebengespräch führen müssen, verlassen Sie dafür den Raum.
 
 Niemand kommt zweimal dran, bevor alle, die möchten, einmal gesprochen haben.
 
 Für Zuspätkommende wird nichts wiederholt.
 
-Bitte um mehr Informationen.
+Bitten Sie um mehr Informationen.
 
-Fasse dich kurz.
+Fassen Sie sich kurz.
 
-Sei konkret.
+Seien Sie konkret.
 
-Hüte dich vor Annahmen, Verallgemeinerungen und Übertreibungen.
+Hüten Sie sich vor Annahmen, Verallgemeinerungen und Übertreibungen.
 
-Nutze bei Bedarf Beispiele, um zu erklären, was du meinst.
+Nutzen Sie bei Bedarf Beispiele, um zu erklären, was Sie meinen.
 
-Übernimm Verantwortung dafür, die Diskussion dorthin zu lenken, wo sie am meisten gebraucht wird.
+Übernehmen Sie Verantwortung dafür, die Diskussion dorthin zu lenken, wo sie am meisten gebraucht wird.
 
 Gibt es ein "unaussprechliches" Thema, das eigentlich der Kern der Sache ist?
 
-Übernimm Verantwortung für deine eigenen Gefühle und Erfahrungen.
+Übernehmen Sie Verantwortung für Ihre eigenen Gefühle und Erfahrungen.
 
 Was ist das Wichtigste in dieser Diskussion?
 
-Nutze Ich-Botschaften wie "Ich war so wütend, als ich das gesehen habe", statt Du-Botschaften wie "Du hast mich so wütend gemacht, als du das getan hast."
+Nutzen Sie Ich-Botschaften wie "Ich war so wütend, als ich das gesehen habe", statt Sie-Botschaften wie "Sie haben mich so wütend gemacht, als Sie das getan haben."
 
 Gefühle zu zeigen, ist willkommen.
 
-Vermeide Beschimpfungen, Stereotype, billige Seitenhiebe oder Witze auf Kosten anderer.
+Vermeiden Sie Beschimpfungen, Stereotype, billige Seitenhiebe oder Witze auf Kosten anderer.
 
-Arbeite auf Verständnis hin: Du musst nicht zustimmen, um etwas mit eigenen Worten wiederzugeben.
+Arbeiten Sie auf Verständnis hin: Sie müssen nicht zustimmen, um etwas mit eigenen Worten wiederzugeben.
 
-Tritt vor, tritt zurück.
+Treten Sie vor, treten Sie zurück.
 
-Sprich für dich.
+Sprechen Sie für sich.
 
-Ideen gehören allen; nenne keine Namen, es sei denn, es ist für die Klarheit nötig.
+Ideen gehören allen; nennen Sie keine Namen, es sei denn, es ist für die Klarheit nötig.
 
 Wir sind hier, um über Ideen zu debattieren, nicht über Persönlichkeiten.
 
-Vermeide Wiederholungen.
+Vermeiden Sie Wiederholungen.
 
 
 ## Um ein Meeting zu moderieren
@@ -130,48 +130,48 @@ Die Moderation kann kurze Redelisten (bis zu 3-4 Personen) nutzen und sich vorbe
 
 ## Um ein Meeting auf Kurs zu halten
 
-Halte die Meetingvereinbarungen ein.
+Halten Sie die Meetingvereinbarungen ein.
 
-Erinnere andere, die sie nicht einhalten, daran, auch uns selbst.
+Erinnern Sie andere, die sie nicht einhalten, daran, auch uns selbst.
 
-Stelle alles zurück, was das Meeting vom Kurs abbringt.
+Stellen Sie alles zurück, was das Meeting vom Kurs abbringt.
 
-Lass deine Magie wirken.
+Lassen Sie Ihre Magie wirken.
 
-Erwäge die Idee mit den "Bechern": Auf dem Tisch stehen mehrere Becher, auf jedem steht eine Grundregel.
+Erwägen Sie die Idee mit den "Bechern": Auf dem Tisch stehen mehrere Becher, auf jedem steht eine Grundregel.
 
 
 ## Um ein Meeting abzuschließen
 
-Fasse zusammen, was das Meeting erreicht hat, welche Vereinbarungen getroffen wurden, welche Aufgaben anstehen usw.
+Fassen Sie zusammen, was das Meeting erreicht hat, welche Vereinbarungen getroffen wurden, welche Aufgaben anstehen usw.
 
-Erinnere daran, wie das Meeting in den größeren Zusammenhang passt.
+Erinnern Sie daran, wie das Meeting in den größeren Zusammenhang passt.
 
-Erkläre, was als Nächstes passiert, und fasse die nächsten Schritte zusammen.
+Erklären Sie, was als Nächstes passiert, und fasse die nächsten Schritte zusammen.
 
-Höre pünktlich auf.
+Hören Sie pünktlich auf.
 
 
 ## Um nach einem Meeting nachzufassen
 
-Nimm dir Zeit, durchzuatmen und alles zu verarbeiten.
+Nehmen Sie sich Zeit, durchzuatmen und alles zu verarbeiten.
 
-Kommuniziere mit den Teilnehmenden, um Ergebnisse, Aufgaben usw. zu teilen.
+Kommunizieren Sie mit den Teilnehmenden, um Ergebnisse, Aufgaben usw. zu teilen.
 
-Mache mit dem Team eine Retrospektive.
+Machen Sie mit dem Team eine Retrospektive.
 
-Setze die nächsten Schritte um.
+Setzen Sie die nächsten Schritte um.
 
-Fasse bei allen zurückgestellten Punkten, Zusagen, Fragen usw. nach.
+Fassen Sie bei allen zurückgestellten Punkten, Zusagen, Fragen usw. nach.
 
 
 ## Um Remote-Meetings zu verbessern
 
-Bevorzuge Kopfhörer gegenüber Lautsprechern. Kopfhörer verringern Bürogeräusche, und manche haben außerdem eine Geräuschunterdrückung.
+Bevorzugen Sie Kopfhörer gegenüber Lautsprechern. Kopfhörer verringern Bürogeräusche, und manche haben außerdem eine Geräuschunterdrückung.
 
-Bevorzuge es, dass Menschen stumm geschaltet beitreten. Das hilft, Nebengeräusche zu verringern.
+Bevorzugen Sie es, dass Menschen stumm geschaltet beitreten. Das hilft, Nebengeräusche zu verringern.
 
-Bevorzuge Push-to-Talk gegenüber dauerhaft offenem Mikrofon. Push-to-Talk verringert den Geräuschpegel der Gruppe.
+Bevorzugen Sie Push-to-Talk gegenüber dauerhaft offenem Mikrofon. Push-to-Talk verringert den Geräuschpegel der Gruppe.
 
 
 ## Für Briefings
@@ -190,7 +190,7 @@ Wie halten wir die Energie hoch?
 
 Wie fördern wir Eigenständigkeit?
 
-Habt ein starkes Signal zum Beenden; zum Beispiel zählt eine Person 3, 2, 1, und dann klatschen alle.
+Haben Sie ein starkes Signal zum Beenden; zum Beispiel zählt eine Person 3, 2, 1, und dann klatschen alle.
 
 
 ## Für Stand-ups und ähnliche Briefings

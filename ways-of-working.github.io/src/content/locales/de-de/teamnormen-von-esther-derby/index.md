@@ -7,7 +7,7 @@ https://www.estherderby.com/norms-values-working-agreements-simple-rules/
 
 Teams bilden ein Interaktionsmuster und ein stillschweigendes Verständnis davon aus, was Menschen in verschiedenen Situationen tun können, tun sollten, nicht tun sollten, tun müssen und keinesfalls tun dürfen. Oft entstehen diese Muster, ohne dass viel über ihre Folgen nachgedacht wird. Teamnormen bilden sich darum, wo Menschen in Meetings sitzen, wie viel Verspätung akzeptabel ist und ob jemand dienstags Kekse mitbringen sollte.
 
-Aber du musst es nicht dem Zufall überlassen. Wirksame Teams haben einen gemeinsamen Arbeitsansatz (wenn auch keinen starren Prozess). Sie legen ausdrücklich Arbeitsvereinbarungen darüber fest, "wie wir Dinge tun". Teamvereinbarungen entwickeln sich weiter, um sowohl Herausforderungen als auch Bestrebungen gerecht zu werden. Teams finden einen Weg, über das zu sprechen, was wichtig ist, und entscheiden, wie sie diese Prioritäten im Alltag umsetzen.
+Aber Sie müssen es nicht dem Zufall überlassen. Wirksame Teams haben einen gemeinsamen Arbeitsansatz (wenn auch keinen starren Prozess). Sie legen ausdrücklich Arbeitsvereinbarungen darüber fest, "wie wir Dinge tun". Teamvereinbarungen entwickeln sich weiter, um sowohl Herausforderungen als auch Bestrebungen gerecht zu werden. Teams finden einen Weg, über das zu sprechen, was wichtig ist, und entscheiden, wie sie diese Prioritäten im Alltag umsetzen.
 
 Der Prozess, Vereinbarungen zu entwickeln, bewirkt (mindestens) drei Dinge:
 
@@ -30,7 +30,7 @@ Teamwerte sind Aussagen darüber, was Menschen wichtig ist. Oft schreiben Teams 
 
 Werte stehen oft für die erklärten Überzeugungen der Organisation, die nicht immer mit den gelebten Werten übereinstimmen.
 
-Beispiel: Bring Arbeit und Leben ins Gleichgewicht. (Aber achte darauf, was wirklich passiert.)
+Beispiel: Bringen Sie Arbeit und Leben ins Gleichgewicht. (Aber achten Sie darauf, was wirklich passiert.)
 
 
 ## Teamnormen
@@ -58,7 +58,7 @@ Beispiel: Code ist fertig, wenn alle Tests bestehen, die Kundin oder der Kunde d
 
 Einfache Regeln sind kurze, auf ein Ideal zielende Aussagen. Sie sollen Interaktionen und Entscheidungen in der Gruppe und mit anderen Gruppen der Organisation leiten. Einfache Regeln sind nicht auf einen Kontext beschränkt. Sie lassen sich auf viele Situationen übertragen und machen Werte umsetzbar. Einfache Regeln sollen in der ganzen Organisation für Zusammenhalt sorgen.
 
-Beispiel: Nutze jeden Fehlschlag als Gelegenheit zu lernen.
+Beispiel: Nutzen Sie jeden Fehlschlag als Gelegenheit zu lernen.
 
 
 ## Wie man sie einsetzt
@@ -95,8 +95,8 @@ Ich habe auch neue Gruppen erlebt, die Vereinbarungen treffen, die weder realist
 
 Statt sie durchzusetzen, justiere sie auf das Umfeld und die menschlichen Schwächen. Eine Liste unerreichbarer Ideale erzeugt Zynismus. Zum Beispiel treffe ich sehr selten eine gut funktionierende Gruppe ganz ohne Unterbrechungen, obwohl viele Gruppen das als Regel haben. Viele vollkommen zufriedene und produktive Gruppen unterbrechen einander und reden durcheinander. Sie vollenden die Gedanken der anderen und bauen auf dem Keim einer Idee auf. Es kommt darauf an, ob es ein Muster gibt. Wenn Männer Frauen weit öfter unterbrechen als umgekehrt, leidet die Zusammenarbeit. Wenn sich manche Mitglieder durch die Unterbrechungen einer ranghöheren Person unterdrückt fühlen, ist das ein Problem.
 
-Ich habe auch Gruppen erlebt, die es übertreiben. Ich habe eine Gruppe besucht, die eine Liste mit 20 Grundregeln hatte. Das war zu viel, um den Überblick zu behalten. Ich fragte mich, was in der Vergangenheit passiert war, dass die Leute in der Gegenwart so viel kontrollieren wollten. Die Wahrscheinlichkeit eines Verstoßes steigt mit der Zahl der Regeln. Besser ist es, mit einer Handvoll anzufangen und sie zur Gewohnheit werden zu lassen. Dann schau, wie das Team arbeitet, und stelle ein paar neue, anspruchsvolle Regeln auf (aber halte sie im Bereich des Möglichen).
+Ich habe auch Gruppen erlebt, die es übertreiben. Ich habe eine Gruppe besucht, die eine Liste mit 20 Grundregeln hatte. Das war zu viel, um den Überblick zu behalten. Ich fragte mich, was in der Vergangenheit passiert war, dass die Leute in der Gegenwart so viel kontrollieren wollten. Die Wahrscheinlichkeit eines Verstoßes steigt mit der Zahl der Regeln. Besser ist es, mit einer Handvoll anzufangen und sie zur Gewohnheit werden zu lassen. Dann schauen Sie, wie das Team arbeitet, und stellen Sie ein paar neue, anspruchsvolle Regeln auf (aber halten Sie sie im Bereich des Möglichen).
 
 Nicht jede Gruppe braucht eine Liste mit Teamwerten, Teamnormen, Grundregeln, Arbeitsvereinbarungen und einfachen Regeln. Es geht nicht darum, alle Aspekte des Verhaltens ausdrücklich zu regeln.
 
-Und wenn du eine Gruppe besuchst, schau nicht nur auf die Liste der Werte und Vereinbarungen. Schau dir die ausgehängten Regeln an und beobachte dann, wie sich die Menschen tatsächlich verhalten.
+Und wenn Sie eine Gruppe besuchen, schauen Sie nicht nur auf die Liste der Werte und Vereinbarungen. Schauen Sie sich die ausgehängten Regeln an und beobachten Sie dann, wie sich die Menschen tatsächlich verhalten.

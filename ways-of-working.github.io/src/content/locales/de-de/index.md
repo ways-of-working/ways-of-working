@@ -14,7 +14,7 @@
 
 Arbeitsweisen (Ways Of Working, WOW) beschreiben, wie Menschen arbeiten, vor allem gemeinsam in Teams.
 
-Du und deine Teamkolleginnen und -kollegen könnt diese Seite nutzen, um eure Arbeitsweisen zu verbessern. Hier gibt es über 100 Tipps für die Teamarbeit und Artikel, die wir mit unseren eigenen Teams verwenden.
+Sie und Ihre Teamkolleginnen und -kollegen können diese Seite nutzen, um Ihre Arbeitsweisen zu verbessern. Hier gibt es über 100 Tipps für die Teamarbeit und Artikel, die wir mit unseren eigenen Teams verwenden.
 
 Arbeitsweisen können Prinzipien, Werte, Begründungen, Leitsätze, Grundregeln, Bestrebungen, Normen, Arbeitsvereinbarungen, Kultur und mehr umfassen.
 
@@ -22,13 +22,13 @@ Arbeitsweisen können Prinzipien, Werte, Begründungen, Leitsätze, Grundregeln,
 
 ## So sieht Erfolg aus
 
-Sind eure Arbeitsweisen explizit? Beispiel: Sind eure Arbeitsweisen aufgeschrieben und jederzeit leicht zugänglich und lesbar, etwa in der Dokumentation deines Teams?
+Sind Ihre Arbeitsweisen explizit? Beispiel: Sind Ihre Arbeitsweisen aufgeschrieben und jederzeit leicht zugänglich und lesbar, etwa in der Dokumentation Ihres Teams?
 
-Werden eure Arbeitsweisen verstanden? Beispiel: Kannst du bestätigen, dass alle im Team mit allen Ideen vertraut sind und auch wissen, wo sie mehr darüber erfahren?
+Werden Ihre Arbeitsweisen verstanden? Beispiel: Können Sie bestätigen, dass alle im Team mit allen Ideen vertraut sind und auch wissen, wo sie mehr darüber erfahren?
 
-Sind eure Arbeitsweisen offen für Diskussion? Beispiel: Kannst du sicherstellen, dass alle im Team wissen, wie sie Änderungen vorschlagen, und Kommentare, Feedback und Gelegenheiten für neue Arbeitsweisen einbringen können?
+Sind Ihre Arbeitsweisen offen für Diskussion? Beispiel: Können Sie sicherstellen, dass alle im Team wissen, wie sie Änderungen vorschlagen, und Kommentare, Feedback und Gelegenheiten für neue Arbeitsweisen einbringen können?
 
-Haben eure Arbeitsweisen eine Warnfunktion? Beispiel: Erfahren alle im Team schnell, wenn jemand gegen die Arbeitsweisen verstößt, und wissen sie auch, wer für den Umgang damit zuständig ist?
+Haben Ihre Arbeitsweisen eine Warnfunktion? Beispiel: Erfahren alle im Team schnell, wenn jemand gegen die Arbeitsweisen verstößt, und wissen sie auch, wer für den Umgang damit zuständig ist?
 
 ## Ressourcen
 
@@ -75,19 +75,19 @@ Ergänzende Dateien:
 
 ### Für Güte
 
-Sei kreativ. Sei konstruktiv. Sei kooperativ.
+Seien Sie kreativ. Seien Sie konstruktiv. Seien Sie kooperativ.
 
-Sei vorbereitet. Sei präsent. Sei produktiv.
+Seien Sie vorbereitet. Seien Sie präsent. Seien Sie produktiv.
 
 [Mehr…](güte/)
 
 ### Für Fokus
 
-Konzentration ist begrenzt, also teile sie klug ein.
+Konzentration ist begrenzt, also teilen Sie sie klug ein.
 
-Konzentration ist entscheidend für tiefe Arbeit, also vereinbart im Team Signale, die "Bitte nicht stören" bedeuten, und respektiert sie dann.
+Konzentration ist entscheidend für tiefe Arbeit, also vereinbaren Sie im Team Signale, die "Bitte nicht stören" bedeuten, und respektieren Sie sie dann.
 
-Fokussiere dich und dein Team mit Praktiken wie
+Fokussieren Sie sich und Ihr Team mit Praktiken wie
 [TEAM FOCUS](https://github.com/joelparkerhenderson/team-focus),
 [OKR](https://github.com/joelparkerhenderson/objectives-and-key-results),
 [SBS](https://github.com/joelparkerhenderson/strategic-balanced-scorecard),
@@ -100,33 +100,33 @@ usw.
 
 ### Für Respekt
 
-Diskutiere über das Thema, nicht über die Person.
+Diskutieren Sie über das Thema, nicht über die Person.
 
-Prüfe Annahmen und Schlussfolgerungen.
+Prüfen Sie Annahmen und Schlussfolgerungen.
 
 [Mehr…](respekt/)
 
 ### Für Zusammenarbeit
 
-Betrachte das Thema als "wir", nicht als "ich".
+Betrachten Sie das Thema als "wir", nicht als "ich".
 
-Schaffe mehr Verständnis und weniger Konflikt.
+Schaffen Sie mehr Verständnis und weniger Konflikt.
 
 [Mehr…](zusammenarbeit/)
 
 ### Für Diskussionen
 
-Ermutige alle, sich voll zu beteiligen.
+Ermutigen Sie alle, sich voll zu beteiligen.
 
-Höre aktiv und aufmerksam zu.
+Hören Sie aktiv und aufmerksam zu.
 
 [Mehr…](diskussionen/)
 
 ### Für gegenseitige Beteiligung
 
-Betone gegenseitigen Respekt.
+Betonen Sie gegenseitigen Respekt.
 
-Betone den gemeinsamen Zweck.
+Betonen Sie den gemeinsamen Zweck.
 
 [Mehr…](gegenseitigkeit/)
 
@@ -148,15 +148,15 @@ Kommunikation nutzt passende Kanäle, etwa Chat, E-Mail, Video oder Wiki.
 
 ### Für Nachrichten
 
-Vermeide vage erste Nachrichten wie "Hi" oder "Hast du kurz Zeit?". Nenne stattdessen gleich deine Idee, Frage usw.
+Vermeiden Sie vage erste Nachrichten wie "Hallo" oder "Haben Sie kurz Zeit?". Nennen Sie stattdessen gleich Ihre Idee, Frage usw.
 
-Nutze lieber Themenkanäle als Direktnachrichten, denn Themenkanäle können mehr Menschen auf mehr Arten über einen längeren Zeitraum helfen.
+Nutzen Sie lieber Themenkanäle als Direktnachrichten, denn Themenkanäle können mehr Menschen auf mehr Arten über einen längeren Zeitraum helfen.
 
 [Mehr…](chat/)
 
 ### Für Feedback
 
-Bitte oft um Feedback. Gib oft positives Feedback.
+Bitten Sie oft um Feedback. Geben Sie oft positives Feedback.
 
 Formelles Feedback funktioniert am besten, wenn es SMART ist: spezifisch (Specific), messbar (Measurable), umsetzbar (Actionable), nachvollziehbar (Relatable), rechtzeitig (Timely).
 
@@ -164,33 +164,33 @@ Formelles Feedback funktioniert am besten, wenn es SMART ist: spezifisch (Specif
 
 ### Für Reflexion
 
-Stelle einfache Fragen. Beispiel: "Was ist richtig gut gelaufen, und was hättest du gern anders gemacht?"
+Stellen Sie einfache Fragen. Beispiel: "Was ist richtig gut gelaufen, und was hätten Sie gern anders gemacht?"
 
-Reflexion funktioniert am besten, wenn sie zu "Was hast du gelernt?" anregt und dazu, wie sich Wachstum künftig fördern lässt.
+Reflexion funktioniert am besten, wenn sie zu "Was haben Sie gelernt?" anregt und dazu, wie sich Wachstum künftig fördern lässt.
 
 [Mehr…](reflexion/)
 
 ### Für Meetings und Briefings
 
-Schaffe den Rahmen. Beispiel: "Der Zweck dieses Meetings ist X, weil Y."
+Schaffen Sie den Rahmen. Beispiel: "Der Zweck dieses Meetings ist X, weil Y."
 
-Ziele auf das Ergebnis. Beispiel: "Am Ende dieses Meetings wollen wir X, weil Y."
+Zielen Sie auf das Ergebnis. Beispiel: "Am Ende dieses Meetings wollen wir X, weil Y."
 
 [Mehr…](meetings/)
 
 ### Für asynchrones und verteiltes Arbeiten
 
-Strukturiere Arbeit und Kommunikation für parallele Arbeitsstränge, damit Menschen an einer Aufgabe arbeiten können, während sie auf eine Antwort zu einer anderen warten.
+Strukturieren Sie Arbeit und Kommunikation für parallele Arbeitsstränge, damit Menschen an einer Aufgabe arbeiten können, während sie auf eine Antwort zu einer anderen warten.
 
-Wenn eine Blockade auftritt, arbeite hart daran, sie aufzulösen.
+Wenn eine Blockade auftritt, arbeiten Sie hart daran, sie aufzulösen.
 
 [Mehr…](asynchron/)
 
 ### Für Zeitpläne und Kalender
 
-Gib Zeit für Konzentration und tiefe Arbeit Vorrang. Beispiel: Nutze die Stärken von "[Zeitplan des Machers, Zeitplan des Managers](zeitplan-des-machers-zeitplan-des-managers-von-paul-graham/)".
+Geben Sie Zeit für Konzentration und tiefe Arbeit Vorrang. Beispiel: Nutzen Sie die Stärken von "[Zeitplan des Machers, Zeitplan des Managers](zeitplan-des-machers-zeitplan-des-managers-von-paul-graham/)".
 
-Stelle sicher, dass alle Beteiligten die Erwartungen an Erreichbarkeit, Anwesenheit, Zu- und Absagen und Ähnliches kennen.
+Stellen Sie sicher, dass alle Beteiligten die Erwartungen an Erreichbarkeit, Anwesenheit, Zu- und Absagen und Ähnliches kennen.
 
 [Mehr…](zeitpläne/)
 
@@ -206,7 +206,7 @@ Für Rückfragen: Alle können jederzeit um Klärung bitten, indem sie mit einer
 
 Teambildung ist gut und wertvoll, weil sie Kommunikation, Vertrauen und Teamarbeit verbessert.
 
-Respektiere die Unterschiede der Menschen, wenn sie nicht teilnehmen können.
+Respektieren Sie die Unterschiede der Menschen, wenn sie nicht teilnehmen können.
 
 [Mehr…](teambildung/)
 
@@ -228,17 +228,17 @@ Alle im Team üben, wie sie ihre Zugangsdaten als verloren, gestohlen oder ander
 
 ### Für gemeinsame Räume
 
-Hänge wichtige Informationen gut sichtbar aus, etwa Telefonnummern, WLAN-Zugangsdaten, Raumbuchungen usw.
+Hängen Sie wichtige Informationen gut sichtbar aus, etwa Telefonnummern, WLAN-Zugangsdaten, Raumbuchungen usw.
 
-Wenn du im gemeinsamen Raum vertrauliche Informationen verwendest, musst du sicherstellen, dass sie vertraulich bleiben.
+Wenn Sie im gemeinsamen Raum vertrauliche Informationen verwenden, müssen Sie sicherstellen, dass sie vertraulich bleiben.
 
 [Mehr…](gemeinsame-räume/)
 
 ### Für E-Mails
 
-Wenn die lesende Person schnell sein soll, schreibe "DRINGEND".
+Wenn die lesende Person schnell sein soll, schreiben Sie "DRINGEND".
 
-Wenn die lesende Person etwas tun soll, schreibe "AKTION".
+Wenn die lesende Person etwas tun soll, schreiben Sie "AKTION".
 
 [Mehr…](e-mail/)
 
