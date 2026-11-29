@@ -31,6 +31,7 @@ shared globally.
 | `id-001` | Bahasa Indonesia (Dunia) | Complete; copy of id-id      |
 | `ru-ru` | Русский (Россия)          | Complete; Russian translation, Cyrillic slugs |
 | `ru-001` | Русский (мир)            | Complete; copy of ru-ru      |
+| `ru-by` | Русский (Беларусь)        | Complete; copy of ru-ru (no Russia-only wording to change) |
 | `fr-fr` | Français (France)         | Complete; French translation, French slugs |
 | `fr-001` | Français (monde)         | Complete; copy of fr-fr      |
 | `fr-ca` | Français (Canada)         | Complete; fr-fr adapted to Quebec (courriel, cellulaire, gestionnaire) |
@@ -39,7 +40,7 @@ shared globally.
 | `ko-kr` | 한국어(대한민국)          | Complete; Korean translation, Hangul slugs |
 | `ko-001` | 한국어(세계)             | Complete; copy of ko-kr      |
 
-Planned order for new locales: ru-by, bn-bd, bn-001, bn-in, id-my, en-gb-oxendict.
+Planned order for new locales: bn-bd, bn-001, bn-in, id-my, en-gb-oxendict.
 
 ## Layout
 
@@ -125,6 +126,7 @@ and slug matching accepts any characters except `/`.
   are transliterated with the original in brackets on first use, and company,
   product, and project names stay in Latin script.
 - ru-001: same text as ru-ru.
+- ru-by: same text as ru-ru; the content has no Russia-specific references.
 - fr-fr: French, addressing the reader as vous; French slugs with accents
   (e.g. `réunions`, `glossaire`, `normes-d-équipe-d-esther-derby`), NFC-normalized,
   with hyphens in place of apostrophes; guillemets « » and a no-break space before
