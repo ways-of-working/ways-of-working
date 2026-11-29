@@ -39,37 +39,37 @@ Panoramas generales:
 
 Repositorios de apoyo:
 
-- [Liderazgo (Leadership)](https://github.com/joelparkerhenderson/leadership/)
-- [Principios (Principles)](https://github.com/joelparkerhenderson/principles/)
+- [Liderazgo](https://github.com/joelparkerhenderson/leadership/)
+- [Principios](https://github.com/joelparkerhenderson/principles/)
 
 Artículos de apoyo:
 
 - [Principios adultos - de John Perry Barlow](principios-adultos-de-john-perry-barlow/)
 - [Principios - de Nabeel S. Qureshi](principios-de-nabeel-s-qureshi/)
-- [Reglas básicas en Tesla - de Elon Musk](reglas-basicas-en-tesla-de-elon-musk/)
-- [Reglas básicas - de Tree Bressen](reglas-basicas-de-tree-bressen/)
-- [Reglas básicas para reuniones eficaces - de Get The Picture](reglas-basicas-para-reuniones-eficaces-de-get-the-picture/)
-- [Toma de decisiones rápida - de Amazon](toma-de-decisiones-rapida-de-amazon/)
-- [Cómo enviar actualizaciones de avance - de Slava Akhmechet](como-enviar-actualizaciones-de-avance-de-slava-akhmechet/)
-- [Cómo estructuramos nuestro trabajo y equipos en Basecamp](como-estructuramos-el-trabajo-y-los-equipos-en-basecamp/)
+- [Reglas básicas en Tesla - de Elon Musk](reglas-básicas-en-tesla-de-elon-musk/)
+- [Reglas básicas - de Tree Bressen](reglas-básicas-de-tree-bressen/)
+- [Reglas básicas para reuniones eficaces - de Get The Picture](reglas-básicas-para-reuniones-eficaces-de-get-the-picture/)
+- [Toma de decisiones rápida - de Amazon](toma-de-decisiones-rápida-de-amazon/)
+- [Cómo enviar actualizaciones de avance - de Slava Akhmechet](cómo-enviar-actualizaciones-de-avance-de-slava-akhmechet/)
+- [Cómo estructuramos nuestro trabajo y equipos en Basecamp](cómo-estructuramos-el-trabajo-y-los-equipos-en-basecamp/)
 - [Las personas vienen en paquete - de Steve Jobs](las-personas-vienen-en-paquete-de-steve-jobs/)
-- [Prácticas de gestión de proyectos - de participantes de Hacker News](practicas-de-gestion-de-proyectos-de-hacker-news/)
+- [Prácticas de gestión de proyectos - de participantes de Hacker News](prácticas-de-gestión-de-proyectos-de-hacker-news/)
 - [Reglas del camino - de Jerry Perenchio](reglas-del-camino-de-jerry-perenchio/)
-- [Marco Ágil Escalado (SAFe)](marco-agil-escalado-safe/)
-- [Ingeniería de software en Google](ingenieria-de-software-en-google/)
+- [Marco Ágil Escalado (SAFe)](marco-ágil-escalado-safe/)
+- [Ingeniería de software en Google](ingeniería-de-software-en-google/)
 - [Consejos de trabajo en software - de Cyranix](consejos-de-trabajo-en-software-de-cyranix/)
 - [Ejemplo de acuerdos de trabajo en equipo - de giffconstable](ejemplo-de-acuerdo-de-trabajo-en-equipo-de-giff-constable/)
-- [Los 7 hábitos de la gente altamente efectiva](los-7-habitos-de-la-gente-altamente-efectiva/)
+- [Los 7 hábitos de la gente altamente efectiva](los-7-hábitos-de-la-gente-altamente-efectiva/)
 - [Los protocolos centrales - de McCarthy](los-protocolos-centrales-de-mccarthy/)
 - [Las cinco claves de un equipo exitoso en Google](las-cinco-claves-de-un-equipo-exitoso-en-google/)
-- [El colaborador pragmático de código abierto](el-colaborador-pragmatico-de-codigo-abierto/)
-- [Las leyes no escritas de la ingeniería en Stedi](las-leyes-no-escritas-de-la-ingenieria-en-stedi/)
-- [Lista de gestión de ingeniería - de Patrick Newman](lista-de-gestion-de-ingenieria-de-patrick-newman/)
-- [Estrategias para mejorar la comunicación laboral - de Calm Business](estrategias-para-mejorar-la-comunicacion-laboral-de-calm-business/)
-- [Lista de incorporación e inducción - de employmenthero](lista-de-incorporacion-e-induccion-de-employment-hero/)
-- [Nuestros valores - Qué significa trabajar en ZOE](nuestros-valores-que-significa-trabajar-en-zoe/)
+- [El colaborador pragmático de código abierto](el-colaborador-pragmático-de-código-abierto/)
+- [Las leyes no escritas de la ingeniería en Stedi](las-leyes-no-escritas-de-la-ingeniería-en-stedi/)
+- [Lista de gestión de ingeniería - de Patrick Newman](lista-de-gestión-de-ingeniería-de-patrick-newman/)
+- [Estrategias para mejorar la comunicación laboral - de Calm Business](estrategias-para-mejorar-la-comunicación-laboral-de-calm-business/)
+- [Lista de incorporación e inducción - de employmenthero](lista-de-incorporación-e-inducción-de-employment-hero/)
+- [Nuestros valores - Qué significa trabajar en ZOE](nuestros-valores-qué-significa-trabajar-en-zoe/)
 - [101 consejos adicionales - de Kevin Kelly](101-consejos-adicionales-de-kevin-kelly/)
-- [Agenda para un día de sesiones](agenda-para-un-dia-de-sesiones/)
+- [Agenda para un día de sesiones](agenda-para-un-día-de-sesiones/)
 
 ## Ideas
 
@@ -160,7 +160,7 @@ Pide retroalimentación seguido. Da retroalimentación positiva seguido.
 
 La retroalimentación formal funciona mejor cuando es SMART: específica (Specific), medible (Measurable), accionable (Actionable), cercana (Relatable) y oportuna (Timely).
 
-[Más…](retroalimentacion/)
+[Más…](retroalimentación/)
 
 ### Para la reflexión
 
@@ -168,7 +168,7 @@ Haz preguntas sencillas. Ejemplo: "¿Qué es algo que salió muy bien, y qué es
 
 La reflexión funciona mejor cuando motiva el "¿Qué aprendiste?" y cómo fomentar el crecimiento de aquí en adelante.
 
-[Más…](reflexion/)
+[Más…](reflexión/)
 
 ### Para las reuniones y sesiones informativas
 
@@ -184,7 +184,7 @@ Estructura el trabajo y las comunicaciones en flujos de trabajo paralelos, para 
 
 Cuando surja un bloqueo, esfuérzate por desbloquearlo.
 
-[Más…](asincronia/)
+[Más…](asincronía/)
 
 ### Para los horarios y calendarios
 
@@ -200,7 +200,7 @@ Para votar: pulgar arriba significa sí; pulgar abajo significa no; pulgar de la
 
 Para pedir una aclaración: cualquiera, en cualquier momento, puede pedir una aclaración haciendo con una mano la seña de la letra "C". Todos hacen una pausa. Quien habla toma el control. Quien habla y quien pregunta lo comentan.
 
-[Más…](senas/)
+[Más…](señas/)
 
 ### Para la integración del equipo
 
@@ -208,7 +208,7 @@ La integración del equipo es buena y valiosa porque mejora la comunicación, la
 
 Respeta las diferencias de las personas si no pueden asistir.
 
-[Más…](integracion/)
+[Más…](integración/)
 
 ### Para la orientación
 
@@ -216,7 +216,7 @@ Usamos un documento de "personas". Incluye nuestros nombres, datos de contacto, 
 
 Usamos un documento de "proyectos". Incluye nuestros proyectos, sus propósitos y su avance, como la presentación de una startup para inversores.
 
-[Más…](orientacion/)
+[Más…](orientación/)
 
 ### Para las credenciales
 
@@ -240,7 +240,7 @@ Si necesitas que el lector actúe rápido, escribe "URGENTE".
 
 Si necesitas que el lector haga algo, escribe "ACCIÓN".
 
-[Más…](correo-electronico/)
+[Más…](correo-electrónico/)
 
 ### Para la seguridad
 

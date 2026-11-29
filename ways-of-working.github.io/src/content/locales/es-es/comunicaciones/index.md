@@ -16,7 +16,7 @@ Comunica de más. Normalmente es mejor decir demasiado y demasiado seguido, que 
 
 Para las comunicaciones en reuniones, prueba las [formas de trabajo para reuniones](../reuniones/).
 
-Para las comunicaciones en nuestras reuniones de grupo y videollamadas, prueba las [formas de trabajo para las señas](../senas/).
+Para las comunicaciones en nuestras reuniones de grupo y videollamadas, prueba las [formas de trabajo para las señas](../señas/).
 
 Los compañeros se comprometen a leer las comunicaciones que se les envían directamente en un plazo de 1 día hábil desde que las reciben.
 

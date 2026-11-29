@@ -39,8 +39,8 @@ Trosolygon:
 
 Ystorfeydd ategol:
 
-- [Arweinyddiaeth (Leadership)](https://github.com/joelparkerhenderson/leadership/)
-- [Egwyddorion (Principles)](https://github.com/joelparkerhenderson/principles/)
+- [Arweinyddiaeth](https://github.com/joelparkerhenderson/leadership/)
+- [Egwyddorion](https://github.com/joelparkerhenderson/principles/)
 
 Ffeiliau ategol:
 
@@ -55,7 +55,7 @@ Ffeiliau ategol:
 - [Mae pobl yn becynnau cyfan - gan Steve Jobs](mae-pobl-yn-becynnau-cyfan-gan-steve-jobs-a-terrible-software/)
 - [Arferion rheoli prosiectau - gan gyfranogwyr Hacker News](arferion-rheoli-prosiectau-gan-hacker-news/)
 - [Rheolau'r Ffordd - gan Jerry Perenchio](rheolau-r-ffordd-gan-jerry-perenchio/)
-- [Fframwaith Ystwyth Graddedig (Scaled Agile Framework, SAFe)](fframwaith-ystwyth-graddedig-safe/)
+- [Fframwaith Ystwyth Graddedig (SAFe)](fframwaith-ystwyth-graddedig-safe/)
 - [Peirianneg Meddalwedd yn Google](peirianneg-meddalwedd-yn-google/)
 - [Cyngor gweithio ar feddalwedd - gan Cyranix](cyngor-gweithio-ar-feddalwedd-gan-cyranix/)
 - [Enghraifft o gytundebau gweithio tîm gan giffconstable](enghraifft-o-gytundeb-gweithio-tîm-gan-giffconstable/)

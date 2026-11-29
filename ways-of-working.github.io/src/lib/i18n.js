@@ -251,8 +251,50 @@ const ES = {
 	chooseLanguage: 'Elige un idioma'
 };
 
+/** @type {Partial<Strings>} */
+const DE_STR = {
+	tagline: 'Wie Menschen arbeiten, vor allem gemeinsam in Teams: Prinzipien, Werte, Grundregeln, Arbeitsvereinbarungen und über 100 Tipps für die Teamarbeit.',
+	translations: 'Übersetzungen: ',
+	navHome: 'Start',
+	navArticles: 'Artikel',
+	navGlossary: 'Glossar',
+	navMain: 'Hauptmenü',
+	browseArticles: 'Alle {count} Artikel ansehen',
+	articlesHeading: 'Alle Artikel',
+	backToArticles: 'Alle Artikel',
+	editOnGitHub: 'Diese Seite auf GitHub bearbeiten',
+	skipToContent: 'Zum Inhalt springen',
+	pickerLinks: 'Seiten',
+	pickerSearch: 'Suche',
+	pickerSearchInput: 'Suchbegriffe',
+	pickerSearchSubmit: 'Suchen',
+	pickerTheme: 'Design',
+	pickerLanguage: 'Sprache',
+	pickerTextSize: 'Textgröße',
+	pickerShare: 'Teilen',
+	shareCopyLink: 'Link kopieren',
+	shareCopied: 'Link kopiert',
+	shareCopyFailed: 'Link konnte nicht kopiert werden',
+	shareEmail: 'Link per E-Mail senden',
+	shareLinkedin: 'Auf LinkedIn teilen',
+	shareReddit: 'Auf Reddit teilen',
+	shareBluesky: 'Auf Bluesky teilen',
+	shareMastodon: 'Auf Mastodon teilen',
+	searchTitle: 'Suche: {query}',
+	searchLoading: 'Suche läuft…',
+	searchUnavailable: 'Die Suche ist gerade nicht verfügbar.',
+	searchResults: '{count} Ergebnisse für {query}',
+	searchResult: '1 Ergebnis für {query}',
+	searchNone: 'Versuche es mit weniger oder anderen Wörtern, oder sieh dir alle Artikel an.',
+	footerAbout: 'wie Menschen arbeiten, vor allem gemeinsam in Teams',
+	footerNote: 'Vorschläge und Korrekturen sind willkommen: Eröffne ein Issue oder einen Pull Request.',
+	notFoundTitle: 'Seite nicht gefunden',
+	notFoundText: 'Diese Seite gibt es nicht. Vielleicht wurde sie verschoben, oder der Link ist falsch geschrieben.',
+	chooseLanguage: 'Sprache wählen'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

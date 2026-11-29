@@ -69,6 +69,10 @@ test('locales', () => {
 	assert.equal(routeForLanguages(['es-AR']), 'es-001');
 	assert.equal(localeLabel('es-001'), 'Español');
 	assert.equal(pathForLocale('/en-us/meetings/', 'es-es'), '/es-es/reuniones/');
+	assert.equal(routeForLanguages(['de-DE']), 'de-de');
+	assert.equal(routeForLanguages(['de-AT']), 'de-001');
+	assert.equal(localeLabel('de-001'), 'Deutsch');
+	assert.equal(pathForLocale('/en-us/the-7-habits-of-highly-effective-people/', 'de-de'), '/de-de/die-7-wege-zur-effektivität/');
 	assert.equal(pathForLocale('/en-us/chat/', 'en-us'), '/en-us/chat/');
 	assert.equal(pathForLocale('/en-us/chat/', 'cy-gb'), '/cy-gb/sgwrsio/');
 	assert.equal(topicPath('cy-gb', 'glossary'), '/cy-gb/geirfa/');

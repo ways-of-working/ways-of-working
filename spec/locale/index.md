@@ -19,6 +19,8 @@ shared globally.
 | `es-mx` | Español (México)          | Complete; Mexican Spanish translation, Spanish slugs |
 | `es-001` | Español (mundo)          | Complete; es-mx with Mexico-only words made neutral |
 | `es-es` | Español (España)          | Complete; es-mx adapted to Spain (vosotros, ordenador, móvil) |
+| `de-de` | Deutsch (Deutschland)     | Complete; German translation, German slugs |
+| `de-001` | Deutsch (Welt)           | Complete; copy of de-de      |
 
 Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
 
@@ -72,11 +74,14 @@ and slug matching accepts any characters except `/`.
   brackets on first use, and company, product, and project names stay in Latin script.
 - es-mx: Mexican Spanish; address the reader as tú, and avoid plural
   "ustedes" commands (they become "vosotros" in Spain) except in formal speech;
-  Spanish slugs without accents (e.g. `reuniones`, `glosario`).
+  Spanish slugs with accents (e.g. `reuniones`, `reflexión`, `señas`).
 - es-001: es-mx with Mexico-only words made neutral (palomita → marca de
   verificación, gafete → credencial, botanas → bocadillos).
 - es-es: es-mx adapted to Spain: vosotros commands, ordenador, móvil, portátil,
   auriculares, aparcamiento, enfadado, vídeo, planificación, beneficios.
+- de-de: German, addressing the reader as du (the Packard speech uses Sie);
+  German slugs with umlauts (e.g. `meetings`, `glossar`, `die-7-wege-zur-effektivität`).
+- de-001: same text as de-de.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
