@@ -25,6 +25,8 @@ shared globally.
 | `id-001` | Bahasa Indonesia (Dunia) | Complete; copy of id-id      |
 | `ru-ru` | Русский (Россия)          | Complete; Russian translation, Cyrillic slugs |
 | `ru-001` | Русский (мир)            | Complete; copy of ru-ru      |
+| `fr-fr` | Français (France)         | Complete; French translation, French slugs |
+| `fr-001` | Français (monde)         | Complete; copy of fr-fr      |
 
 Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
 
@@ -94,6 +96,11 @@ and slug matching accepts any characters except `/`.
   are transliterated with the original in brackets on first use, and company,
   product, and project names stay in Latin script.
 - ru-001: same text as ru-ru.
+- fr-fr: French, addressing the reader as vous; French slugs with accents
+  (e.g. `réunions`, `glossaire`, `normes-d-équipe-d-esther-derby`), NFC-normalized,
+  with hyphens in place of apostrophes; guillemets « » and a no-break space before
+  `:` `;` `?` `!`; names, titles of cited works, and product names stay as written.
+- fr-001: same text as fr-fr.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

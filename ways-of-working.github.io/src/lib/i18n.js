@@ -377,8 +377,49 @@ const RU_STR = {
 	chooseLanguage: 'Выберите язык'
 };
 
+const FR_STR = {
+	tagline: 'Comment les gens travaillent, en particulier ensemble en équipe : principes, valeurs, règles de base, accords de travail et plus de 100 conseils pour le travail en équipe.',
+	translations: 'Traductions : ',
+	navHome: 'Accueil',
+	navArticles: 'Articles',
+	navGlossary: 'Glossaire',
+	navMain: 'Navigation principale',
+	browseArticles: 'Tous les articles ({count})',
+	articlesHeading: 'Tous les articles',
+	backToArticles: 'Tous les articles',
+	editOnGitHub: 'Modifier cette page sur GitHub',
+	skipToContent: 'Aller au contenu',
+	pickerLinks: 'Pages',
+	pickerSearch: 'Recherche',
+	pickerSearchInput: 'Termes de recherche',
+	pickerSearchSubmit: 'Rechercher',
+	pickerTheme: 'Thème',
+	pickerLanguage: 'Langue',
+	pickerTextSize: 'Taille du texte',
+	pickerShare: 'Partager',
+	shareCopyLink: 'Copier le lien',
+	shareCopied: 'Lien copié',
+	shareCopyFailed: 'Impossible de copier le lien',
+	shareEmail: 'Envoyer le lien par e-mail',
+	shareLinkedin: 'Partager sur LinkedIn',
+	shareReddit: 'Partager sur Reddit',
+	shareBluesky: 'Partager sur Bluesky',
+	shareMastodon: 'Partager sur Mastodon',
+	searchTitle: 'Recherche : {query}',
+	searchLoading: 'Recherche en cours…',
+	searchUnavailable: 'La recherche est indisponible pour le moment.',
+	searchResults: '{count} résultats pour {query}',
+	searchResult: '1 résultat pour {query}',
+	searchNone: 'Essayez moins de mots ou d\'autres mots, ou parcourez tous les articles.',
+	footerAbout: 'comment les gens travaillent, en particulier ensemble en équipe',
+	footerNote: 'Suggestions et corrections bienvenues : ouvrez une issue ou une pull request.',
+	notFoundTitle: 'Page introuvable',
+	notFoundText: 'Cette page n\'existe pas. Elle a peut-être été déplacée, ou le lien contient une faute de frappe.',
+	chooseLanguage: 'Choisir une langue'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {
