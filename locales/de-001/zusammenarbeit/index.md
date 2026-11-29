@@ -22,7 +22,7 @@ Suchen Sie Ihren Anteil am Problem. Jede Person hat einen Anteil, eine Rolle bei
 
 Machen Sie das Teilen sicher. Dazu gehört, ein wichtiges Gespräch vorher anzukündigen, einen neutralen Zeitpunkt und Ort zu wählen usw.
 
-Wenn sich das Problem nicht sofort lösen lässt, vereinbart, von Zeit zu Zeit darüber zu sprechen.
+Wenn sich das Problem nicht sofort lösen lässt, vereinbaren Sie, von Zeit zu Zeit darüber zu sprechen.
 
 Wenn Reden schwerfällt, erwägen Sie zu schreiben. Sie können zum Beispiel eine E-Mail oder einen Tagebucheintrag schreiben, um Fragen zu stellen, Verbesserungen vorzuschlagen oder Gefühle zu beschreiben.
 
