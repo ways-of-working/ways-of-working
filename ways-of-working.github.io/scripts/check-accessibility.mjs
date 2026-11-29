@@ -43,7 +43,7 @@ async function audit(page, label, options = AXE) {
 	return result.violations.length;
 }
 
-const PAGES = ['/en-us/', '/en-us/glossary/', '/en-us/meetings/', '/en-us/the-core-protocols-by-mccarthy/', '/en-us/?meetings', '/cy-gb/', '/cy-gb/cyfarfodydd/', '/en-gb/', '/en-001/', '/zh-cn/', '/zh-cn/会议/', '/zh-001/', '/hi-in/', '/hi-in/बैठकें/', '/hi-001/', '/ar-001/', '/ar-001/الاجتماعات/', '/no-such-page/'];
+const PAGES = ['/en-us/', '/en-us/glossary/', '/en-us/meetings/', '/en-us/the-core-protocols-by-mccarthy/', '/en-us/?meetings', '/cy-gb/', '/cy-gb/cyfarfodydd/', '/en-gb/', '/en-001/', '/zh-cn/', '/zh-cn/会议/', '/zh-001/', '/hi-in/', '/hi-in/बैठकें/', '/hi-001/', '/ar-001/', '/ar-001/الاجتماعات/', '/es-mx/', '/es-es/reuniones/', '/no-such-page/'];
 
 let checks = 0;
 for (const width of [1200, 390]) {

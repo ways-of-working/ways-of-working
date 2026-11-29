@@ -16,6 +16,9 @@ shared globally.
 | `hi-in` | हिन्दी (भारत)              | Complete; Hindi translation, Devanagari slugs |
 | `hi-001` | हिन्दी (विश्व)             | Complete; copy of hi-in      |
 | `ar-001` | العربية (العالم)          | Complete; Modern Standard Arabic, Arabic slugs, right-to-left |
+| `es-mx` | Español (México)          | Complete; Mexican Spanish translation, Spanish slugs |
+| `es-001` | Español (mundo)          | Complete; es-mx with Mexico-only words made neutral |
+| `es-es` | Español (España)          | Complete; es-mx adapted to Spain (vosotros, ordenador, móvil) |
 
 Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
 
@@ -67,6 +70,13 @@ and slug matching accepts any characters except `/`.
   are Arabic (e.g. `الاجتماعات`, `المسرد`, `معايير-الفريق-من-إستر-ديربي`),
   NFC-normalized; people's names are transliterated with the original in
   brackets on first use, and company, product, and project names stay in Latin script.
+- es-mx: Mexican Spanish; address the reader as tú, and avoid plural
+  "ustedes" commands (they become "vosotros" in Spain) except in formal speech;
+  Spanish slugs without accents (e.g. `reuniones`, `glosario`).
+- es-001: es-mx with Mexico-only words made neutral (palomita → marca de
+  verificación, gafete → credencial, botanas → bocadillos).
+- es-es: es-mx adapted to Spain: vosotros commands, ordenador, móvil, portátil,
+  auriculares, aparcamiento, enfadado, vídeo, planificación, beneficios.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

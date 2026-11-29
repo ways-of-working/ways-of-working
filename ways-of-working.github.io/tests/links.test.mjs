@@ -64,6 +64,11 @@ test('locales', () => {
 	assert.equal(localeLabel('ar-001'), 'العربية');
 	assert.equal(pathForLocale('/en-us/meetings/', 'ar-001'), '/ar-001/الاجتماعات/');
 	assert.equal(topicPath('ar-001', 'glossary'), '/ar-001/المسرد/');
+	assert.equal(routeForLanguages(['es-MX']), 'es-mx');
+	assert.equal(routeForLanguages(['es-ES']), 'es-es');
+	assert.equal(routeForLanguages(['es-AR']), 'es-001');
+	assert.equal(localeLabel('es-001'), 'Español');
+	assert.equal(pathForLocale('/en-us/meetings/', 'es-es'), '/es-es/reuniones/');
 	assert.equal(pathForLocale('/en-us/chat/', 'en-us'), '/en-us/chat/');
 	assert.equal(pathForLocale('/en-us/chat/', 'cy-gb'), '/cy-gb/sgwrsio/');
 	assert.equal(topicPath('cy-gb', 'glossary'), '/cy-gb/geirfa/');
