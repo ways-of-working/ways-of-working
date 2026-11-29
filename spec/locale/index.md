@@ -21,8 +21,10 @@ shared globally.
 | `es-es` | Español (España)          | Complete; es-mx adapted to Spain (vosotros, ordenador, móvil) |
 | `de-de` | Deutsch (Deutschland)     | Complete; German translation, German slugs |
 | `de-001` | Deutsch (Welt)           | Complete; copy of de-de      |
-| `id-id` | Indonesia (Indonesia)     | Complete; Indonesian translation, Indonesian slugs |
-| `id-001` | Indonesia (Dunia)        | Complete; copy of id-id      |
+| `id-id` | Bahasa Indonesia (Indonesia) | Complete; Indonesian translation, Indonesian slugs |
+| `id-001` | Bahasa Indonesia (Dunia) | Complete; copy of id-id      |
+| `ru-ru` | Русский (Россия)          | Complete; Russian translation, Cyrillic slugs |
+| `ru-001` | Русский (мир)            | Complete; copy of ru-ru      |
 
 Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
 
@@ -87,6 +89,11 @@ and slug matching accepts any characters except `/`.
 - id-id: Indonesian, addressing the reader as Anda; Indonesian slugs
   (e.g. `rapat`, `glosarium`, `norma-tim-dari-esther-derby`).
 - id-001: same text as id-id.
+- ru-ru: Russian, addressing the reader as вы; Cyrillic slugs (e.g. `встречи`,
+  `глоссарий`, `командные-нормы-от-эстер-дерби`), NFC-normalized; people's names
+  are transliterated with the original in brackets on first use, and company,
+  product, and project names stay in Latin script.
+- ru-001: same text as ru-ru.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

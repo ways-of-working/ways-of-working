@@ -335,8 +335,50 @@ const ID_STR = {
 	chooseLanguage: 'Pilih bahasa'
 };
 
+/** @type {Partial<Strings>} */
+const RU_STR = {
+	tagline: 'Как люди работают, особенно вместе в командах: принципы, ценности, основные правила, рабочие соглашения и более 100 советов по командной работе.',
+	translations: 'Переводы: ',
+	navHome: 'Главная',
+	navArticles: 'Статьи',
+	navGlossary: 'Глоссарий',
+	navMain: 'Основная навигация',
+	browseArticles: 'Все статьи ({count})',
+	articlesHeading: 'Все статьи',
+	backToArticles: 'Все статьи',
+	editOnGitHub: 'Редактировать эту страницу на GitHub',
+	skipToContent: 'Перейти к содержимому',
+	pickerLinks: 'Страницы',
+	pickerSearch: 'Поиск',
+	pickerSearchInput: 'Поисковый запрос',
+	pickerSearchSubmit: 'Найти',
+	pickerTheme: 'Тема',
+	pickerLanguage: 'Язык',
+	pickerTextSize: 'Размер текста',
+	pickerShare: 'Поделиться',
+	shareCopyLink: 'Копировать ссылку',
+	shareCopied: 'Ссылка скопирована',
+	shareCopyFailed: 'Не удалось скопировать ссылку',
+	shareEmail: 'Отправить ссылку по электронной почте',
+	shareLinkedin: 'Поделиться в LinkedIn',
+	shareReddit: 'Поделиться в Reddit',
+	shareBluesky: 'Поделиться в Bluesky',
+	shareMastodon: 'Поделиться в Mastodon',
+	searchTitle: 'Поиск: {query}',
+	searchLoading: 'Идёт поиск…',
+	searchUnavailable: 'Поиск сейчас недоступен.',
+	searchResults: 'Результатов по запросу {query}: {count}',
+	searchResult: '1 результат по запросу {query}',
+	searchNone: 'Попробуйте меньше слов или другие слова либо просмотрите все статьи.',
+	footerAbout: 'как люди работают, особенно вместе в командах',
+	footerNote: 'Предложения и исправления приветствуются: откройте issue или pull request.',
+	notFoundTitle: 'Страница не найдена',
+	notFoundText: 'Такой страницы нет. Возможно, она была перемещена или в ссылке опечатка.',
+	chooseLanguage: 'Выберите язык'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {
