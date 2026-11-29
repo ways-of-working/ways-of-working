@@ -63,12 +63,9 @@
 		</div>
 		<section aria-labelledby="articles">
 			<h2 id="articles">{t.articlesHeading}</h2>
-			<ul class="link-list">
+			<ul>
 				{#each data.docs as doc (doc.slug)}
-					<li class="link-list-item">
-						<a class="link-list-title" href="/{code}/{doc.slug}/">{doc.title}</a>
-						{#if doc.description}<p class="link-list-description">{doc.description}</p>{/if}
-					</li>
+					<li><a href="/{code}/{doc.slug}/">{doc.title}</a></li>
 				{/each}
 			</ul>
 		</section>
