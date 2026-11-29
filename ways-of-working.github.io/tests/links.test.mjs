@@ -56,6 +56,10 @@ test('locales', () => {
 	assert.equal(localeLabel('zh-001'), '中文');
 	assert.equal(pathForLocale('/en-us/meetings/', 'zh-cn'), '/zh-cn/会议/');
 	assert.equal(topicPath('zh-001', 'glossary'), '/zh-001/术语表/');
+	assert.equal(routeForLanguages(['hi-IN']), 'hi-in');
+	assert.equal(routeForLanguages(['hi']), 'hi-001');
+	assert.equal(pathForLocale('/en-us/meetings/', 'hi-in'), '/hi-in/बैठकें/');
+	assert.equal(topicPath('hi-001', 'glossary'), '/hi-001/शब्दावली/');
 	assert.equal(pathForLocale('/en-us/chat/', 'en-us'), '/en-us/chat/');
 	assert.equal(pathForLocale('/en-us/chat/', 'cy-gb'), '/cy-gb/sgwrsio/');
 	assert.equal(topicPath('cy-gb', 'glossary'), '/cy-gb/geirfa/');

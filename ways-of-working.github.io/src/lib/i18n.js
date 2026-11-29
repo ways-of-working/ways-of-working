@@ -125,8 +125,50 @@ const ZH_CN = {
 	chooseLanguage: '选择语言'
 };
 
+/** @type {Partial<Strings>} */
+const HI_IN = {
+	tagline: 'लोग कैसे काम करते हैं, ख़ासकर टीमों में एक साथ: सिद्धांत, मूल्य, बुनियादी नियम, कार्य समझौते, और टीमवर्क के लिए 100 से अधिक सुझाव।',
+	translations: 'अनुवाद: ',
+	navHome: 'मुखपृष्ठ',
+	navArticles: 'लेख',
+	navGlossary: 'शब्दावली',
+	navMain: 'मुख्य',
+	browseArticles: 'सभी {count} लेख देखें',
+	articlesHeading: 'सभी लेख',
+	backToArticles: 'सभी लेख',
+	editOnGitHub: 'इस पृष्ठ को GitHub पर संपादित करें',
+	skipToContent: 'सामग्री पर जाएँ',
+	pickerLinks: 'पृष्ठ',
+	pickerSearch: 'खोज',
+	pickerSearchInput: 'खोज शब्द',
+	pickerSearchSubmit: 'खोजें',
+	pickerTheme: 'थीम',
+	pickerLanguage: 'भाषा',
+	pickerTextSize: 'अक्षर का आकार',
+	pickerShare: 'साझा करें',
+	shareCopyLink: 'लिंक कॉपी करें',
+	shareCopied: 'लिंक कॉपी हो गया',
+	shareCopyFailed: 'लिंक कॉपी नहीं हो सका',
+	shareEmail: 'लिंक ईमेल करें',
+	shareLinkedin: 'LinkedIn पर साझा करें',
+	shareReddit: 'Reddit पर साझा करें',
+	shareBluesky: 'Bluesky पर साझा करें',
+	shareMastodon: 'Mastodon पर साझा करें',
+	searchTitle: 'खोज: {query}',
+	searchLoading: 'खोज जारी है…',
+	searchUnavailable: 'खोज अभी उपलब्ध नहीं है।',
+	searchResults: '{query} के लिए {count} परिणाम',
+	searchResult: '{query} के लिए 1 परिणाम',
+	searchNone: 'कम या अलग शब्द आज़माएँ, या सभी लेख देखें।',
+	footerAbout: 'लोग कैसे काम करते हैं, ख़ासकर टीमों में एक साथ',
+	footerNote: 'सुझावों और सुधारों का स्वागत है: एक इश्यू (issue) या पुल अनुरोध (pull request) खोलें।',
+	notFoundTitle: 'पृष्ठ नहीं मिला',
+	notFoundText: 'वह पृष्ठ मौजूद नहीं है। हो सकता है वह हटा दिया गया हो, या लिंक ग़लत टाइप किया गया हो।',
+	chooseLanguage: 'भाषा चुनें'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {
