@@ -293,8 +293,50 @@ const DE_STR = {
 	chooseLanguage: 'Sprache wählen'
 };
 
+/** @type {Partial<Strings>} */
+const ID_STR = {
+	tagline: 'Bagaimana orang bekerja, terutama bersama-sama dalam tim: prinsip, nilai, aturan dasar, kesepakatan kerja, dan lebih dari 100 tips untuk kerja tim.',
+	translations: 'Terjemahan: ',
+	navHome: 'Beranda',
+	navArticles: 'Artikel',
+	navGlossary: 'Glosarium',
+	navMain: 'Utama',
+	browseArticles: 'Lihat semua {count} artikel',
+	articlesHeading: 'Semua artikel',
+	backToArticles: 'Semua artikel',
+	editOnGitHub: 'Sunting halaman ini di GitHub',
+	skipToContent: 'Langsung ke konten',
+	pickerLinks: 'Halaman',
+	pickerSearch: 'Cari',
+	pickerSearchInput: 'Kata kunci pencarian',
+	pickerSearchSubmit: 'Cari',
+	pickerTheme: 'Tema',
+	pickerLanguage: 'Bahasa',
+	pickerTextSize: 'Ukuran teks',
+	pickerShare: 'Bagikan',
+	shareCopyLink: 'Salin tautan',
+	shareCopied: 'Tautan disalin',
+	shareCopyFailed: 'Tautan tidak dapat disalin',
+	shareEmail: 'Kirim tautan lewat email',
+	shareLinkedin: 'Bagikan di LinkedIn',
+	shareReddit: 'Bagikan di Reddit',
+	shareBluesky: 'Bagikan di Bluesky',
+	shareMastodon: 'Bagikan di Mastodon',
+	searchTitle: 'Pencarian: {query}',
+	searchLoading: 'Mencari…',
+	searchUnavailable: 'Pencarian sedang tidak tersedia.',
+	searchResults: '{count} hasil untuk {query}',
+	searchResult: '1 hasil untuk {query}',
+	searchNone: 'Coba lebih sedikit kata atau kata yang berbeda, atau lihat semua artikel.',
+	footerAbout: 'bagaimana orang bekerja, terutama bersama-sama dalam tim',
+	footerNote: 'Saran dan koreksi dipersilakan: buka issue atau pull request.',
+	notFoundTitle: 'Halaman tidak ditemukan',
+	notFoundText: 'Halaman itu tidak ada. Mungkin sudah dipindahkan, atau tautannya salah ketik.',
+	chooseLanguage: 'Pilih bahasa'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'hi-in': HI_IN, 'hi-001': HI_IN, 'ar-001': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

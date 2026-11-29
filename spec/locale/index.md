@@ -21,6 +21,8 @@ shared globally.
 | `es-es` | Español (España)          | Complete; es-mx adapted to Spain (vosotros, ordenador, móvil) |
 | `de-de` | Deutsch (Deutschland)     | Complete; German translation, German slugs |
 | `de-001` | Deutsch (Welt)           | Complete; copy of de-de      |
+| `id-id` | Indonesia (Indonesia)     | Complete; Indonesian translation, Indonesian slugs |
+| `id-001` | Indonesia (Dunia)        | Complete; copy of id-id      |
 
 Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb).
 
@@ -82,6 +84,9 @@ and slug matching accepts any characters except `/`.
 - de-de: German, addressing the reader as du (the Packard speech uses Sie);
   German slugs with umlauts (e.g. `meetings`, `glossar`, `die-7-wege-zur-effektivität`).
 - de-001: same text as de-de.
+- id-id: Indonesian, addressing the reader as Anda; Indonesian slugs
+  (e.g. `rapat`, `glosarium`, `norma-tim-dari-esther-derby`).
+- id-001: same text as id-id.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
