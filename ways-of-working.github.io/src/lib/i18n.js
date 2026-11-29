@@ -83,8 +83,50 @@ const CY_GB = {
 	chooseLanguage: 'Dewiswch iaith'
 };
 
+/** @type {Partial<Strings>} */
+const ZH_CN = {
+	tagline: '人们如何工作，尤其是在团队中如何协作：原则、价值观、基本规则、工作协议，以及 100 多条团队协作建议。',
+	translations: '翻译：',
+	navHome: '首页',
+	navArticles: '文章',
+	navGlossary: '术语表',
+	navMain: '主导航',
+	browseArticles: '浏览全部 {count} 篇文章',
+	articlesHeading: '全部文章',
+	backToArticles: '全部文章',
+	editOnGitHub: '在 GitHub 上编辑此页',
+	skipToContent: '跳到正文',
+	pickerLinks: '页面',
+	pickerSearch: '搜索',
+	pickerSearchInput: '搜索词',
+	pickerSearchSubmit: '搜索',
+	pickerTheme: '主题',
+	pickerLanguage: '语言',
+	pickerTextSize: '文字大小',
+	pickerShare: '分享',
+	shareCopyLink: '复制链接',
+	shareCopied: '链接已复制',
+	shareCopyFailed: '无法复制链接',
+	shareEmail: '通过电子邮件发送链接',
+	shareLinkedin: '分享到领英（LinkedIn）',
+	shareReddit: '分享到 Reddit',
+	shareBluesky: '分享到 Bluesky',
+	shareMastodon: '分享到 Mastodon',
+	searchTitle: '搜索：{query}',
+	searchLoading: '正在搜索…',
+	searchUnavailable: '搜索功能暂时不可用。',
+	searchResults: '{query} 的搜索结果共 {count} 条',
+	searchResult: '{query} 的搜索结果共 1 条',
+	searchNone: '请尝试更少或不同的词语，或浏览全部文章。',
+	footerAbout: '人们如何工作，尤其是在团队中如何协作',
+	footerNote: '欢迎提出建议和更正：请提交议题（issue）或拉取请求（pull request）。',
+	notFoundTitle: '找不到页面',
+	notFoundText: '该页面不存在。它可能已被移动，或者链接输入有误。',
+	chooseLanguage: '选择语言'
+};
+
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

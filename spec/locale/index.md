@@ -11,9 +11,11 @@ shared globally.
 | `en-gb` | English (United Kingdom)  | Complete; en-us with British spelling |
 | `en-001` | English (World)          | Complete; copy of en-gb      |
 | `cy-gb` | Cymraeg (Y Deyrnas Unedig) | Complete; Welsh translation, Welsh slugs |
+| `zh-cn` | 中文（中国）              | Complete; Simplified Chinese translation, Chinese slugs |
+| `zh-001` | 中文（世界）             | Complete; copy of zh-cn      |
 
 Planned order for new locales: en-gb-oxendict, cy-001 (copy of cy-gb),
-zh-cn (then zh-001), ar-001, hi-in (then hi-001).
+ar-001, hi-in (then hi-001).
 
 ## Layout
 
@@ -49,6 +51,11 @@ and slug matching accepts any characters except `/`.
 - cy-gb: Welsh; slugs are Welsh (e.g. `cyfarfodydd`, `normau-tîm-gan-esther-derby`);
   names, titles of cited works, and product names stay as written, with the
   English term in brackets where it helps.
+- zh-cn: Simplified Chinese; slugs are Chinese (e.g. `会议`, `术语表`,
+  `埃丝特-德比的团队规范`), with hyphens in place of spaces and the middle dot;
+  people's names are transliterated with the original in brackets on first use,
+  and company, product, and project names stay as written.
+- zh-001: same text as zh-cn.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

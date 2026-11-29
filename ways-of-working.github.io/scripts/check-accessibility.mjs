@@ -43,7 +43,7 @@ async function audit(page, label, options = AXE) {
 	return result.violations.length;
 }
 
-const PAGES = ['/en-us/', '/en-us/glossary/', '/en-us/meetings/', '/en-us/the-core-protocols-by-mccarthy/', '/en-us/?meetings', '/cy-gb/', '/cy-gb/cyfarfodydd/', '/en-gb/', '/en-001/', '/no-such-page/'];
+const PAGES = ['/en-us/', '/en-us/glossary/', '/en-us/meetings/', '/en-us/the-core-protocols-by-mccarthy/', '/en-us/?meetings', '/cy-gb/', '/cy-gb/cyfarfodydd/', '/en-gb/', '/en-001/', '/zh-cn/', '/zh-cn/会议/', '/zh-001/', '/no-such-page/'];
 
 let checks = 0;
 for (const width of [1200, 390]) {

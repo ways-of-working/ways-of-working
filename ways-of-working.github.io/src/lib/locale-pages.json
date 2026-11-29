@@ -930,5 +930,471 @@
 				"peer": "2351648c80bf37ae77a0a8e6998c164f"
 			}
 		]
+	},
+	"zh-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"pages": [
+			{
+				"slug": "Basecamp如何组织工作和团队",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "Calm-Business的改善职场沟通策略",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "Cyranix的软件工作建议",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "Employment-Hero的入职与引导清单",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "Giff-Constable的团队工作协议示例",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "Hacker-News的项目管理实践",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "Stedi的工程不成文法则",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "一天会议的议程",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "一对一",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "专注",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "亚马逊的高速决策",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "会议",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "保罗-格雷厄姆的创造者日程与管理者日程",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "入职指引",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "共享空间",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "凭据",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "凯文-凯利的101条额外建议",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "务实的开源贡献者",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "协作者",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "反思",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "反馈",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "史蒂夫-乔布斯谈人是一揽子交易",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "团队凝聚",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "埃丝特-德比的团队规范",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "埃隆-马斯克的特斯拉基本规则",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "安全",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "家人还是同事",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "尊重",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "帕特里克-纽曼的工程管理清单",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "异步",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "我们的价值观-在ZOE工作意味着什么",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "戴夫-帕卡德对惠普经理的演讲",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "戴夫-帕卡德的11条简单规则",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "手势",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "斯拉瓦-阿赫梅切特谈如何发送进度更新",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "日期时间格式",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "日程",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "术语表",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "杰里-佩伦奇奥的行事规则",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "沟通",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "特里-布雷森的基本规则",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "状态指示",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "电子邮件",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "相互",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "简-哈斯克尔的工作协议",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "约翰-佩里-巴洛的成人准则",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "纳比尔-S-库雷希的原则",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "美好",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "聊天",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "规模化敏捷框架-SAFe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "讨论",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "谷歌成功团队的五个关键",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "谷歌的软件工程",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "项目",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "高效会议的基本规则-来自Get-The-Picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "高效能人士的七个习惯",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "麦卡锡的核心协议",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			}
+		]
+	},
+	"zh-cn": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"pages": [
+			{
+				"slug": "Basecamp如何组织工作和团队",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "Calm-Business的改善职场沟通策略",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "Cyranix的软件工作建议",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "Employment-Hero的入职与引导清单",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "Giff-Constable的团队工作协议示例",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "Hacker-News的项目管理实践",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "Stedi的工程不成文法则",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "一天会议的议程",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "一对一",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "专注",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "亚马逊的高速决策",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "会议",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "保罗-格雷厄姆的创造者日程与管理者日程",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "入职指引",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "共享空间",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "凭据",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "凯文-凯利的101条额外建议",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "务实的开源贡献者",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "协作者",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "反思",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "反馈",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "史蒂夫-乔布斯谈人是一揽子交易",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "团队凝聚",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "埃丝特-德比的团队规范",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "埃隆-马斯克的特斯拉基本规则",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "安全",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "家人还是同事",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "尊重",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "帕特里克-纽曼的工程管理清单",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "异步",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "我们的价值观-在ZOE工作意味着什么",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "戴夫-帕卡德对惠普经理的演讲",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "戴夫-帕卡德的11条简单规则",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "手势",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "斯拉瓦-阿赫梅切特谈如何发送进度更新",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "日期时间格式",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "日程",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "术语表",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "杰里-佩伦奇奥的行事规则",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "沟通",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "特里-布雷森的基本规则",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "状态指示",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "电子邮件",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "相互",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "简-哈斯克尔的工作协议",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "约翰-佩里-巴洛的成人准则",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "纳比尔-S-库雷希的原则",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "美好",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "聊天",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "规模化敏捷框架-SAFe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "讨论",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "谷歌成功团队的五个关键",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "谷歌的软件工程",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "项目",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "高效会议的基本规则-来自Get-The-Picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "高效能人士的七个习惯",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "麦卡锡的核心协议",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			}
+		]
 	}
 }
