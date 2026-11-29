@@ -2,23 +2,23 @@
 
 Las "Reglas del camino", según las contó Jerry Perenchio y como se publicaron en The Wall Street Journal:
 
-* Mantente lejos de la prensa. Nada de entrevistas, nada de paneles, nada de discursos, nada de comentarios. Mantente fuera del foco: destiñe tu traje.
+* Manténgase lejos de la prensa. Nada de entrevistas, nada de paneles, nada de discursos, nada de comentarios. Manténgase fuera del foco: destiña su traje.
 * Nada de nepotismo, nada de contratar amigos.
-* Nunca vuelvas a contratar a nadie.
-* Contrata a personas más inteligentes y mejores que tú. Delégales responsabilidades. Eso hará tu trabajo más fácil.
-* Tienes que conocer tu territorio. ¡Al dedillo!
-* Haz tu tarea. Ve preparado.
+* Nunca vuelva a contratar a nadie.
+* Contrate a personas más inteligentes y mejores que usted. Delégueles responsabilidades. Eso hará su trabajo más fácil.
+* Tiene que conocer su territorio. ¡Al dedillo!
+* Haga su tarea. Vaya preparado.
 * Trabajo en equipo.
-* Toma opciones, nunca las des.
-* Confía en tu instinto y en tu sentido común. Si vas en contra de ellos, generalmente te arrepientes.
+* Tome opciones, nunca las dé.
+* Confíe en su instinto y en su sentido común. Si va en contra de ellos, generalmente se arrepiente.
 * Nada de sorpresas. No las damos. No queremos recibirlas.
-* Nunca pierdas de vista en qué negocio estás. Zapatero, a tus zapatos.
-* Cuando te pones el uniforme cada día es para jugar en el Yankee Stadium o en el Dodger Stadium. Piensa en grande.
-* Si tienes un problema, no lo retrases. Enfréntalo de inmediato y resuélvelo.
+* Nunca pierda de vista en qué negocio está. Zapatero, a tus zapatos.
+* Cuando se pone el uniforme cada día es para jugar en el Yankee Stadium o en el Dodger Stadium. Piense en grande.
+* Si tiene un problema, no lo retrase. Enfréntelo de inmediato y resuélvalo.
 * ¡En boca cerrada no entran moscas!
-* Seguridad suprema en ti mismo, nunca arrogancia.
+* Seguridad suprema en sí mismo, nunca arrogancia.
 * Un verdadero líder es accesible: ningún trabajo es demasiado grande ni demasiado pequeño.
-* La comunicación es nuestro negocio. Puedes contactar a cualquiera de tus colegas en cualquier momento y en cualquier lugar.
-* Si cometes un error, admítelo. Solo no cometas demasiados.
-* No seas "la persona del cliente" (hombre o mujer).
-* Siempre, siempre toma el camino correcto. Sé firme pero justo y nunca pierdas el sentido del humor.
+* La comunicación es nuestro negocio. Puede contactar a cualquiera de sus colegas en cualquier momento y en cualquier lugar.
+* Si comete un error, admítalo. Solo no cometa demasiados.
+* No sea "la persona del cliente" (hombre o mujer).
+* Siempre, siempre tome el camino correcto. Sea firme pero justo y nunca pierda el sentido del humor.

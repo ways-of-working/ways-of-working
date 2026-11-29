@@ -8,4 +8,4 @@ Cuando tenemos instalaciones peligrosas, usamos bloqueo y etiquetado (lockout/ta
 
 Cada uno de nuestros proyectos importantes tiene un registro de riesgos, y se mantiene actualizado.
 
-Usamos copias de seguridad que corresponden a nuestro nivel de riesgo planeado, y verificamos con regularidad que los copias de seguridad funcionen.
+Usamos copias de seguridad que corresponden a nuestro nivel de riesgo planeado, y verificamos con regularidad que las copias de seguridad funcionen.

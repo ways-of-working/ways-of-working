@@ -7,7 +7,7 @@ https://www.estherderby.com/norms-values-working-agreements-simple-rules/
 
 Los equipos van formando un patrón de interacción y entendimientos implícitos sobre lo que las personas pueden hacer, deberían hacer, no deberían hacer, deben y no deben hacer en distintas situaciones. Con frecuencia, los patrones se forman sin pensar mucho en sus implicaciones. Las normas de equipo se forman en torno a dónde se sienta la gente en las reuniones, qué tanto retraso es aceptable y si alguien debería traer galletas los martes.
 
-Pero no tienes que dejarlo al azar. Los equipos eficaces tienen un enfoque compartido del trabajo (aunque no un proceso rígido). Definen de forma explícita acuerdos de trabajo sobre "cómo hacemos las cosas". Los acuerdos de equipo evolucionan para atender tanto los retos como las aspiraciones. Los equipos encuentran la manera de hablar de lo que importa y deciden cómo pondrán en práctica esas prioridades día a día.
+Pero no tiene que dejarlo al azar. Los equipos eficaces tienen un enfoque compartido del trabajo (aunque no un proceso rígido). Definen de forma explícita acuerdos de trabajo sobre "cómo hacemos las cosas". Los acuerdos de equipo evolucionan para atender tanto los retos como las aspiraciones. Los equipos encuentran la manera de hablar de lo que importa y deciden cómo pondrán en práctica esas prioridades día a día.
 
 El proceso de desarrollar acuerdos logra (al menos) tres cosas:
 
@@ -30,7 +30,7 @@ Los valores del equipo son declaraciones de lo que las personas consideran impor
 
 Los valores con frecuencia representan las creencias declaradas de la organización, que no siempre coinciden con los valores en la práctica.
 
-Ejemplo: equilibra el trabajo y la vida. (Pero pon atención a lo que de verdad pasa.)
+Ejemplo: equilibre el trabajo y la vida. (Pero ponga atención a lo que de verdad pasa.)
 
 
 ## Normas del equipo
@@ -58,7 +58,7 @@ Ejemplo: el código está terminado cuando pasan todas las pruebas, el cliente a
 
 Las reglas simples son declaraciones breves de aspiración. Buscan guiar las interacciones y la toma de decisiones dentro del grupo y con otros grupos de la organización. Las reglas simples no son específicas de un contexto. Se generalizan a muchas situaciones y hacen que los valores sean accionables. Las reglas simples buscan dar coherencia a toda la organización.
 
-Ejemplo: usa cada fracaso como una oportunidad para aprender.
+Ejemplo: use cada fracaso como una oportunidad para aprender.
 
 
 ## Cómo ponerlos en práctica
@@ -89,14 +89,14 @@ No estoy segura de que yo llegaría tan lejos. Primero preguntaría: ¿por qué?
 Sobre todo en el ejemplo de las reuniones que mencionan Katzenbach y Smith, hay muchas razones por las que las personas llegan tarde o faltan a las reuniones. Es una señal para una conversación, que puede llevar a ajustar el entorno o la regla básica.
 
 
-## Haz acuerdos sostenibles
+## Haga acuerdos sostenibles
 
 También he visto grupos nuevos hacer acuerdos que no son ni realistas ni sostenibles.
 
-En vez de hacerlos cumplir, ajústalos al entorno y a las debilidades humanas. Tener una lista de aspiraciones inalcanzables genera cinismo. Por ejemplo, muy rara vez encuentro un grupo que funcione bien y que no tenga ninguna interrupción, aunque muchos grupos lo tienen como regla. Muchos grupos perfectamente felices y productivos se interrumpen y hablan al mismo tiempo. Terminan los pensamientos de los demás, construyen sobre el germen de una idea. Lo que importa es si hay un patrón. Cuando el número de veces que los hombres interrumpen a las mujeres supera por mucho al contrario, la colaboración se resiente. Cuando algunos integrantes se sienten aplastados por las interrupciones de una persona de mayor rango, eso es un problema.
+En vez de hacerlos cumplir, ajústelos al entorno y a las debilidades humanas. Tener una lista de aspiraciones inalcanzables genera cinismo. Por ejemplo, muy rara vez encuentro un grupo que funcione bien y que no tenga ninguna interrupción, aunque muchos grupos lo tienen como regla. Muchos grupos perfectamente felices y productivos se interrumpen y hablan al mismo tiempo. Terminan los pensamientos de los demás, construyen sobre el germen de una idea. Lo que importa es si hay un patrón. Cuando el número de veces que los hombres interrumpen a las mujeres supera por mucho al contrario, la colaboración se resiente. Cuando algunos integrantes se sienten aplastados por las interrupciones de una persona de mayor rango, eso es un problema.
 
-También he visto a algunos grupos pasarse. Visité un grupo que tenía una lista de 20 reglas básicas. Eran demasiadas para darles seguimiento. Me pregunté qué había pasado en el pasado para que la gente quisiera controlar tanto en el presente. La probabilidad de una infracción aumenta con el número de reglas. Es mejor empezar con unas pocas y dejar que se vuelvan hábito. Luego, observa cómo está trabajando el equipo y crea algunas nuevas, de aspiración (pero mantenlas dentro de lo posible).
+También he visto a algunos grupos pasarse. Visité un grupo que tenía una lista de 20 reglas básicas. Eran demasiadas para darles seguimiento. Me pregunté qué había pasado en el pasado para que la gente quisiera controlar tanto en el presente. La probabilidad de una infracción aumenta con el número de reglas. Es mejor empezar con unas pocas y dejar que se vuelvan hábito. Luego, observe cómo está trabajando el equipo y cree algunas nuevas, de aspiración (pero manténgalas dentro de lo posible).
 
 No todos los grupos necesitan tener una lista de valores de equipo, normas de equipo, reglas básicas, acuerdos de trabajo y reglas simples. La idea no es regular de forma explícita todos los aspectos del comportamiento.
 
-Y cuando visites un grupo, no veas solo la lista de valores y acuerdos. Mira las reglas colocadas a la vista y luego observa cómo actúa realmente la gente.
+Y cuando visite un grupo, no vea solo la lista de valores y acuerdos. Mire las reglas colocadas a la vista y luego observe cómo actúa realmente la gente.

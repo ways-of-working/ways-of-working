@@ -285,12 +285,12 @@ const ES = {
 	searchUnavailable: 'La búsqueda no está disponible en este momento.',
 	searchResults: '{count} resultados para {query}',
 	searchResult: '1 resultado para {query}',
-	searchNone: 'Prueba con menos palabras o con otras distintas, o consulta todos los artículos.',
+	searchNone: 'Pruebe con menos palabras o con otras distintas, o consulte todos los artículos.',
 	footerAbout: 'cómo trabajan las personas, en especial juntas en equipos',
-	footerNote: 'Las sugerencias y correcciones son bienvenidas: abre un issue o un pull request.',
+	footerNote: 'Las sugerencias y correcciones son bienvenidas: abra un issue o un pull request.',
 	notFoundTitle: 'Página no encontrada',
 	notFoundText: 'Esa página no existe. Puede que se haya movido, o que el enlace esté mal escrito.',
-	chooseLanguage: 'Elige un idioma'
+	chooseLanguage: 'Elija un idioma'
 };
 
 /** @type {Partial<Strings>} */

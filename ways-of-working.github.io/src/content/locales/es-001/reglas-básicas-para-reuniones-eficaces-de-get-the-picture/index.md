@@ -2,98 +2,98 @@
 
 https://getthepicture.ca/2018/10/10/list-of-ground-rules-for-effective-meetings/
 
-Llámalas como quieras: normas de reunión, acuerdos de equipo, reglas de participación o condiciones para el éxito. Cuando se trata de reuniones eficaces, es necesario establecer algunas reglas básicas antes de empezar.
+Llámelas como quiera: normas de reunión, acuerdos de equipo, reglas de participación o condiciones para el éxito. Cuando se trata de reuniones eficaces, es necesario establecer algunas reglas básicas antes de empezar.
 
-Aquí hay algunas reglas básicas de uso común (reunidas de colegas y de reuniones en las que hemos participado). Quédate con 3-5 reglas básicas y, después de presentar y explicar al grupo lo que significa cada una, considera pedirle al grupo que agregue otras.
+Aquí hay algunas reglas básicas de uso común (reunidas de colegas y de reuniones en las que hemos participado). Quédese con 3-5 reglas básicas y, después de presentar y explicar al grupo lo que significa cada una, considere pedirle al grupo que agregue otras.
 
-* Preséntate y ELIGE estar presente (trata esta como la conversación más importante en la que puedes estar y silencia o guarda los dispositivos)
+* Preséntese y ELIJA estar presente (trate esta como la conversación más importante en la que puede estar y silencie o guarde los dispositivos)
 
-* Participa al 100%
+* Participe al 100%
 
 * Que todos participen y nadie domine
 
-* Comparte el tiempo para hablar
+* Comparta el tiempo para hablar
 
 * Una persona habla a la vez
 
-* Sé breve y significativo al dar tu opinión
+* Sea breve y significativo al dar su opinión
 
-* Di primero tu "titular", y luego la información de apoyo según haga falta
+* Diga primero su "titular", y luego la información de apoyo según haga falta
 
-* El éxito depende de la participación (comparte ideas, haz preguntas, invita a otros a hablar)
+* El éxito depende de la participación (comparta ideas, haga preguntas, invite a otros a hablar)
 
-* Comparte tu perspectiva única
+* Comparta su perspectiva única
 
-* Comparte tu experiencia (no la de otros)
+* Comparta su experiencia (no la de otros)
 
-* Permite que se escuche cada voz
+* Permita que se escuche cada voz
 
-* Sé generativo y usa el pensamiento "Sí… y" (no "Sí… pero")
+* Sea generativo y use el pensamiento "Sí… y" (no "Sí… pero")
 
-* Escucha para entender
+* Escuche para entender
 
-* Escucha con atención en vez de "armar tu propia historia"
+* Escuche con atención en vez de "armar su propia historia"
 
 * El significado está en quien escucha
 
-* Escucha desde el "nosotros" pero habla desde el "yo"
+* Escuche desde el "nosotros" pero hable desde el "yo"
 
-* Respeta lo que piensan los demás y valora sus aportes
+* Respete lo que piensan los demás y valore sus aportes
 
-* Escucha para entender: indaga (pregunta) antes de abogar (persuadir)
+* Escuche para entender: indague (pregunte) antes de abogar (persuadir)
 
 * Cuidado con la abstracción sin sentido
 
-* Trata todo lo que escuches como una oportunidad para aprender y crecer
+* Trate todo lo que escuche como una oportunidad para aprender y crecer
 
-* Expresa los supuestos ocultos
+* Exprese los supuestos ocultos
 
-* Cuestiona las creencias más arraigadas
+* Cuestione las creencias más arraigadas
 
-* Busca puntos en común y entendimiento (no problemas y conflicto)
+* Busque puntos en común y entendimiento (no problemas y conflicto)
 
-* Discrepa sin ser desagradable
+* Discrepe sin ser desagradable
 
-* Recuerda la responsabilidad y no ponerte a la defensiva
+* Recuerde la responsabilidad y no ponerse a la defensiva
 
-* Habla con honestidad
+* Hable con honestidad
 
-* Usa frases en primera persona
+* Use frases en primera persona
 
-* Busca la unidad (no la separación)
+* Busque la unidad (no la separación)
 
-* Sé positivo, no juzgues y mantente abierto a nuevas ideas
+* Sea positivo, no juzgue y manténgase abierto a nuevas ideas
 
-* Di tu verdad, sin culpar ni juzgar
+* Diga su verdad, sin culpar ni juzgar
 
-* Déjate intrigar por las diferencias que escuchas
+* Déjese intrigar por las diferencias que escucha
 
-* Espera sorprenderte
+* Espere sorprenderse
 
 * Todas las ideas son válidas
 
-* Critica las ideas, no a las personas
+* Critique las ideas, no a las personas
 
-* Mantente abierto a nuevas formas de hacer las cosas
+* Manténgase abierto a nuevas formas de hacer las cosas
 
-* Pregunta "¿qué es posible?", no "¿qué está mal?". Sigue preguntando
+* Pregunte "¿qué es posible?", no "¿qué está mal?". Siga preguntando
 
-* Escucha cómo emerge el futuro
+* Escuche cómo emerge el futuro
 
-* Mantente en el nivel estratégico (fuera de lo operativo)
+* Manténgase en el nivel estratégico (fuera de lo operativo)
 
-* Con la transformación, espera ansiedad
+* Con la transformación, espere ansiedad
 
-* Suelta el resultado
+* Suelte el resultado
 
-* Gestiona el trabajo en grupo
+* Gestione el trabajo en grupo
 
-* Cumplir el horario es responsabilidad de todos; respeta los límites de tiempo
+* Cumplir el horario es responsabilidad de todos; respete los límites de tiempo
 
-* No te metas en los detalles ni en los pantanos
+* No se meta en los detalles ni en los pantanos
 
 * Confidencialidad (lo que se dice/escribe en la sala se queda en la sala)
 
-* ¡Trae tu sentido del humor y diviértete!
+* ¡Traiga su sentido del humor y diviértase!
 
-Una vez que fijes las pautas de tu reunión, asegúrate de que todos los participantes conozcan tus expectativas. Una gran manera de recordárselas, sin decir una palabra, es usar una agenda visual. Así tienes una referencia gráfica de las reglas básicas a la vista, donde pueden ayudar al grupo a autorregularse.
+Una vez que fije las pautas de su reunión, asegúrese de que todos los participantes conozcan sus expectativas. Una gran manera de recordárselas, sin decir una palabra, es usar una agenda visual. Así tiene una referencia gráfica de las reglas básicas a la vista, donde pueden ayudar al grupo a autorregularse.

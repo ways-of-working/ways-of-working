@@ -8,18 +8,18 @@ Para pedir una aclaración: cualquiera, en cualquier momento, puede pedir una ac
 
 Para pedir un tiempo fuera: cualquiera, en cualquier momento, puede pedir un tiempo fuera haciendo con las dos manos la seña de la letra "T". Todos se detienen. El moderador toma el control. El moderador y quien lo pidió lo comentan.
 
-Para pedir la palabra por turno: levanta la mano abierta. Todos dejarán hablar a esa persona cuando le toque.
+Para pedir la palabra por turno: levante la mano abierta. Todos dejarán hablar a esa persona cuando le toque.
 
-Entiendo: haz la seña de "OK".
+Entiendo: haga la seña de "OK".
 
-No entiendo: lleva la mano abierta al pecho, con la palma hacia el frente, y muévela de lado a lado.
+No entiendo: lleve la mano abierta al pecho, con la palma hacia el frente, y muévala de lado a lado.
 
-Más fuerte, por favor: lleva la mano abierta a la oreja, con la palma hacia el frente, para que el moderador o quien habla lo note. Puede significar "por favor enciende tu micrófono".
+Más fuerte, por favor: lleve la mano abierta a la oreja, con la palma hacia el frente, para que el moderador o quien habla lo note. Puede significar "por favor encienda su micrófono".
 
-Más bajo, por favor: haz la seña de "shhh" con el dedo índice sobre los labios. Puede significar "por favor apaga tu micrófono".
+Más bajo, por favor: haga la seña de "shhh" con el dedo índice sobre los labios. Puede significar "por favor apague su micrófono".
 
-Alto/espera, por favor: levanta el puño cerrado, con los dedos hacia el frente.
+Alto/espere, por favor: levante el puño cerrado, con los dedos hacia el frente.
 
-Estoy escribiendo en el chat: muestra la mano y mueve los dedos como si escribieras en un teclado.
+Estoy escribiendo en el chat: muestre la mano y mueva los dedos como si escribiera en un teclado.
 
-Revisión del tiempo: señala tu muñeca. Significa: por favor ten en cuenta que se acerca el límite de tiempo.
+Revisión del tiempo: señale su muñeca. Significa: por favor tenga en cuenta que se acerca el límite de tiempo.

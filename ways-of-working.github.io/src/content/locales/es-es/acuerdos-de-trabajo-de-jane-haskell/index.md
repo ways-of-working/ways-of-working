@@ -30,56 +30,56 @@ Los acuerdos de trabajo son más eficaces cuando:
 
 Otros ejemplos de acuerdos de trabajo:
 
-* Comparte toda la información relevante
+* Comparta toda la información relevante
 
-* Si faltas a una reunión, apoya las decisiones que se tomaron en tu ausencia
+* Si falta a una reunión, apoye las decisiones que se tomaron en su ausencia
 
-* No te salgas del tema; mantente en la tarea
+* No se salga del tema; manténgase en la tarea
 
-* Sé constructivo
+* Sea constructivo
 
-* Escuchaos unos a otros
+* Escúchense unos a otros
 
-* Respeta los plazos
+* Respete los plazos
 
-* Respeta el tiempo y la agenda
+* Respete el tiempo y la agenda
 
-* Empieza y termina las reuniones a tiempo
+* Empiece y termine las reuniones a tiempo
 
-* Arriésgate
+* Arriésguese
 
 * Todas las ideas son válidas
 
 * No se repetirá lo visto para quienes lleguen tarde
 
-* Escucha con la mente abierta antes de hablar
+* Escuche con la mente abierta antes de hablar
 
 * Nada de conversaciones paralelas
 
-* Participa plenamente
+* Participe plenamente
 
-* Piensa de forma creativa
+* Piense de forma creativa
 
-* Comparte la responsabilidad de que la reunión sea eficaz; recuérdale al grupo sus propias pautas si hace falta
+* Comparta la responsabilidad de que la reunión sea eficaz; recuérdele al grupo sus propias pautas si hace falta
 
-* Respeta y comparte el tiempo para hablar
+* Respete y comparta el tiempo para hablar
 
-* Sé breve: comparte el tiempo para hablar
+* Sea breve: comparta el tiempo para hablar
 
-* Habla por ti, no en nombre de otros
+* Hable por usted, no en nombre de otros
 
 * Las diferencias de opinión son naturales y útiles
 
-* Habla una persona a la vez
+* Hable una persona a la vez
 
-* Hazte responsable de lo que necesitas en la reunión
+* Hágase responsable de lo que necesita en la reunión
 
-* Anima a todos a participar
+* Anime a todos a participar
 
-* Avisa al grupo de tus planes de asistencia
+* Avise al grupo de sus planes de asistencia
 
 * Los teléfonos móviles están apagados o en silencio
 
-* Respeta la confidencialidad cuando corresponda
+* Respete la confidencialidad cuando corresponda
 
-* Diviértete
+* Diviértase

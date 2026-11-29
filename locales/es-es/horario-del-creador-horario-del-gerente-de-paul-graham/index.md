@@ -4,11 +4,11 @@ http://paulgraham.com/makersschedule.html (fragmentos)
 
 Hay dos tipos de horario, a los que llamaré el horario del gerente y el horario del creador. El horario del gerente es para los jefes. Se refleja en la agenda tradicional, con cada día dividido en intervalos de una hora.
 
-Cuando usas el tiempo de esa manera, reunirte con alguien es solo un problema práctico. Encuentras un espacio libre en tu agenda, lo apartas y listo.
+Cuando usa el tiempo de esa manera, reunirse con alguien es solo un problema práctico. Encuentra un espacio libre en su agenda, lo aparta y listo.
 
-Pero hay otra forma de usar el tiempo que es común entre las personas que crean cosas, como programadores y escritores. En general prefieren usar el tiempo en unidades de al menos medio día. No puedes escribir ni programar bien en unidades de una hora. Eso apenas alcanza para empezar.
+Pero hay otra forma de usar el tiempo que es común entre las personas que crean cosas, como programadores y escritores. En general prefieren usar el tiempo en unidades de al menos medio día. No puede escribir ni programar bien en unidades de una hora. Eso apenas alcanza para empezar.
 
-Cuando trabajas con el horario del creador, las reuniones son un desastre. Una sola reunión puede arruinar una tarde entera, al partirla en dos pedazos, cada uno demasiado pequeño para hacer algo difícil.
+Cuando trabaja con el horario del creador, las reuniones son un desastre. Una sola reunión puede arruinar una tarde entera, al partirla en dos pedazos, cada uno demasiado pequeño para hacer algo difícil.
 
 Cada tipo de horario funciona bien por sí solo. Los problemas surgen cuando se encuentran. Como la mayoría de las personas con poder trabajan con el horario del gerente, están en posición de hacer que todos vibren a su frecuencia si quieren. Pero los más inteligentes se contienen, si saben que algunas de las personas que trabajan para ellos necesitan bloques largos de tiempo para trabajar.
 

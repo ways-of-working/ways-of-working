@@ -1,16 +1,16 @@
 # Formas de trabajo para la retroalimentación, los consejos, el coaching, etc.
 
-Pide retroalimentación seguido.
+Pida retroalimentación seguido.
 
-Asegúrate de dar mucha retroalimentación positiva.
+Asegúrese de dar mucha retroalimentación positiva.
 
 Está muy bien dar algo de retroalimentación positiva y quedarse ahí.
 
-Empieza en pequeño.
+Empiece en pequeño.
 
-Muestra el impacto.
+Muestre el impacto.
 
-No castigues.
+No castigue.
 
 
 ## Criterios "SMART" de la retroalimentación
@@ -65,22 +65,22 @@ Está bien decir que no a dar o recibir retroalimentación.
 
 Los líderes deben encabezar de forma explícita una gran cultura de retroalimentación.
 
-Explica los beneficios de la retroalimentación.
+Explique los beneficios de la retroalimentación.
 
-Explica los criterios detrás de las decisiones sobre la retroalimentación.
+Explique los criterios detrás de las decisiones sobre la retroalimentación.
 
-Habla de forma explícita con el equipo sobre la cultura de retroalimentación que quieres crear.
+Hable de forma explícita con el equipo sobre la cultura de retroalimentación que quiere crear.
 
-Haz que lo que ocurre sea abierto y transparente, para que todos entiendan cómo funciona el sistema de retroalimentación y cuál es su propósito.
+Haga que lo que ocurre sea abierto y transparente, para que todos entiendan cómo funciona el sistema de retroalimentación y cuál es su propósito.
 
-Haz que dar y recibir retroalimentación sea fácil y seguro, para que todos se sientan dispuestos y capaces de participar.
+Haga que dar y recibir retroalimentación sea fácil y seguro, para que todos se sientan dispuestos y capaces de participar.
 
-Crea normas de retroalimentación para el equipo.
+Cree normas de retroalimentación para el equipo.
 
-Implementa la cultura de retroalimentación como algo normal.
+Implemente la cultura de retroalimentación como algo normal.
 
-Sistematiza los mecanismos para dar retroalimentación.
+Sistematice los mecanismos para dar retroalimentación.
 
-Ten una variedad de canales de retroalimentación que funcionen bien para distintas personalidades.
+Tenga una variedad de canales de retroalimentación que funcionen bien para distintas personalidades.
 
-Fomenta tanto la retroalimentación positiva como la negativa.
+Fomente tanto la retroalimentación positiva como la negativa.

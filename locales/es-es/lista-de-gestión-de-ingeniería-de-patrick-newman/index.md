@@ -38,7 +38,7 @@ En mi experiencia es muy difícil lograr todo esto al mismo tiempo, pero es una 
 
 2. Los grupos que dependen del trabajo del equipo pueden confiar en los compromisos que asume el equipo.
 
-3. Los equipos pares clave tienen claro cómo pueden pedirle a tu equipo que dé prioridad a un trabajo, con transparencia sobre las concesiones.
+3. Los equipos pares clave tienen claro cómo pueden pedirle a su equipo que dé prioridad a un trabajo, con transparencia sobre las concesiones.
 
 4. El equipo puede lograr que los equipos de los que depende den prioridad al trabajo necesario, con una expectativa razonable de que se cumplan los compromisos.
 
@@ -59,17 +59,17 @@ En mi experiencia es muy difícil lograr todo esto al mismo tiempo, pero es una 
 
 2. La dirección inmediata/la cadena de mando participa de forma adecuada en los problemas que requieren atención especial
 
-3. Puedes abogar por decisiones de prioridad específicas; las prioridades se fijan con transparencia
+3. Puede abogar por decisiones de prioridad específicas; las prioridades se fijan con transparencia
 
 4. Acuerdo claro sobre los objetivos y la definición de éxito.
 
 
-## Sección 4: Gestionarte a ti mismo
+## Sección 4: Gestionarse a sí mismo
 
-1. Se respetan tus propios límites entre el trabajo y la vida personal.
+1. Se respetan sus propios límites entre el trabajo y la vida personal.
 
-2. Tus metas profesionales inmediatas y de largo plazo están documentadas por escrito.
+2. Sus metas profesionales inmediatas y de largo plazo están documentadas por escrito.
 
-3. No te estás estancando, aunque tus metas profesionales inmediatas no incluyan una promoción.
+3. No se está estancando, aunque sus metas profesionales inmediatas no incluyan una promoción.
 
 4. El impacto se expresa principalmente en los logros del equipo y en el crecimiento de sus integrantes.

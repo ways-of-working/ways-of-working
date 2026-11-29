@@ -2,12 +2,12 @@
 
 Las reuniones uno a uno (1:1) son la base de una cultura de equipo eficaz: son un espacio privado para construir confianza, eliminar bloqueos y alinearse en los objetivos, no solo para reportar el estado. Tratar estas sesiones como una "forma de trabajo" colaborativa en vez de una lista rutinaria mejora directamente el desempeño, el compromiso y la permanencia de los empleados. [1, 2, 3, 4]
 
-- Primero lo humano: dedica los primeros minutos al bienestar personal y a la vida fuera del trabajo.
+- Primero lo humano: dedique los primeros minutos al bienestar personal y a la vida fuera del trabajo.
 - La conversación es del colaborador: la persona que reporta debe conducir la mayor parte de la conversación.
-- No es una actualización de estado: usa canales asíncronos para las tareas diarias; usa las 1:1 para una alineación más profunda.
-- Seguridad psicológica: mantén el espacio estrictamente confidencial para fomentar un diálogo honesto y abierto.
+- No es una actualización de estado: use canales asíncronos para las tareas diarias; use las 1:1 para una alineación más profunda.
+- Seguridad psicológica: mantenga el espacio estrictamente confidencial para fomentar un diálogo honesto y abierto.
 
-Asegura un flujo de información equilibrado:
+Asegure un flujo de información equilibrado:
 
 * El saludo (5 min): conexión a nivel humano, indicadores de bienestar y de estado de ánimo.
 * La lista del colaborador (10 min): bloqueos, preguntas urgentes, apoyo necesario y logros recientes.
@@ -16,17 +16,17 @@ Asegura un flujo de información equilibrado:
 
 ## Mejores prácticas para equipos híbridos
 
-* Documentos compartidos: mantén un archivo de agenda digital continuo donde ambas partes agreguen temas antes de la reunión.
-* Formatos según la energía: experimenta con formatos alternativos como reuniones caminando por teléfono para contrarrestar la fatiga de pantalla.
-* Franqueza radical (Radical Candor): crea ciclos continuos de retroalimentación para que los ajustes de desempeño se comuniquen al instante y las evaluaciones anuales sean predecibles. [1, 3, 6, 12, 13]
+* Documentos compartidos: mantenga un archivo de agenda digital continuo donde ambas partes agreguen temas antes de la reunión.
+* Formatos según la energía: experimente con formatos alternativos como reuniones caminando por teléfono para contrarrestar la fatiga de pantalla.
+* Franqueza radical (Radical Candor): cree ciclos continuos de retroalimentación para que los ajustes de desempeño se comuniquen al instante y las evaluaciones anuales sean predecibles. [1, 3, 6, 12, 13]
 
-Adaptaré mi siguiente respuesta. Solo dime:
+Adaptaré mi siguiente respuesta. Solo dígame:
 
-* Tu rol específico (gerente o colaborador)
+* Su rol específico (gerente o colaborador)
 * El estilo de trabajo del equipo (remoto, presencial o híbrido)
 * El principal problema actual (compromiso, la trampa de las actualizaciones de estado, o la programación)
 
-Solo responde con tu opción o escribe una nueva consulta para continuar.
+Solo responda con su opción o escriba una nueva consulta para continuar.
 
 [1] [https://www.small-improvements.com](https://www.small-improvements.com/resources/1-on-1-meetings/)
 [2] [https://www.youtube.com](https://www.youtube.com/watch?v=zYBu6b3mgyE&t=5)

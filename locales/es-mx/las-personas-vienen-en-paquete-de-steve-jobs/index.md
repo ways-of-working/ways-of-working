@@ -1,8 +1,8 @@
 # Las personas vienen en paquete - de Steve Jobs y Terrible Software
 
-"Las personas vienen en paquete; tomas lo bueno junto con lo confuso. En la mayoría de los casos, las fortalezas y las debilidades son dos caras de la misma moneda." — Steve Jobs
+"Las personas vienen en paquete; uno toma lo bueno junto con lo confuso. En la mayoría de los casos, las fortalezas y las debilidades son dos caras de la misma moneda." — Steve Jobs
 
-El ensayo sobre esto que aparece abajo es [Tus fortalezas son tus debilidades](https://terriblesoftware.org/2025/03/31/your-strengths-are-your-weaknesses/)
+El ensayo sobre esto que aparece abajo es [Sus fortalezas son sus debilidades](https://terriblesoftware.org/2025/03/31/your-strengths-are-your-weaknesses/)
 
 He notado algo interesante en casi todos los ingenieros que he dirigido: sus mayores fortalezas y sus debilidades más frustrantes con frecuencia son exactamente el mismo rasgo que aparece en distintos contextos.
 
@@ -14,23 +14,23 @@ Esto no es cierto solo para mí o para unas pocas personas: es casi universal. L
 
 ¿Entonces qué podemos hacer al respecto? Tres cosas me han ayudado:
 
-* **Habla con franqueza de esta dualidad en tus 1:1.** La mayoría de las personas ven sus fortalezas
+* **Hable con franqueza de esta dualidad en sus 1:1.** La mayoría de las personas ven sus fortalezas
   y debilidades como cosas separadas. No lo son. En las 1:1 digo algo
-  como: "Tu capacidad de profundizar en los problemas es la razón por la que encuentras soluciones
-  que nadie más encuentra. También es la razón por la que a veces no cumples las fechas límite. El mismo rasgo,
+  como: "Su capacidad de profundizar en los problemas es la razón por la que encuentra soluciones
+  que nadie más encuentra. También es la razón por la que a veces no cumple las fechas límite. El mismo rasgo,
   resultados distintos." Este simple cambio de enfoque ayuda a las personas a dejar de castigarse
   por sus "defectos".
 
-* **Sé muy claro con el contexto.** No hagas que las personas adivinen cuándo sus tendencias naturales
+* **Sea muy claro con el contexto.** No haga que las personas adivinen cuándo sus tendencias naturales
   ayudan y cuándo perjudican. Uno de mis ingenieros era increíblemente
   colaborativo: no tomaba una sola decisión sin pedir la opinión de todos.
   Le dije exactamente cuándo funcionaba y cuándo no: "¿Para decisiones de
-  arquitectura? Pide todas las opiniones que quieras. ¿Para decisiones de programación
-  del día a día? Tienes permiso de simplemente decidir y seguir adelante." Esta guía
+  arquitectura? Pida todas las opiniones que quiera. ¿Para decisiones de programación
+  del día a día? Tiene permiso de simplemente decidir y seguir adelante." Esta guía
   clara le ayudó a desarrollar su propio criterio sobre cuándo apoyarse en su naturaleza
   colaborativa.
 
-* **Usa la tensión como una característica, no como un error.** Algunos gerentes intentan formar equipos
+* **Use la tensión como una característica, no como un error.** Algunos gerentes intentan formar equipos
   en los que todos trabajen igual. Es un error. Una vez junté a nuestro programador
   más rápido con nuestro revisor más metódico y minucioso. La primera semana fue puro
   caos: se volvían locos el uno al otro. Para la tercera semana, estaban produciendo mejor código

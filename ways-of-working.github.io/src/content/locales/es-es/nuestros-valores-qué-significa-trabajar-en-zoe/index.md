@@ -10,11 +10,11 @@ Somos un equipo colaborativo que trabaja hacia un objetivo común. Tenemos inten
 
 Creamos momentos de alegría siempre que es posible y fomentamos un equilibrio significativo, reconociendo que nuestra misión es un maratón, no una carrera corta. Todo empieza por ser intencionales en construir grandes relaciones entre nosotros.
 
-## 3. Empieza siempre por entender a nuestros miembros
+## 3. Empiece siempre por entender a nuestros miembros
 
 Siempre empezamos por entender las necesidades de nuestros miembros y trabajamos hacia atrás para entregar soluciones encantadoras que superen sus expectativas y pongan su salud en primer lugar, con un compromiso con la ética, la educación, la privacidad y la sencillez.
 
-## 4. Adopta un enfoque científico, basado en la evidencia
+## 4. Adopte un enfoque científico, basado en la evidencia
 
 Como empresa de salud, la ciencia es primero. Usamos un enfoque científico, empezando con una hipótesis y buscando evidencia para evaluar e iterar. Nos mantenemos abiertos, aprendemos de nuestros errores y nos esforzamos por seguir mejorando cada día.
 
@@ -22,14 +22,14 @@ Como empresa de salud, la ciencia es primero. Usamos un enfoque científico, emp
 
 Al inclinarnos por compartir de forma pública y abierta, construimos una cultura transparente que permite que todos participen. Valoramos la retroalimentación, nos comunicamos abiertamente, decimos la verdad (incluso cuando es difícil) y explicamos "el porqué" para ayudarnos a crecer.
 
-## 6. Actúa rápido, te respaldamos
+## 6. Actúe rápido, lo respaldamos
 
 Como startup, la velocidad es crucial para nuestro éxito. Muchas decisiones y acciones son reversibles. Somos cuidadosos con nuestro tiempo, no reinventamos la rueda ni buscamos la perfección, y actuamos con el 70% de la evidencia para poder aprender e iterar. Animamos a todos los integrantes del equipo a tomar riesgos, cambiar el rumbo cuando haga falta y lanzarse: siempre los respaldamos.
 
-## 7. Profundiza
+## 7. Profundice
 
 Operamos en todos los niveles, nos importan los detalles que cuentan y podemos conectarlos con el panorama general con una lógica coherente. Así, podemos distinguir rápido entre las métricas que "hacen sentir bien" o las ideas que "parecen buenas" y las que de verdad importan o capturan la verdad.
 
-## 8. Empodera a los ZOEntists para actuar como dueños
+## 8. Empodere a los ZOEntists para actuar como dueños
 
 Somos intencionales en empoderar a más ZOEntists para actuar como dueños en nombre de toda la empresa sin interdependencias, y establecemos continuamente nuevos sistemas, marcos y principios para lograrlo. También los respaldamos en sus decisiones, incluso cuando no estamos de acuerdo.

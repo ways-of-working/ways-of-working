@@ -1,43 +1,43 @@
 # Formas de trabajo para la bondad, el bienestar, la positividad, etc.
 
-Sé amable.
+Sea amable.
 
-Sé cortés.
+Sea cortés.
 
-Sé creativo.
+Sea creativo.
 
-Sé constructivo.
+Sea constructivo.
 
-Sé colaborativo.
+Sea colaborativo.
 
-Ven preparado.
+Venga preparado.
 
-Mantente presente.
+Manténgase presente.
 
-Sé productivo.
+Sea productivo.
 
-Anima a los demás.
+Anime a los demás.
 
-Sé curioso.
+Sea curioso.
 
-Sé franco.
+Sea franco.
 
-Sé honesto.
+Sea honesto.
 
-Sé puntual.
+Sea puntual.
 
-Ten la mente abierta.
+Tenga la mente abierta.
 
-Ten el corazón abierto.
+Tenga el corazón abierto.
 
-Sé humilde.
+Sea humilde.
 
-Sé respetuoso.
+Sea respetuoso.
 
-Sé digno de confianza.
+Sea digno de confianza.
 
-Sé veraz.
+Sea veraz.
 
-Sé honorable.
+Sea honorable.
 
-Sé agradecido.
+Sea agradecido.

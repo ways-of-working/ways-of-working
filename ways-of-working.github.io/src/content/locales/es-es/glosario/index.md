@@ -2,10 +2,10 @@
 
 Los **principios** (Principles) son verdades fundamentales que sirven de base para las creencias,
   los comportamientos y el razonamiento. Los principios buscan ser universales y permanentes.
-  Ejemplos: "sé amable", "inclinación a la acción", "fomenta la participación",
-  "busca mejorar", "entrena en equipo", "piensa en grande" y "di la verdad".
+  Ejemplos: "sea amable", "inclinación a la acción", "fomente la participación",
+  "busque mejorar", "entrene en equipo", "piense en grande" y "diga la verdad".
 
-Los **valores** (Values) son virtudes que quieres, como: amabilidad, innovación,
+Los **valores** (Values) son virtudes que usted quiere, como: amabilidad, innovación,
   comunidad, aprendizaje, trabajo en equipo, honestidad. Los valores pueden ser subjetivos e
   impermanentes, como "clientes felices este año, grandes ganancias el próximo".
   Los valores pueden ser comparativos, como "responder al cambio por encima de seguir un plan".
@@ -17,13 +17,13 @@ Los **porqués** (Whys) son explicaciones de por qué algo importa. Los porqués
 Las **convicciones** (Tenets) son atributos deseables que deben incorporarse en todos los planes,
   directamente relacionados con el concepto operativo. Las convicciones deben darles a los planificadores
   criterios para evaluar si es probable que sus planes tengan éxito. Ejemplos:
-  "Involucra a los usuarios pronto y seguido", "Aprovecha el diseño guiado por el dominio", "Toma
+  "Involucre a los usuarios pronto y seguido", "Aproveche el diseño guiado por el dominio", "Tome
   decisiones con base en métricas".
 
 Las **reglas básicas** (Ground rules) son pautas sobre cómo deben comportarse las personas en
   situaciones específicas, como reuniones, actividades o tareas. Ejemplos: "En nuestras
-  reuniones todos tienen la oportunidad de hablar", "Revisa tu trabajo",
-  "Comunícate directamente sin importar la jerarquía", "Aquí usa equipo de seguridad".
+  reuniones todos tienen la oportunidad de hablar", "Revise su trabajo",
+  "Comuníquese directamente sin importar la jerarquía", "Aquí use equipo de seguridad".
 
 Las **aspiraciones** (Aspirations) son declaraciones que buscan guiar las interacciones y la toma
   de decisiones dentro del grupo, y también con otros grupos de la organización.

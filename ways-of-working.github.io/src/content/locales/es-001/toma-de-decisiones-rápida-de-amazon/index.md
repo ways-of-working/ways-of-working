@@ -8,16 +8,16 @@ Un entorno de decisiones rápidas mantiene la energía y el dinamismo.
 
 Un entorno de decisiones rápidas es más divertido que uno de decisiones lentas.
 
-Nunca uses un proceso de decisión único para todo.
+Nunca use un proceso de decisión único para todo.
 
-Muchas decisiones son reversibles. Esas decisiones pueden usar un proceso ligero. ¿Y qué si te equivocas?*
+Muchas decisiones son reversibles. Esas decisiones pueden usar un proceso ligero. ¿Y qué si se equivoca?*
 
-Toma la mayoría de las decisiones con 2/3 de la información que quisieras; si esperas más, probablemente estás siendo lento.
+Tome la mayoría de las decisiones con 2/3 de la información que quisiera; si espera más, probablemente está siendo lento.
 
-Vuélvete bueno para reconocer y corregir rápido las malas decisiones.
+Vuélvase bueno para reconocer y corregir rápido las malas decisiones.
 
 Cuando somos buenos corrigiendo decisiones, equivocarnos puede costar menos, mientras que ser lentos puede costar más.
 
-Usa la frase "discrepa y comprométete" (disagree and commit) para avanzar rápido: si tienes convicción sobre una dirección aunque no haya consenso, di: "Mira, sé que no estamos de acuerdo en esto, pero ¿te la juegas conmigo? ¿Discrepamos y nos comprometemos?"
+Use la frase "discrepe y comprométase" (disagree and commit) para avanzar rápido: si tiene convicción sobre una dirección aunque no haya consenso, diga: "Mire, sé que no estamos de acuerdo en esto, pero ¿se la juega conmigo? ¿Discrepamos y nos comprometemos?"
 
-Reconoce pronto los verdaderos problemas de desalineación y escálalos de inmediato. No dejes que las decisiones se estanquen hasta el "Ya me cansaste", que es un proceso de decisión horrible, lento y desgastante.
+Reconozca pronto los verdaderos problemas de desalineación y escálelos de inmediato. No deje que las decisiones se estanquen hasta el "Ya me cansó", que es un proceso de decisión horrible, lento y desgastante.

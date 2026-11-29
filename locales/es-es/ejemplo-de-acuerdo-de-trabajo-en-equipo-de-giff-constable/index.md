@@ -2,7 +2,7 @@
 
 [Volverse táctico: acuerdos de trabajo para equipos de producto](https://giffconstable.com/2016/03/getting-tactical-product-team-working-agreements/)
 
-"Hablamos mucho de cómo los supuestos en los negocios te pueden matar. Pero los supuestos dentro de un equipo pueden hacer lo mismo. Una de las mejores formas de preservar una cultura transparente y con poca política es mantener todo lo más visible y explícito posible. Esto aplica a la estrategia, la visión y los valores, pero también a los métodos de trabajo."
+"Hablamos mucho de cómo los supuestos en los negocios lo pueden matar. Pero los supuestos dentro de un equipo pueden hacer lo mismo. Una de las mejores formas de preservar una cultura transparente y con poca política es mantener todo lo más visible y explícito posible. Esto aplica a la estrategia, la visión y los valores, pero también a los métodos de trabajo."
 
 [Ejemplo del acuerdo de trabajo en equipo](https://docs.google.com/spreadsheets/d/1EYkSwnKVh_Y9207c_2FYSILXA6U-vUVq73hHmIe-yT0/edit?usp=sharing)
 
@@ -84,5 +84,5 @@ Despliegue:
 
 Acuerdos adicionales:
 
-* Presupón buenas intenciones, pero siempre busca oportunidades de mejorar el proceso
-* Mantente presente con los demás incluso cuando trabajas a distancia
+* Presuponga buenas intenciones, pero siempre busque oportunidades de mejorar el proceso
+* Manténgase presente con los demás incluso cuando trabaja a distancia

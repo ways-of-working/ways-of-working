@@ -2,9 +2,9 @@
 
 La integración del equipo es buena y valiosa porque mejora la comunicación, la confianza y el trabajo en equipo.
 
-Prueba varios tipos de eventos de integración, como reuniones generales, arranques, reuniones fuera de la oficina, salidas, eventos divertidos, etc.
+Pruebe varios tipos de eventos de integración, como reuniones generales, arranques, reuniones fuera de la oficina, salidas, eventos divertidos, etc.
 
-Respeta las diferencias de las personas. Ejemplos: quienes están en AA quizá no puedan ir a un bar por unas cervezas; quienes tienen hijos quizá no puedan asistir a eventos fuera del horario laboral; quienes tienen otros compromisos quizá no puedan asistir a eventos improvisados.
+Respete las diferencias de las personas. Ejemplos: quienes están en AA quizá no puedan ir a un bar por unas cervezas; quienes tienen hijos quizá no puedan asistir a eventos fuera del horario laboral; quienes tienen otros compromisos quizá no puedan asistir a eventos improvisados.
 
 
 ## Reuniones generales

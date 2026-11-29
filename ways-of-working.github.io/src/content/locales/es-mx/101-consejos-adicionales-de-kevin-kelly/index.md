@@ -2,206 +2,206 @@
 
 https://kk.org/thetechnium/101-additional-advices/
 
-Hace seis años celebré mi cumpleaños 68 regalándoles a mis hijos 68 consejos que me hubiera gustado recibir a su edad. En cada cumpleaños después de ese les agregué más consejos, hasta tener un libro entero. Ese libro se publicó hace un año con el título Excellent Advice for Living, y mucha gente me dice que lo lee muy despacio, un consejo al día. En unos días cumpliré 73, así que de nuevo, en mi cumpleaños, ofrezco un conjunto adicional de 101 consejos que me hubiera gustado saber antes. Ninguno aparece en el libro; todos son nuevos. Si los disfrutas, o sientes que resuenan con tu propia experiencia, hay 460 más en mi libro Excellent Advice, todos bien encuadernados en pasta dura, en un tamaño práctico, listos para regalar a alguien más joven que tú. – KK
+Hace seis años celebré mi cumpleaños 68 regalándoles a mis hijos 68 consejos que me hubiera gustado recibir a su edad. En cada cumpleaños después de ese les agregué más consejos, hasta tener un libro entero. Ese libro se publicó hace un año con el título Excellent Advice for Living, y mucha gente me dice que lo lee muy despacio, un consejo al día. En unos días cumpliré 73, así que de nuevo, en mi cumpleaños, ofrezco un conjunto adicional de 101 consejos que me hubiera gustado saber antes. Ninguno aparece en el libro; todos son nuevos. Si los disfruta, o siente que resuenan con su propia experiencia, hay 460 más en mi libro Excellent Advice, todos bien encuadernados en pasta dura, en un tamaño práctico, listos para regalar a alguien más joven que usted. – KK
 
 * La mejor forma de criticar algo es hacer algo mejor.
 
-* Admitir "no sé" al menos una vez al día te hará mejor persona.
+* Admitir "no sé" al menos una vez al día lo hará mejor persona.
 
-* Olvídate de intentar decidir cuál es el destino de tu vida. Es demasiado grandioso. En cambio, solo averigua qué deberías hacer en los próximos 2 años.
+* Olvídese de intentar decidir cuál es el destino de su vida. Es demasiado grandioso. En cambio, solo averigüe qué debería hacer en los próximos 2 años.
 
-* Busca ser eficaz, pero impredecible. Es decir, actúa de una forma que a las IA les cueste modelar o imitar. Eso te vuelve insustituible.
+* Busque ser eficaz, pero impredecible. Es decir, actúe de una forma que a las IA les cueste modelar o imitar. Eso lo vuelve insustituible.
 
-* Cada vez que abraces a alguien, sé el último en soltar.
+* Cada vez que abrace a alguien, sea el último en soltar.
 
-* No guardes las cosas buenas (el vino fino o la vajilla) para esa ocasión especial que nunca va a llegar; úsalas siempre que puedas.
+* No guarde las cosas buenas (el vino fino o la vajilla) para esa ocasión especial que nunca va a llegar; úselas siempre que pueda.
 
-* El mejor consejo de jardinería: descubre qué puedes cultivar bien y cultiva mucho, mucho de eso.
+* El mejor consejo de jardinería: descubra qué puede cultivar bien y cultive mucho, mucho de eso.
 
-* Nunca dudes en invertir en ti mismo: en pagar una clase, un curso, una nueva habilidad. Estos gastos modestos rinden dividendos enormes.
+* Nunca dude en invertir en sí mismo: en pagar una clase, un curso, una nueva habilidad. Estos gastos modestos rinden dividendos enormes.
 
-* Intenta definirte por lo que amas y abrazas, en vez de por lo que odias y rechazas.
+* Intente definirse por lo que ama y abraza, en vez de por lo que odia y rechaza.
 
-* Lee mucha historia para que entiendas lo raro que era el pasado; así te sentirás cómodo con lo raro que será el futuro.
+* Lea mucha historia para que entienda lo raro que era el pasado; así se sentirá cómodo con lo raro que será el futuro.
 
-* Para que una habitación se vea lujosa, quita cosas en vez de agregar.
+* Para que una habitación se vea lujosa, quite cosas en vez de agregar.
 
-* Entrevista a tus padres mientras sigan vivos. Sigue haciendo preguntas mientras grabas. Aprenderás cosas asombrosas. O contrata a alguien para convertir su historia en una historia oral, un documental o un libro. Será un regalo enorme para ellos y para tu familia.
+* Entreviste a sus padres mientras sigan vivos. Siga haciendo preguntas mientras graba. Aprenderá cosas asombrosas. O contrate a alguien para convertir su historia en una historia oral, un documental o un libro. Será un regalo enorme para ellos y para su familia.
 
-* Si crees que alguien es normal, no lo conoces muy bien. La normalidad es una ficción. Tu trabajo es descubrir su genialidad extraña.
+* Si cree que alguien es normal, no lo conoce muy bien. La normalidad es una ficción. Su trabajo es descubrir su genialidad extraña.
 
-* Cuando compres algo físico (recuerdos, muebles, libros, herramientas, zapatos, equipo), pregúntate: ¿dónde va a ir esto? No lo compres a menos que haya un lugar donde pueda vivir. Quizá algo tenga que salir para que algo más entre.
+* Cuando compre algo físico (recuerdos, muebles, libros, herramientas, zapatos, equipo), pregúntese: ¿dónde va a ir esto? No lo compre a menos que haya un lugar donde pueda vivir. Quizá algo tenga que salir para que algo más entre.
 
-* Le debes a todo el mundo una segunda oportunidad, pero no una tercera.
+* Le debe a todo el mundo una segunda oportunidad, pero no una tercera.
 
-* Cuando alguien te mande un mensaje diciendo que va tarde, duplica el tiempo que te da. Si dice que llega en 5, cuenta 10; si 10, serán 20; si 20, cuenta con 40.
+* Cuando alguien le mande un mensaje diciendo que va tarde, duplique el tiempo que le da. Si dice que llega en 5, cuente 10; si 10, serán 20; si 20, cuente con 40.
 
-* La multitarea es un mito. No mandes mensajes mientras caminas, corres, andas en bicicleta o manejas. Nadie te va a extrañar si simplemente te detienes un minuto.
+* La multitarea es un mito. No mande mensajes mientras camina, corre, anda en bicicleta o maneja. Nadie lo va a extrañar si simplemente se detiene un minuto.
 
-* Puedes llegar a ser el mejor del mundo en algo principalmente si te importa más que a nadie.
+* Puede llegar a ser el mejor del mundo en algo principalmente si le importa más que a nadie.
 
-* Preguntarte "¿y si…?" sobre tu pasado es una pérdida de tiempo; preguntarte "¿y si…?" sobre tu futuro es tremendamente productivo.
+* Preguntarse "¿y si…?" sobre su pasado es una pérdida de tiempo; preguntarse "¿y si…?" sobre su futuro es tremendamente productivo.
 
-* Intenta hacer el tipo de arte y de cosas que inspiren a otros a hacer arte y cosas.
+* Intente hacer el tipo de arte y de cosas que inspiren a otros a hacer arte y cosas.
 
-* Una vez al mes toma otra ruta a casa, entra a tu casa por otra puerta y siéntate en otra silla a la hora de la cena. Nada de rutinas.
+* Una vez al mes tome otra ruta a casa, entre a su casa por otra puerta y siéntese en otra silla a la hora de la cena. Nada de rutinas.
 
-* Dónde vives (qué ciudad, qué país) influye más en tu bienestar que cualquier otro factor. Dónde vives es una de las pocas cosas de tu vida que puedes elegir y cambiar.
+* Dónde vive (qué ciudad, qué país) influye más en su bienestar que cualquier otro factor. Dónde vive es una de las pocas cosas de su vida que puede elegir y cambiar.
 
-* De vez en cuando organiza una fiesta memorable. Te va a salir cara, pero mucho tiempo después recordarás la fiesta, mientras que no recordarás cuánto tenías en tu cuenta de cheques.
+* De vez en cuando organice una fiesta memorable. Le va a salir cara, pero mucho tiempo después recordará la fiesta, mientras que no recordará cuánto tenía en su cuenta de cheques.
 
 * La mayoría de las discusiones no son realmente sobre lo que se discute, así que la mayoría de las discusiones no se pueden ganar discutiendo.
 
-* La forma más segura de tener éxito es inventar tu propia definición de éxito. Dispara primero tus flechas y luego pinta la diana donde caigan. ¡Ganaste!
+* La forma más segura de tener éxito es inventar su propia definición de éxito. Dispare primero sus flechas y luego pinte la diana donde caigan. ¡Ganó!
 
-* Al remodelar el interior de una casa, usa trozos grandes de cartón para simular tus cambios a tamaño real. Ver las cosas, como las cubiertas de cocina, a tamaño real cambiará tus planes, y es mucho más fácil hacer modificaciones con cinta adhesiva y tijeras.
+* Al remodelar el interior de una casa, use trozos grandes de cartón para simular sus cambios a tamaño real. Ver las cosas, como las cubiertas de cocina, a tamaño real cambiará sus planes, y es mucho más fácil hacer modificaciones con cinta adhesiva y tijeras.
 
-* Debería haber en tu vida al menos una cosa que disfrutes aunque no seas bueno en ella. Es tu tiempo de juego, que te mantendrá joven. Nunca te disculpes por ello.
+* Debería haber en su vida al menos una cosa que disfrute aunque no sea bueno en ella. Es su tiempo de juego, que lo mantendrá joven. Nunca se disculpe por ello.
 
 * Cambiar de opinión sobre cosas importantes no es consecuencia de la estupidez, sino señal de inteligencia.
 
-* Tienes 5 minutos para actuar sobre una idea nueva antes de que desaparezca de tu mente.
+* Tiene 5 minutos para actuar sobre una idea nueva antes de que desaparezca de su mente.
 
-* Lo importante rara vez es urgente y lo urgente rara vez es importante. Para lograr lo importante, evita las exigencias de lo urgente.
+* Lo importante rara vez es urgente y lo urgente rara vez es importante. Para lograr lo importante, evite las exigencias de lo urgente.
 
-* Tres situaciones en las que nunca te arrepentirás de pedir de más: cuando estás colando concreto, cuando estás eligiendo una batería y cuando estás comprando hielo para una fiesta.
+* Tres situaciones en las que nunca se arrepentirá de pedir de más: cuando está colando concreto, cuando está eligiendo una batería y cuando está comprando hielo para una fiesta.
 
-* La paciencia que necesitas para las cosas grandes se desarrolla con tu paciencia con las cosas pequeñas.
+* La paciencia que necesita para las cosas grandes se desarrolla con su paciencia con las cosas pequeñas.
 
-* No le temas al fracaso. Témele a lo mediocre.
+* No le tema al fracaso. Témale a lo mediocre.
 
-* Cuando estés atorado o abrumado, enfócate en la cosa más pequeña posible que haga avanzar tu proyecto.
+* Cuando esté atorado o abrumado, enfóquese en la cosa más pequeña posible que haga avanzar su proyecto.
 
-* En un museo necesitas pasar al menos 10 minutos con una obra para verla de verdad. Procura ver 5 obras a 10 minutos cada una en vez de 100 a 30 segundos cada una.
+* En un museo necesita pasar al menos 10 minutos con una obra para verla de verdad. Procure ver 5 obras a 10 minutos cada una en vez de 100 a 30 segundos cada una.
 
-* Para tener una satisfacción constante, trabaja en mejorar tus peores días, en vez de tus mejores días.
+* Para tener una satisfacción constante, trabaje en mejorar sus peores días, en vez de sus mejores días.
 
-* Tus decisiones serán más sabias cuando consideres estas tres palabras con cada opción: "…¿y luego qué?".
+* Sus decisiones serán más sabias cuando considere estas tres palabras con cada opción: "…¿y luego qué?".
 
-* Si es posible, cada habitación debería construirse para tener luz por dos lados. Las habitaciones con luz de un solo lado se usan menos, así que cuando puedas elegir, elige luz por dos lados.
+* Si es posible, cada habitación debería construirse para tener luz por dos lados. Las habitaciones con luz de un solo lado se usan menos, así que cuando pueda elegir, elija luz por dos lados.
 
-* Nunca aceptes una reunión de trabajo hasta haber visto la agenda y saber qué decisiones hay que tomar. Si no hay que tomar ninguna decisión, sáltate la reunión.
+* Nunca acepte una reunión de trabajo hasta haber visto la agenda y saber qué decisiones hay que tomar. Si no hay que tomar ninguna decisión, sáltese la reunión.
 
-* No tienes la obligación de querer a todo el mundo, y eres libre de detestar a alguien. Pero le debes a todos, incluso a quienes detestas, un respeto básico.
+* No tiene la obligación de querer a todo el mundo, y es libre de detestar a alguien. Pero le debe a todos, incluso a quienes detesta, un respeto básico.
 
-* Cuando te descubras procrastinando, no te resistas. Al contrario, déjate llevar. Procrastina al 100%. Intenta no hacer absolutamente nada durante 5 minutos. Conviértelo en tu trabajo. Vas a fallar. Después de 5 minutos, estarás listo y con ganas de trabajar.
+* Cuando se descubra procrastinando, no se resista. Al contrario, déjese llevar. Procrastine al 100%. Intente no hacer absolutamente nada durante 5 minutos. Conviértalo en su trabajo. Va a fallar. Después de 5 minutos, estará listo y con ganas de trabajar.
 
-* Si quieres saber qué tan bueno es un cirujano, no les preguntes a otros médicos. Pregúntales a las enfermeras.
+* Si quiere saber qué tan bueno es un cirujano, no les pregunte a otros médicos. Pregúnteles a las enfermeras.
 
-* Hay una diferencia profunda entre pensar menos de ti mismo (no sirve) y pensar menos en ti mismo (mejor).
+* Hay una diferencia profunda entre pensar menos de sí mismo (no sirve) y pensar menos en sí mismo (mejor).
 
-* Opiniones fuertes, expresadas con claridad, pero sostenidas con ligereza: esa es la receta de la vida intelectual. Pregúntate siempre: ¿qué me haría cambiar de opinión?
+* Opiniones fuertes, expresadas con claridad, pero sostenidas con ligereza: esa es la receta de la vida intelectual. Pregúntese siempre: ¿qué me haría cambiar de opinión?
 
-* No puedes llegar a ser tú mismo de verdad, tú solo. Volverse único no es un trabajo en solitario. Paradójicamente, necesitas a todos los demás del mundo para ayudarte a ser único.
+* No puede llegar a ser usted mismo de verdad, usted solo. Volverse único no es un trabajo en solitario. Paradójicamente, necesita a todos los demás del mundo para ayudarle a ser único.
 
-* Si necesitas ayuda urgente de un transeúnte, dile qué hacer. Al darle una tarea, lo transformas de espectador desconcertado en ayudante responsable.
+* Si necesita ayuda urgente de un transeúnte, dígale qué hacer. Al darle una tarea, lo transforma de espectador desconcertado en ayudante responsable.
 
 * El error más común que cometemos es hacer un gran trabajo en una tarea sin importancia.
 
-* No trabajes para una empresa en la que no invertirías tu dinero, porque cuando trabajas estás invirtiendo lo más valioso que tienes: tu tiempo.
+* No trabaje para una empresa en la que no invertiría su dinero, porque cuando trabaja está invirtiendo lo más valioso que tiene: su tiempo.
 
-* Falla rápido. Falla seguido. Falla hacia adelante. Fallar no es una vergüenza si sigues fallando cada vez mejor.
+* Falle rápido. Falle seguido. Falle hacia adelante. Fallar no es una vergüenza si sigue fallando cada vez mejor.
 
-* Hacer el bien es su propia recompensa. Cuando haces el bien, la gente cuestionará tus motivos, y cualquier bien que logres pronto se olvidará. Haz el bien de todos modos.
+* Hacer el bien es su propia recompensa. Cuando hace el bien, la gente cuestionará sus motivos, y cualquier bien que logre pronto se olvidará. Haga el bien de todos modos.
 
-* El mejor remedio para dormir: primero, cánsate de verdad.
+* El mejor remedio para dormir: primero, cánsese de verdad.
 
-* Por cada éxito hay un impuesto no monetario de algún tipo. Para mantener el éxito tienes que pagar con gusto esos impuestos.
+* Por cada éxito hay un impuesto no monetario de algún tipo. Para mantener el éxito tiene que pagar con gusto esos impuestos.
 
-* No te aferres a un error solo porque pasaste mucho tiempo cometiéndolo.
+* No se aferre a un error solo porque pasó mucho tiempo cometiéndolo.
 
-* Para las tareas pequeñas, la mejor forma de prepararte es hacerlas de inmediato.
+* Para las tareas pequeñas, la mejor forma de prepararse es hacerlas de inmediato.
 
-* Si alguien te llama para alertarte de un fraude, nueve de cada diez veces esa persona es el estafador. Cuelga. Si te preocupa, llama tú mismo a la fuente.
+* Si alguien lo llama para alertarlo de un fraude, nueve de cada diez veces esa persona es el estafador. Cuelgue. Si le preocupa, llame usted mismo a la fuente.
 
-* Cuando intentes lograr algo difícil, rodéate de amigos.
+* Cuando intente lograr algo difícil, rodéese de amigos.
 
-* Debes estar dispuesto a parecer tonto al principio, para parecer un genio después.
+* Debe estar dispuesto a parecer tonto al principio, para parecer un genio después.
 
-* Piensa en décadas, y actúa en días.
+* Piense en décadas, y actúe en días.
 
-* Lo más egoísta que puedes hacer en el mundo es ser generoso. Tu generosidad te volverá multiplicada por diez.
+* Lo más egoísta que puede hacer en el mundo es ser generoso. Su generosidad le volverá multiplicada por diez.
 
-* Descubre a las personas con las que te encanta "no hacer nada", y no hagas nada con ellas con regularidad. Cuanto más tiempo mantengas esas relaciones, más tiempo vivirás.
+* Descubra a las personas con las que le encanta "no hacer nada", y no haga nada con ellas con regularidad. Cuanto más tiempo mantenga esas relaciones, más tiempo vivirá.
 
-* Olvídate de los diamantes; explora los mundos escondidos en los guijarros. Busca las cosas que todos los demás ignoran.
+* Olvídese de los diamantes; explore los mundos escondidos en los guijarros. Busque las cosas que todos los demás ignoran.
 
-* Escribe tu propio obituario, el que te gustaría tener, y luego trabaja cada día para hacerlo realidad.
+* Escriba su propio obituario, el que le gustaría tener, y luego trabaje cada día para hacerlo realidad.
 
-* Evita tomar cualquier decisión importante cuando tengas hambre (Hungry), estés enojado (Angry), te sientas solo (Lonely) o estés cansado (Tired) (HALT). Simplemente detente (halt) cuando estés en HALT.
+* Evite tomar cualquier decisión importante cuando tenga hambre (Hungry), esté enojado (Angry), se sienta solo (Lonely) o esté cansado (Tired) (HALT). Simplemente deténgase (halt) cuando esté en HALT.
 
-* Lo que los demás quieren de ti es, sobre todo, que los veas. Hazles saber que los ves.
+* Lo que los demás quieren de usted es, sobre todo, que los vea. Hágales saber que los ve.
 
 * Trabajar de forma distinta suele ser más productivo que trabajar más duro.
 
-* Cuando pruebes algo nuevo, no lo pienses como una cuestión de éxito / fracaso, sino de éxito / aprender a tener éxito.
+* Cuando pruebe algo nuevo, no lo piense como una cuestión de éxito / fracaso, sino de éxito / aprender a tener éxito.
 
-* Si tienes un buen "porqué" para vivir, ningún "cómo" te detendrá.
+* Si tiene un buen "porqué" para vivir, ningún "cómo" lo detendrá.
 
-* Si te quedaste sin ideas, sal a caminar. Una buena caminata vacía la mente y luego la vuelve a llenar con cosas nuevas.
+* Si se quedó sin ideas, salga a caminar. Una buena caminata vacía la mente y luego la vuelve a llenar con cosas nuevas.
 
-* La forma más alta de riqueza es decidir que tienes suficiente.
+* La forma más alta de riqueza es decidir que tiene suficiente.
 
-* La educación es demasiado cara. Págala con gusto de todos modos, porque la ignorancia es todavía más cara.
+* La educación es demasiado cara. Páguela con gusto de todos modos, porque la ignorancia es todavía más cara.
 
-* La terapia más barata es pasar tiempo con personas que te hacen reír.
+* La terapia más barata es pasar tiempo con personas que lo hacen reír.
 
-* Sé siempre radicalmente honesto, pero usa tu honestidad como un regalo, no como un arma. Tu honestidad debe beneficiar a los demás.
+* Sea siempre radicalmente honesto, pero use su honestidad como un regalo, no como un arma. Su honestidad debe beneficiar a los demás.
 
-* Una buena señal de que estás haciendo el tipo de trabajo que deberías hacer es que disfrutas las partes tediosas que a otros les parecen una tortura.
+* Una buena señal de que está haciendo el tipo de trabajo que debería hacer es que disfruta las partes tediosas que a otros les parecen una tortura.
 
-* La envidia es una toxina. En cambio, alégrate del éxito de los demás y considera su éxito como una ganancia tuya. Celebrar el éxito de los demás no te cuesta nada, y aumenta la felicidad de todos, incluida la tuya.
+* La envidia es una toxina. En cambio, alégrese del éxito de los demás y considere su éxito como una ganancia suya. Celebrar el éxito de los demás no le cuesta nada, y aumenta la felicidad de todos, incluida la suya.
 
-* Cuanto más persistente seas, más oportunidades tendrás de tener suerte.
+* Cuanto más persistente sea, más oportunidades tendrá de tener suerte.
 
-* Para contar una buena historia, tienes que revelar una sorpresa; si no, es solo un informe.
+* Para contar una buena historia, tiene que revelar una sorpresa; si no, es solo un informe.
 
-* Los pasos pequeños importan más cuando juegas un juego largo, porque un horizonte largo te permite acumular pequeños avances hasta convertirlos en logros bastante grandes.
+* Los pasos pequeños importan más cuando juega un juego largo, porque un horizonte largo le permite acumular pequeños avances hasta convertirlos en logros bastante grandes.
 
-* Si tienes más suerte que otros, construye una mesa más larga en vez de una cerca más alta.
+* Si tiene más suerte que otros, construya una mesa más larga en vez de una cerca más alta.
 
-* Muchos no logran terminar, pero muchos más no logran empezar. El trabajo más difícil de cualquier trabajo es empezar. No puedes terminar hasta que empiezas, así que vuélvete bueno para empezar.
+* Muchos no logran terminar, pero muchos más no logran empezar. El trabajo más difícil de cualquier trabajo es empezar. No puede terminar hasta que empieza, así que vuélvase bueno para empezar.
 
-* Trabaja en tu tono. Con frecuencia las ideas se rechazan por el tono de voz con el que vienen envueltas. La humildad cubre muchos defectos.
+* Trabaje en su tono. Con frecuencia las ideas se rechazan por el tono de voz con el que vienen envueltas. La humildad cubre muchos defectos.
 
-* Cuando tienes razón, no estás aprendiendo nada.
+* Cuando tiene razón, no está aprendiendo nada.
 
-* Las cosas muy pequeñas se acumulan hasta definir tu vida en grande. Elige con cuidado tus cosas de todos los días.
+* Las cosas muy pequeñas se acumulan hasta definir su vida en grande. Elija con cuidado sus cosas de todos los días.
 
-* Es imposible tener curiosidad y furia al mismo tiempo, así que evita la furia.
+* Es imposible tener curiosidad y furia al mismo tiempo, así que evite la furia.
 
-* La universidad no se trata de calificaciones. A nadie le importan las calificaciones que sacaste en la universidad. La universidad se trata de explorar. Simplemente prueba cosas.
+* La universidad no se trata de calificaciones. A nadie le importan las calificaciones que sacó en la universidad. La universidad se trata de explorar. Simplemente pruebe cosas.
 
-* Raro pero cierto: si das continuamente, tendrás continuamente.
+* Raro pero cierto: si da continuamente, tendrá continuamente.
 
-* Para limpiar tu ciudad, barre primero tu puerta.
+* Para limpiar su ciudad, barra primero su puerta.
 
-* A las decisiones les gusta presentarse como irreversibles, como una puerta de un solo sentido. Pero la mayoría de los puntos de decisión son de doble sentido. No te atasques con las decisiones. Normalmente puedes dar marcha atrás si hace falta.
+* A las decisiones les gusta presentarse como irreversibles, como una puerta de un solo sentido. Pero la mayoría de los puntos de decisión son de doble sentido. No se atasque con las decisiones. Normalmente puede dar marcha atrás si hace falta.
 
 * Cada error es una oportunidad para improvisar.
 
-* Nunca conocerás a una persona pesimista muy exitosa. Si quieres ser extraordinario, vuélvete mejor para ser optimista.
+* Nunca conocerá a una persona pesimista muy exitosa. Si quiere ser extraordinario, vuélvase mejor para ser optimista.
 
-* No puedes llamarlo caridad a menos que nadie esté mirando.
+* No puede llamarlo caridad a menos que nadie esté mirando.
 
-* Cuando pienses en alguien fácil de despreciar (un tirano, un asesino, un torturador), no le desees mal. Deséale que reciba huérfanos en su casa y que comparta su comida con los hambrientos. Deséale el bien, y con esa compasión aumentarás tu propia felicidad.
+* Cuando piense en alguien fácil de despreciar (un tirano, un asesino, un torturador), no le desee mal. Deséele que reciba huérfanos en su casa y que comparta su comida con los hambrientos. Deséele el bien, y con esa compasión aumentará su propia felicidad.
 
-* Vuélvete bueno para que te corrijan sin ofenderte.
+* Vuélvase bueno para que lo corrijan sin ofenderse.
 
-* La semana entre Navidad y Año Nuevo se inventó para darte el momento perfecto de afilar tus cuchillos de cocina, aspirar tu coche y ordenar las carpetas de tu escritorio.
+* La semana entre Navidad y Año Nuevo se inventó para darle el momento perfecto de afilar sus cuchillos de cocina, aspirar su coche y ordenar las carpetas de su escritorio.
 
 * No hay una fórmula para el éxito, pero hay dos fórmulas para el fracaso: no intentar y no persistir.
 
-* Tendemos a sobrestimar el valor de la inteligencia. Necesitas combinar tu coeficiente intelectual con otras virtudes. Las cosas más importantes de la vida no se pueden alcanzar solo con la lógica.
+* Tendemos a sobrestimar el valor de la inteligencia. Necesita combinar su coeficiente intelectual con otras virtudes. Las cosas más importantes de la vida no se pueden alcanzar solo con la lógica.
 
-* Si te impresiona el trabajo de alguien, deberías decírselo, pero aún mejor, díselo a su jefe.
+* Si le impresiona el trabajo de alguien, debería decírselo, pero aún mejor, dígaselo a su jefe.
 
-* En asuntos del corazón, un momento de paciencia puede ahorrarte años de arrepentimiento.
+* En asuntos del corazón, un momento de paciencia puede ahorrarle años de arrepentimiento.
 
-* La humildad consiste sobre todo en ser muy honesto sobre cuánto le debes a la suerte.
+* La humildad consiste sobre todo en ser muy honesto sobre cuánto le debe a la suerte.
 
 * El avance lento sigue siendo un millón de veces mejor que ningún avance.
 
-* Receta para la grandeza: espera mucho de ti y poco de los demás.
+* Receta para la grandeza: espere mucho de sí mismo y poco de los demás.
 
-* La mejor forma de ganarte un amigo es ser uno.
+* La mejor forma de ganarse un amigo es ser uno.

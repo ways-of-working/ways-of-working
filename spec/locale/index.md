@@ -24,7 +24,7 @@ shared globally.
 | `ar-dz` | العربية (الجزائر)         | Complete; ar-001 with Maghreb wording (الهاتف النقال) |
 | `es-mx` | Español (México)          | Complete; Mexican Spanish translation, Spanish slugs |
 | `es-001` | Español (mundo)          | Complete; es-mx with Mexico-only words made neutral |
-| `es-es` | Español (España)          | Complete; es-mx adapted to Spain (vosotros, ordenador, móvil) |
+| `es-es` | Español (España)          | Complete; es-mx adapted to Spain (ordenador, móvil, portátil) |
 | `de-de` | Deutsch (Deutschland)     | Complete; German translation, German slugs |
 | `de-001` | Deutsch (Welt)           | Complete; copy of de-de      |
 | `id-id` | Bahasa Indonesia (Indonesia) | Complete; Indonesian translation, Indonesian slugs |
@@ -103,13 +103,16 @@ and slug matching accepts any characters except `/`.
 - ar-dz: ar-001 with Maghreb wording: الهاتف النقال for a mobile phone.
 - ar-001, ar-eg, ar-dz: address the reader in the standard written register
   (singular أنت, imperatives such as اختر), as Arabic interface text does.
-- es-mx: Mexican Spanish; address the reader as tú, and avoid plural
-  "ustedes" commands (they become "vosotros" in Spain) except in formal speech;
-  Spanish slugs with accents (e.g. `reuniones`, `reflexión`, `señas`).
+- es-mx: Mexican Spanish; Spanish slugs with accents (e.g. `reuniones`,
+  `reflexión`, `señas`).
 - es-001: es-mx with Mexico-only words made neutral (palomita → marca de
   verificación, gafete → credencial, botanas → bocadillos).
-- es-es: es-mx adapted to Spain: vosotros commands, ordenador, móvil, portátil,
-  auriculares, aparcamiento, enfadado, vídeo, planificación, beneficios.
+- es-es: es-mx adapted to Spain: ordenador, móvil, portátil, auriculares,
+  aparcamiento, enfadado, vídeo, planificación, beneficios.
+- es-mx, es-001, es-es: address the reader formally as usted (su, imperatives
+  such as "Use", "Sea", "Hágase"), and a group as ustedes, including in quoted
+  example phrases; proverbs such as "Zapatero, a tus zapatos" and cited
+  titles stay as written.
 - de-de: German, addressing the reader as du (the Packard speech uses Sie);
   German slugs with umlauts (e.g. `meetings`, `glossar`, `die-7-wege-zur-effektivität`).
 - de-001: same text as de-de.

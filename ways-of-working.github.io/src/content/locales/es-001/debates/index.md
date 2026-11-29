@@ -1,55 +1,55 @@
 # Formas de trabajo para debates, foros, chats, etc.
 
-Anima a todos a participar plenamente.
+Anime a todos a participar plenamente.
 
-Escucha de forma activa y atenta.
+Escuche de forma activa y atenta.
 
-Construye sobre los comentarios de los demás, para avanzar hacia un entendimiento compartido.
+Construya sobre los comentarios de los demás, para avanzar hacia un entendimiento compartido.
 
-Respeta la confidencialidad.
+Respete la confidencialidad.
 
-Busca el debate.
+Busque el debate.
 
-Reduce al mínimo las distracciones.
+Reduzca al mínimo las distracciones.
 
-Di lo que piensas.
+Diga lo que piensa.
 
 Las diferencias de opinión son naturales y útiles.
 
-Discrepa en privado, y muestra un frente unido en público.
+Discrepe en privado, y muestre un frente unido en público.
 
-Pide una aclaración si estás confundido.
+Pida una aclaración si está confundido.
 
-No interrumpas, a menos que seas quien modera.
+No interrumpa, a menos que sea quien modera.
 
-Hazte responsable de la calidad del debate.
+Hágase responsable de la calidad del debate.
 
-No te salgas del tema, no te vayas por las ramas.
+No se salga del tema, no se vaya por las ramas.
 
-Ten en cuenta el nivel de detalle que requiere el debate.
+Tenga en cuenta el nivel de detalle que requiere el debate.
 
-Sabe cuándo llevar los debates fuera de la reunión.
+Sepa cuándo llevar los debates fuera de la reunión.
 
-No des opiniones sin evidencia que las respalde.
+No dé opiniones sin evidencia que las respalde.
 
-Evita las descalificaciones, incluso las graciosas.
+Evite las descalificaciones, incluso las graciosas.
 
 Nada de conversaciones paralelas.
 
-Comparte el tiempo para hablar; no acapares el debate.
+Comparta el tiempo para hablar; no acapare el debate.
 
-Habla por ti, no en nombre de otros.
+Hable por usted, no en nombre de otros.
 
-Habla desde tu propia experiencia, sin generalizar.
+Hable desde su propia experiencia, sin generalizar.
 
-Escucha con la mente abierta antes de hablar.
+Escuche con la mente abierta antes de hablar.
 
-Habla una persona a la vez.
+Hable una persona a la vez.
 
-Hazte responsable de lo que necesitas en la reunión.
+Hágase responsable de lo que necesita en la reunión.
 
-Avisa al grupo de tus planes de asistencia.
+Avise al grupo de sus planes de asistencia.
 
 Los teléfonos celulares están apagados o en silencio.
 
-¡Diviértete!
+¡Diviértase!

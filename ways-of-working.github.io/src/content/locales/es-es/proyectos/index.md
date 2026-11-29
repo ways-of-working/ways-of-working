@@ -30,13 +30,13 @@ Tenemos un plan de incidencias para atender errores, problemas, emergencias, etc
 
 ## Reglas prácticas
 
-Respeta las estimaciones.
+Respete las estimaciones.
 
-Ayuda cuando haga falta.
+Ayude cuando haga falta.
 
 El código está terminado cuando pasan todas las pruebas, el código está desplegado en producción y el cliente lo acepta.
 
-Nunca ignores nada, como los errores que "se arreglan solos".
+Nunca ignore nada, como los errores que "se arreglan solos".
 
 Nada de crecimiento descontrolado de las historias.
 
