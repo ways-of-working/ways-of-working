@@ -39,8 +39,11 @@ shared globally.
 | `ja-001` | 日本語（世界）           | Complete; copy of ja-jp      |
 | `ko-kr` | 한국어(대한민국)          | Complete; Korean translation, Hangul slugs |
 | `ko-001` | 한국어(세계)             | Complete; copy of ko-kr      |
+| `bn-bd` | বাংলা (বাংলাদেশ)          | Complete; Bengali translation, Bengali slugs |
+| `bn-001` | বাংলা (বিশ্ব)             | Complete; bn-bd with a Friday-based work week |
+| `bn-in` | বাংলা (ভারত)              | Complete; same text as bn-001 |
 
-Planned order for new locales: bn-bd, bn-001, bn-in, id-my, en-gb-oxendict.
+Planned order for new locales: id-my, en-gb-oxendict.
 
 ## Layout
 
@@ -150,6 +153,15 @@ and slug matching accepts any characters except `/`.
 - ja-jp, ko-kr: in Markdown, keep a bracketed original outside bold text
   (`**원칙**(Principles)은`), because CommonMark does not close `**` after
   punctuation that is followed directly by a letter.
+- bn-bd: Bengali in Bengali script, addressing the reader formally as আপনি
+  (imperatives such as করুন, হোন); slugs are Bengali (e.g. `সভা`, `শব্দকোষ`,
+  `এস্থার-ডার্বির-দলীয়-রীতি`), NFC-normalized, with Bengali digits in prose and
+  slugs (`অত্যন্ত-কার্যকর-মানুষের-৭টি-অভ্যাস`); people's names are transliterated
+  with the original in brackets on first use, and company, product, and project
+  names stay in Latin script. The schedules example uses the Bangladesh work week
+  (a meeting-free Thursday before the Friday-Saturday weekend).
+- bn-001, bn-in: bn-bd with the schedules example on a Monday-Friday week
+  (meeting-free Friday, retrospective on Thursday).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

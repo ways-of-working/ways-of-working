@@ -542,10 +542,51 @@ const KO_STR = {
 	chooseLanguage: '언어 선택'
 };
 
+const BN_STR = {
+	tagline: 'মানুষ কীভাবে কাজ করেন, বিশেষ করে দলবদ্ধভাবে একসঙ্গে: নীতি, মূল্যবোধ, মৌলিক নিয়ম, কাজের চুক্তি এবং দলগত কাজের জন্য ১০০টির বেশি পরামর্শ।',
+	translations: 'অনুবাদ: ',
+	navHome: 'মূল পাতা',
+	navArticles: 'লেখা',
+	navGlossary: 'শব্দকোষ',
+	navMain: 'প্রধান মেনু',
+	browseArticles: 'সব {count}টি লেখা দেখুন',
+	articlesHeading: 'সব লেখা',
+	backToArticles: 'সব লেখা',
+	editOnGitHub: 'GitHub-এ এই পৃষ্ঠা সম্পাদনা করুন',
+	skipToContent: 'মূল বিষয়বস্তুতে যান',
+	pickerLinks: 'পৃষ্ঠা',
+	pickerSearch: 'অনুসন্ধান',
+	pickerSearchInput: 'অনুসন্ধানের শব্দ',
+	pickerSearchSubmit: 'অনুসন্ধান করুন',
+	pickerTheme: 'থিম',
+	pickerLanguage: 'ভাষা',
+	pickerTextSize: 'লেখার আকার',
+	pickerShare: 'শেয়ার',
+	shareCopyLink: 'লিংক কপি করুন',
+	shareCopied: 'লিংক কপি করা হয়েছে',
+	shareCopyFailed: 'লিংক কপি করা যায়নি',
+	shareEmail: 'লিংকটি ইমেইলে পাঠান',
+	shareLinkedin: 'LinkedIn-এ শেয়ার করুন',
+	shareReddit: 'Reddit-এ শেয়ার করুন',
+	shareBluesky: 'Bluesky-তে শেয়ার করুন',
+	shareMastodon: 'Mastodon-এ শেয়ার করুন',
+	searchTitle: 'অনুসন্ধান: {query}',
+	searchLoading: 'অনুসন্ধান চলছে…',
+	searchUnavailable: 'এই মুহূর্তে অনুসন্ধান করা যাচ্ছে না।',
+	searchResults: '{query}-এর জন্য {count}টি ফলাফল',
+	searchResult: '{query}-এর জন্য ১টি ফলাফল',
+	searchNone: 'অনুসন্ধানের শব্দ কমিয়ে দেখুন, অন্য শব্দ ব্যবহার করুন, অথবা সব লেখা দেখুন।',
+	footerAbout: 'মানুষ কীভাবে কাজ করেন, বিশেষ করে দলবদ্ধভাবে একসঙ্গে',
+	footerNote: 'পরামর্শ ও সংশোধন স্বাগত; অনুগ্রহ করে একটি ইস্যু বা পুল রিকোয়েস্ট খুলুন।',
+	notFoundTitle: 'পৃষ্ঠাটি পাওয়া যায়নি',
+	notFoundText: 'এই পৃষ্ঠাটির অস্তিত্ব নেই। হয়তো এটি সরানো হয়েছে, অথবা লিংকে কোনো ভুল আছে।',
+	chooseLanguage: 'ভাষা বেছে নিন'
+};
+
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

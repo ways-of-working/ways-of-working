@@ -114,6 +114,12 @@ test('locales', () => {
 	assert.equal(routeForLanguages(['ko']), 'ko-001');
 	assert.equal(localeLabel('ko-001'), '한국어');
 	assert.equal(pathForLocale('/en-us/meetings/', 'ko-kr'), '/ko-kr/회의/');
+	assert.equal(routeForLanguages(['bn-BD']), 'bn-bd');
+	assert.equal(routeForLanguages(['bn-IN']), 'bn-in');
+	assert.equal(routeForLanguages(['bn']), 'bn-001');
+	assert.equal(localeLabel('bn-001'), 'বাংলা');
+	assert.equal(pathForLocale('/en-us/meetings/', 'bn-bd'), '/bn-bd/সভা/');
+	assert.equal(topicPath('bn-in', 'glossary'), '/bn-in/শব্দকোষ/');
 	assert.equal(pathForLocale('/en-us/the-7-habits-of-highly-effective-people/', 'de-de'), '/de-de/die-7-wege-zur-effektivität/');
 	assert.equal(pathForLocale('/en-us/chat/', 'en-us'), '/en-us/chat/');
 	assert.equal(pathForLocale('/en-us/chat/', 'cy-gb'), '/cy-gb/sgwrsio/');
