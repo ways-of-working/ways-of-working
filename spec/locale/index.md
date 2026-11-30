@@ -63,6 +63,8 @@ shared globally.
 | `pcm-001` | Naijá (world)       | Complete; copy of pcm-ng     |
 | `mr-in` | मराठी (India)       | Complete; Marathi translation, Devanagari slugs |
 | `mr-001` | मराठी (world)      | Complete; copy of mr-in      |
+| `te-in` | తెలుగు (India) | Complete; Telugu translation, Telugu-script slugs |
+| `te-001` | తెలుగు (world) | Complete; copy of te-in |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -227,6 +229,8 @@ and slug matching accepts any characters except `/`.
 - pcm-001: same text as pcm-ng.
 - mr-in: Marathi in a neutral, respectful register (तुम्ही), Devanagari script.
 - mr-001: same text as mr-in.
+- te-in: Telugu in a neutral, respectful register (మీరు), Telugu script.
+- te-001: same text as te-in.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
