@@ -47,6 +47,8 @@ shared globally.
 | `tr-001` | Türkçe (Dünya)           | Complete; copy of tr-tr      |
 | `it-it` | Italiano (Italia)         | Complete; Italian translation, Italian slugs |
 | `it-001` | Italiano (Mondo)         | Complete; copy of it-it      |
+| `th-th` | ไทย (ประเทศไทย)          | Complete; Thai translation, Thai slugs |
+| `th-001` | ไทย (โลก)                | Complete; copy of th-th      |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -182,6 +184,12 @@ and slug matching accepts any characters except `/`.
   `glossario`), NFC-normalized; names, titles of cited works, and company,
   product, and project names stay as written.
 - it-001: same text as it-it.
+- th-th: Thai, in a polite neutral written register addressing the reader as
+  คุณ or with no pronoun (no ครับ/ค่ะ); Thai slugs (e.g. `การประชุม`,
+  `อภิธานศัพท์`, `บรรทัดฐานของทีม-esther-derby`), NFC-normalized; people's names
+  are transliterated with the original in brackets on first use, and company,
+  product, and project names stay in Latin script.
+- th-001: same text as th-th.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

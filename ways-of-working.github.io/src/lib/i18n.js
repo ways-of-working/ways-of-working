@@ -378,6 +378,48 @@ const IT_STR = {
 };
 
 /** @type {Partial<Strings>} */
+const TH_STR = {
+	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
+	translations: 'ฉบับแปล: ',
+	navHome: 'หน้าแรก',
+	navArticles: 'บทความ',
+	navGlossary: 'อภิธานศัพท์',
+	navMain: 'เมนูหลัก',
+	browseArticles: 'เรียกดูบทความทั้งหมด {count} บทความ',
+	articlesHeading: 'บทความทั้งหมด',
+	backToArticles: 'บทความทั้งหมด',
+	editOnGitHub: 'แก้ไขหน้านี้บน GitHub',
+	skipToContent: 'ข้ามไปยังเนื้อหา',
+	pickerLinks: 'หน้า',
+	pickerSearch: 'ค้นหา',
+	pickerSearchInput: 'คำค้นหา',
+	pickerSearchSubmit: 'ค้นหา',
+	pickerTheme: 'ธีม',
+	pickerLanguage: 'ภาษา',
+	pickerTextSize: 'ขนาดตัวอักษร',
+	pickerShare: 'แชร์',
+	shareCopyLink: 'คัดลอกลิงก์',
+	shareCopied: 'คัดลอกลิงก์แล้ว',
+	shareCopyFailed: 'ไม่สามารถคัดลอกลิงก์ได้',
+	shareEmail: 'ส่งลิงก์ทางอีเมล',
+	shareLinkedin: 'แชร์บน LinkedIn',
+	shareReddit: 'แชร์บน Reddit',
+	shareBluesky: 'แชร์บน Bluesky',
+	shareMastodon: 'แชร์บน Mastodon',
+	searchTitle: 'ค้นหา: {query}',
+	searchLoading: 'กำลังค้นหา…',
+	searchUnavailable: 'ขณะนี้ไม่สามารถค้นหาได้',
+	searchResults: 'พบ {count} รายการสำหรับ {query}',
+	searchResult: 'พบ 1 รายการสำหรับ {query}',
+	searchNone: 'ลองใช้คำให้น้อยลงหรือเปลี่ยนคำ หรือเรียกดูบทความทั้งหมด',
+	footerAbout: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม',
+	footerNote: 'ยินดีรับข้อเสนอแนะและการแก้ไข: เปิด issue หรือ pull request ได้เลย',
+	notFoundTitle: 'ไม่พบหน้านี้',
+	notFoundText: 'ไม่มีหน้านี้อยู่ อาจมีการย้ายหน้า หรือลิงก์พิมพ์ผิด',
+	chooseLanguage: 'เลือกภาษา'
+};
+
+/** @type {Partial<Strings>} */
 const DE_STR = {
 	tagline: 'Wie Menschen arbeiten, vor allem gemeinsam in Teams: Prinzipien, Werte, Grundregeln, Arbeitsvereinbarungen und über 100 Tipps für die Teamarbeit.',
 	translations: 'Übersetzungen: ',
@@ -670,7 +712,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {
