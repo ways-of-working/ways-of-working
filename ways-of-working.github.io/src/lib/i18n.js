@@ -294,6 +294,48 @@ const ES = {
 };
 
 /** @type {Partial<Strings>} */
+const TR_STR = {
+	tagline: 'İnsanların nasıl çalıştığı, özellikle ekipler halinde birlikte çalışma: ilkeler, değerler, temel kurallar, çalışma anlaşmaları ve ekip çalışması için 100\'den fazla ipucu.',
+	translations: 'Çeviriler: ',
+	navHome: 'Ana sayfa',
+	navArticles: 'Makaleler',
+	navGlossary: 'Sözlük',
+	navMain: 'Ana menü',
+	browseArticles: 'Tüm {count} makaleye göz atın',
+	articlesHeading: 'Tüm makaleler',
+	backToArticles: 'Tüm makaleler',
+	editOnGitHub: 'Bu sayfayı GitHub\'da düzenleyin',
+	skipToContent: 'İçeriğe geç',
+	pickerLinks: 'Sayfalar',
+	pickerSearch: 'Ara',
+	pickerSearchInput: 'Arama terimleri',
+	pickerSearchSubmit: 'Ara',
+	pickerTheme: 'Tema',
+	pickerLanguage: 'Dil',
+	pickerTextSize: 'Metin boyutu',
+	pickerShare: 'Paylaş',
+	shareCopyLink: 'Bağlantıyı kopyala',
+	shareCopied: 'Bağlantı kopyalandı',
+	shareCopyFailed: 'Bağlantı kopyalanamadı',
+	shareEmail: 'Bağlantıyı e-postayla gönder',
+	shareLinkedin: 'LinkedIn\'de paylaş',
+	shareReddit: 'Reddit\'te paylaş',
+	shareBluesky: 'Bluesky\'da paylaş',
+	shareMastodon: 'Mastodon\'da paylaş',
+	searchTitle: 'Arama: {query}',
+	searchLoading: 'Aranıyor…',
+	searchUnavailable: 'Arama şu anda kullanılamıyor.',
+	searchResults: '{query} için {count} sonuç',
+	searchResult: '{query} için 1 sonuç',
+	searchNone: 'Daha az veya farklı sözcükler deneyin ya da tüm makalelere göz atın.',
+	footerAbout: 'insanların nasıl çalıştığı, özellikle ekipler halinde birlikte çalışma',
+	footerNote: 'Öneri ve düzeltmeler memnuniyetle karşılanır: bir issue veya pull request açın.',
+	notFoundTitle: 'Sayfa bulunamadı',
+	notFoundText: 'Bu sayfa mevcut değil. Taşınmış olabilir veya bağlantı yanlış yazılmış olabilir.',
+	chooseLanguage: 'Bir dil seçin'
+};
+
+/** @type {Partial<Strings>} */
 const DE_STR = {
 	tagline: 'Wie Menschen arbeiten, vor allem gemeinsam in Teams: Prinzipien, Werte, Grundregeln, Arbeitsvereinbarungen und über 100 Tipps für die Teamarbeit.',
 	translations: 'Übersetzungen: ',
@@ -586,7 +628,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

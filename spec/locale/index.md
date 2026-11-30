@@ -43,6 +43,8 @@ shared globally.
 | `bn-bd` | বাংলা (বাংলাদেশ)          | Complete; Bengali translation, Bengali slugs |
 | `bn-001` | বাংলা (বিশ্ব)             | Complete; bn-bd with a Friday-based work week |
 | `bn-in` | বাংলা (ভারত)              | Complete; same text as bn-001 |
+| `tr-tr` | Türkçe (Türkiye)          | Complete; Turkish translation, Turkish slugs |
+| `tr-001` | Türkçe (Dünya)           | Complete; copy of tr-tr      |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -168,6 +170,11 @@ and slug matching accepts any characters except `/`.
   (a meeting-free Thursday before the Friday-Saturday weekend).
 - bn-001, bn-in: bn-bd with the schedules example on a Monday-Friday week
   (meeting-free Friday, retrospective on Thursday).
+- tr-tr: Turkish, addressing the reader formally as siz (polite imperatives such
+  as "yapın", "deneyin"); Turkish slugs with Turkish letters (e.g. `toplantılar`,
+  `sözlük`, `esther-derby-takım-normları`), NFC-normalized; names, titles of cited
+  works, and company, product, and project names stay as written.
+- tr-001: same text as tr-tr.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
