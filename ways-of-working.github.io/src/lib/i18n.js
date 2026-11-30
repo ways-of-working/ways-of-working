@@ -624,6 +624,47 @@ const PCM_STR = {
 	chooseLanguage: 'Choose language'
 };
 
+const MR_STR = {
+	tagline: 'लोक कसे काम करतात, विशेषतः संघांमध्ये: तत्त्वे, मूल्ये, मूलभूत नियम, कामाचे करार आणि सांघिक कामासाठी १००+ टिप्स',
+	translations: 'भाषांतरे: ',
+	navHome: 'मुख्यपृष्ठ',
+	navArticles: 'लेख',
+	navGlossary: 'शब्दकोश',
+	navMain: 'मुख्य मेनू',
+	browseArticles: 'सर्व {count} लेख पहा',
+	articlesHeading: 'सर्व लेख',
+	backToArticles: 'सर्व लेख',
+	editOnGitHub: 'हे पान GitHub वर संपादित करा',
+	skipToContent: 'मजकुराकडे जा',
+	pickerLinks: 'पाने',
+	pickerSearch: 'शोधा',
+	pickerSearchInput: 'शोध शब्द',
+	pickerSearchSubmit: 'शोधा',
+	pickerTheme: 'थीम',
+	pickerLanguage: 'भाषा',
+	pickerTextSize: 'अक्षरांचा आकार',
+	pickerShare: 'शेअर करा',
+	shareCopyLink: 'दुवा कॉपी करा',
+	shareCopied: 'दुवा कॉपी केला',
+	shareCopyFailed: 'दुवा कॉपी करता आला नाही',
+	shareEmail: 'दुवा ईमेलने पाठवा',
+	shareLinkedin: 'LinkedIn वर शेअर करा',
+	shareReddit: 'Reddit वर शेअर करा',
+	shareBluesky: 'Bluesky वर शेअर करा',
+	shareMastodon: 'Mastodon वर शेअर करा',
+	searchTitle: 'शोध: {query}',
+	searchLoading: 'शोधत आहे…',
+	searchUnavailable: 'शोध सध्या उपलब्ध नाही',
+	searchResults: '{query} साठी {count} निकाल',
+	searchResult: '{query} साठी १ निकाल',
+	searchNone: 'कमी शब्द किंवा वेगळे शब्द वापरून पहा, किंवा सर्व लेख पहा.',
+	footerAbout: 'लोक कसे काम करतात, विशेषतः संघांमध्ये',
+	footerNote: 'सूचना आणि दुरुस्त्यांचे स्वागत आहे: एक issue किंवा pull request उघडा.',
+	notFoundTitle: 'पान सापडले नाही',
+	notFoundText: 'हे पान अस्तित्वात नाही. ते हलवले गेले असावे किंवा दुवा चुकीचा असावा.',
+	chooseLanguage: 'भाषा निवडा'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -958,7 +999,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

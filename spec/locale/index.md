@@ -61,6 +61,8 @@ shared globally.
 | `ur-001` | اردو (دنیا)           | Complete; copy of ur-pk      |
 | `pcm-ng` | Naijá (Nigeria)      | Complete; Nigerian Pidgin translation, Latin-script slugs |
 | `pcm-001` | Naijá (world)       | Complete; copy of pcm-ng     |
+| `mr-in` | मराठी (India)       | Complete; Marathi translation, Devanagari slugs |
+| `mr-001` | मराठी (world)      | Complete; copy of mr-in      |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -223,6 +225,8 @@ and slug matching accepts any characters except `/`.
 - ur-001: same text as ur-pk.
 - pcm-ng: Nigerian Pidgin (Naijá) in a neutral, respectful written register, Latin script.
 - pcm-001: same text as pcm-ng.
+- mr-in: Marathi in a neutral, respectful register (तुम्ही), Devanagari script.
+- mr-001: same text as mr-in.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
