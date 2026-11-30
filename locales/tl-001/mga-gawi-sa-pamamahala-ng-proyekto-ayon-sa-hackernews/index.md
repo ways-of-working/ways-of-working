@@ -1,0 +1,33 @@
+# Mga gawi sa pamamahala ng proyekto - ayon sa mga kalahok ng Hacker News
+
+https://news.ycombinator.com/item?id=16377523
+
+Mga buod ng komento:
+
+* Dumaan na ako sa waterfall, agile, scrum, "agile", "scrum", kanban, at mga to-do list. Gayunman, wala akong maituturo na iisang istilo ng pamamahala ng proyekto bilang mahiwagang solusyon. Gayon pa man, napagtanto ko na pinapataas ng mga sumusunod na kondisyon ang tsansa ng tagumpay: maliliit na koponan na binubuo ng nakatatakot-sa-talino at may pananagutang mga tao, na binigyan ng malinaw na layunin (hindi solusyon) at pinabayaang magtrabaho nang walang abala. Kapag kulang dito, halos laging mahuhulog kayo sa bitag ng micro-management.
+
+* Agile pa rin ang tamang landas at bagaman maraming organisasyon ang nagsimulang maging mas agile, malayo pa rin sila sa tunay na pagiging agile. Sa palagay ko, bahagi ng problema ang Scrum at ito ang pinakamasama sa lahat ng pamamaraang agile. Tiyak na lakas nito na napakalinaw ng kailangan ninyong ipatupad para "gawin" ang Scrum, ngunit gaya ng nakasaad sa agile manifesto, ang pagiging agile ay nangangahulugan ng pagpapahalaga sa "Mga indibidwal at pakikipag-ugnayan higit sa mga proseso at kasangkapan".
+
+* Huwag gumawa ng "mga proyekto" sa lahat. Sa halip, ang lahat ay alinman sa "pagpapahusay" o "depekto" na hinati sa pinakamaliit na maide-deploy na bahagi. Maaari itong magkaroon ng mga tema (epic), label, at dependency. Magtakda ng prayoridad sa konsultasyon sa negosyo, ngunit huwag magplano nang higit sa ilang buwan.
+
+* Direktang isinasama ng SAFe ang pagsusuri at pagpapabuti ng proseso *at* kinikilala na magkakaiba ang angkop na panimulang proseso sa iba't ibang organisasyon at gawain, at kahit sa balangkas nito ay hindi nito idinidikta ang mababang antas na proseso ng koponan bagaman inilalarawan nito kung anong kombinasyon ng proseso ang karaniwan, kaya tila ito, hanggang sa abot ng isang yari nang panimulang proseso, ay isang medyo matibay na kongkretong pagpapatupad ng mga pagpapahalaga ng Agile Manifesto.
+
+* Gusto ko ang pamamaraan ng WhatsApp. Kumuha ng matatalinong tao. Kung may natagpuang bug, imbestigahan at ayusin ito kaagad. Magkaroon ng backlog na 0 bug. Pinakamaliit na bakas ng software: huwag maglagay ng software na hindi ninyo kailangan sa inyong stack. Walang QA team, walang waterfall, walang kanban, walang scrum. Maraming maliliit at simpleng deploy.
+
+* Gumagamit ako ng pamamaraang parang Kanban na dinagdagan ng kasangkapang higit pa sa Trello. Ang Clubhouse ang personal kong paborito. Gayundin, isang uso/pag-iisip na dapat sana ay umiral na (ngunit hindi pa) ay ang http://asyncmanifesto.org/ . Sa pangkalahatan, kailangan ito kung may anumang porsiyento ng inyong dev team na nagtatrabaho nang remote.
+
+* Para sa enterprise na kliyente gaya ng bangko, o para sa halo-halong kapaligirang hardware/software, maaari ninyong makita ang Kanban/Agile sa maliliit na sub-team, ngunit ang aktuwal na proyekto ay tatakbo sa ilalim ng Prince2. Medyo flexible ang Prince2 sa pagpapahintulot na patakbuhin ninyo ang mga indibidwal na gawain sa gusto ninyong paraan, huwag lang asahang mababago ninyo ang mga requirement nang biglaan nang hindi ipinapaliwanag kung paano ito nakaaapekto sa 'business case'.
+
+* Nagsimula akong magsanay ng Getting Things Done (GTD) at nakita kong napakaganda nito sa ngayon. Inirerekomenda kong kunin ninyo ang dalawang libro ni David Allen. Aabutin ng isang weekend para mabasa nang maayos at ilang araw pa para magbago ng paraan.
+
+* Kanban. Kapag tama ang pagkakagawa, nagbibigay-daan ito sa product owner o manager na muling ayusin ang mga prayoridad nang pabago-bago hangga't hindi pa ito ginagawa, inilalantad nito kung saan nagdudulot ng bottleneck ang mga isyu sa resources o proseso, at hindi ganoon karami ang seremonya. ... Tiyak na mas mahusay ang Kanban kaysa sa Scrum. ... Isa sa mga hakbang sa proseso ng Kanban, bago mapunta sa Production ang software, ay ang UAT. Kapag lumampas sa takdang hangganan ang UAT WIP Limit, oras na para gumawa ng demo at kulitin ang mga taong kailangang magbigay ng huling pag-apruba.
+
+* Ang Agile at Scrum (malaking A/S) ay naging agile at scrum (maliit na a/s). Ang 'Nag-iisang Tunay at Banal na Proseso' ay naging hanay ng mga prosesong paulit-ulit na pinapahusay ng organisasyon. Dapat iangkop ang proseso sa koponan/organisasyon. Hindi dapat iangkop ang koponan/organisasyon sa proseso. Personal, naging maganda ang resulta sa akin ng halo ng kanban, na may multipart estimation at Monte-Carlo simulation para sa pagtataya ng mga petsa ng pagkumpleto. Sa ngayon, maganda ang takbo nito at napapamahalaan ang pagbabago habang nahuhulaan ang oras ng pagkumpleto.
+
+*  Tingnan ang mga OKR para maiugnay ang pangmatagalang pagpaplano sa mas panandaliang mga ihahatid: https://blog.realkinetic.com/okr-process-489891e6b6a8
+
+* Para sa malalaking pagsisikap, lagi akong sumusunod sa "tukuyin ang waterfall, buuin ang agile". Kung hindi ninyo talaga pagtutuunan nang husto sa simula ang lahat ng posibleng daan na nais tuklasin ng mga stakeholder sa isang pinal na produkto at hindi ito mailista at masuri nang ganap bago pa man maisulat ang unang linya ng code, ang "agile" na bahagi ay dapat simpleng pagpapalit ng direksiyon kung alin sa mga bagay na iyon ang pinakakritikal sa paghahatid ng minimum viable product batay sa kinalalagyan ninyo sa kabuuang pagsisikap.
+
+* Para sa mga proyektong serbisyo (gaya ng consulting), gumamit ng kanban, ngunit isama ang mga epic at sprint kung saan ang mga epic ay ipinaaabot sa kliyente bilang "mga yugto" lamang at ang mga sprint ay panloob sa koponan ng mga developer. Dapat ding makagawa ang inyong Project Manager (PM) ng kahit kaunting paglikha ng solusyon. Ang pinakamahuhusay na proyektong nagawa ko ay yaong ang PM ay Solution Architect (SA) din. Bawat proyekto ay may tech lead (TL). Ito ang kanang kamay at takbuhan ng PM/SA. Hawak ng TL ang disenyo at pagpapatupad ng pananaw ng SA. Pinamamahalaan din niya ang paghahati ng gawain sa dev team, at siya ang pinagsasangguniang antas ng mga ito. Dapat kayang humarap ng TL sa kliyente at ipaliwanag ang teknikal na jargon sa paraang mauunawaan ng kliyente. Nakita kong napakahusay ng takbo ng nabanggit sa consulting para sa mga proyektong may badyet na $2-3M.
+
+* Mahahalagang tanong ang mga ito: Mayroon ba kayong magkakalayong koponan o magkakasamang koponan sa iisang lugar? Ang kahusayan ng mga kasapi ng koponan, taon ng karanasan sa IT, at pagtutulungan? Kasalukuyang hamon sa pakikipagtulungan at komunikasyon sa pagitan ng mga kasapi ng koponan, sa loob ng mga koponan, at sa pagitan ng mga koponan at pamunuan? Kung maglalaan kayo ng oras sa pagsusuri ng mga tanong na ito, malaki ang tsansa ninyong magtagumpay.

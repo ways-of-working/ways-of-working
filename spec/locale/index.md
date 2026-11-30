@@ -71,6 +71,8 @@ shared globally.
 | `vi-001` | Tiếng Việt (world) | Complete; copy of vi-vn |
 | `yue-hk` | 粵語 (Hong Kong) | Complete; Cantonese translation, Traditional Chinese slugs |
 | `yue-001` | 粵語 (world) | Complete; copy of yue-hk |
+| `tl-ph` | Filipino (Philippines) | Complete; Tagalog translation, Latin-script slugs |
+| `tl-001` | Filipino (world) | Complete; copy of tl-ph |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -243,6 +245,8 @@ and slug matching accepts any characters except `/`.
 - vi-001: same text as vi-vn.
 - yue-hk: Cantonese in a neutral, respectful register, written Cantonese-friendly Traditional Chinese script.
 - yue-001: same text as yue-hk.
+- tl-ph: Filipino (Tagalog) in a neutral, respectful register, Latin script.
+- tl-001: same text as tl-ph.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
