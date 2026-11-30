@@ -51,6 +51,8 @@ shared globally.
 | `th-001` | ไทย (โลก)                | Complete; copy of th-th      |
 | `et-ee` | eesti (Eesti)            | Complete; Estonian translation, Estonian slugs |
 | `et-001` | eesti (maailm)          | Complete; copy of et-ee      |
+| `fi-fi` | suomi (Suomi)            | Complete; Finnish translation, Finnish slugs |
+| `fi-001` | suomi (maailma)         | Complete; copy of fi-fi      |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -197,6 +199,11 @@ and slug matching accepts any characters except `/`.
   `töövõtete-sõnastik`), NFC-normalized; "ways of working" is "töövõtted";
   company, product, and person names stay in Latin script.
 - et-001: same text as et-ee.
+- fi-fi: Finnish, in a neutral written register with informal "sinä" forms
+  where a pronoun is needed; Finnish slugs (e.g. `kokoukset`), NFC-normalized;
+  "ways of working" is "työtavat"; company, product, and person names stay in
+  Latin script.
+- fi-001: same text as fi-fi.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

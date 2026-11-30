@@ -419,6 +419,47 @@ const ET_STR = {
 	chooseLanguage: 'Vali keel'
 };
 
+const FI_STR = {
+	tagline: 'Miten ihmiset työskentelevät, etenkin tiimeissä: periaatteet, arvot, perussäännöt, työsopimukset ja yli 100 vinkkiä tiimityöhön',
+	translations: 'Käännökset: ',
+	navHome: 'Etusivu',
+	navArticles: 'Artikkelit',
+	navGlossary: 'Sanasto',
+	navMain: 'Päävalikko',
+	browseArticles: 'Selaa kaikkia {count} artikkelia',
+	articlesHeading: 'Kaikki artikkelit',
+	backToArticles: 'Kaikki artikkelit',
+	editOnGitHub: 'Muokkaa tätä sivua GitHubissa',
+	skipToContent: 'Siirry sisältöön',
+	pickerLinks: 'Sivut',
+	pickerSearch: 'Haku',
+	pickerSearchInput: 'Hakusana',
+	pickerSearchSubmit: 'Hae',
+	pickerTheme: 'Teema',
+	pickerLanguage: 'Kieli',
+	pickerTextSize: 'Tekstin koko',
+	pickerShare: 'Jaa',
+	shareCopyLink: 'Kopioi linkki',
+	shareCopied: 'Linkki kopioitu',
+	shareCopyFailed: 'Linkin kopiointi epäonnistui',
+	shareEmail: 'Lähetä linkki sähköpostilla',
+	shareLinkedin: 'Jaa LinkedInissä',
+	shareReddit: 'Jaa Redditissä',
+	shareBluesky: 'Jaa Blueskyssä',
+	shareMastodon: 'Jaa Mastodonissa',
+	searchTitle: 'Haku: {query}',
+	searchLoading: 'Haetaan…',
+	searchUnavailable: 'Haku ei ole tällä hetkellä käytettävissä',
+	searchResults: '{count} tulosta haulle {query}',
+	searchResult: '1 tulos haulle {query}',
+	searchNone: 'Kokeile vähemmän tai eri sanoja tai selaa kaikkia artikkeleita.',
+	footerAbout: 'Miten ihmiset työskentelevät, etenkin tiimeissä',
+	footerNote: 'Ehdotukset ja korjaukset ovat tervetulleita: avaa issue tai pull request.',
+	notFoundTitle: 'Sivua ei löytynyt',
+	notFoundText: 'Sivua ei ole olemassa. Se on voitu siirtää tai linkki on kirjoitettu väärin.',
+	chooseLanguage: 'Valitse kieli'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -753,7 +794,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {
