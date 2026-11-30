@@ -69,6 +69,8 @@ shared globally.
 | `ta-001` | தமிழ் (world) | Complete; copy of ta-in |
 | `vi-vn` | Tiếng Việt (Vietnam) | Complete; Vietnamese translation, Vietnamese slugs |
 | `vi-001` | Tiếng Việt (world) | Complete; copy of vi-vn |
+| `yue-hk` | 粵語 (Hong Kong) | Complete; Cantonese translation, Traditional Chinese slugs |
+| `yue-001` | 粵語 (world) | Complete; copy of yue-hk |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -239,6 +241,8 @@ and slug matching accepts any characters except `/`.
 - ta-001: same text as ta-in.
 - vi-vn: Vietnamese in a neutral, respectful register (bạn), Latin script with diacritics.
 - vi-001: same text as vi-vn.
+- yue-hk: Cantonese in a neutral, respectful register, written Cantonese-friendly Traditional Chinese script.
+- yue-001: same text as yue-hk.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

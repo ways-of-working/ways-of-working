@@ -13805,6 +13805,474 @@
 			}
 		]
 	},
+	"yue-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "粵語",
+		"pages": [
+			{
+				"slug": "basecamp-如何組織工作與團隊",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "get-the-picture-有效會議基本規則",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "google-軟件工程",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "hackernews-項目管理做法",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "jane-haskell-工作協議",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "stedi-工程不成文法則",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "tesla-基本規則-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "一對一面談",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "一日多節議程",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "互相",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "人是整套組合-史蒂夫喬布斯與terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "傑利-佩倫基奧-處世守則",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "入職及迎新檢查清單-employment-hero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "共享空間",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "凝聚團隊",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "凱文-凱利-額外一百零一條忠告",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "創作者日程-經理日程-保羅-格雷厄姆",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "務實的開源貢獻者",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "反思",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "合作夥伴",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "回饋",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "團隊工作協議範例-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "團隊規範-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "基本規則-崔-布雷森",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "如何發送進度更新-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "安全",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "家人還是同事",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "專注",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "尊重",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "工程管理檢查清單-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "憑證",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "成功google團隊的五大關鍵",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "成年人的原則-約翰-佩里-巴洛",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "我們的價值觀-在zoe工作的意義",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "戴夫-帕卡德-十一條簡單守則",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "戴夫-帕卡德-對惠普經理的演說",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "手語",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "改善職場溝通的策略-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "新人導引",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "日期時間格式",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "日程安排",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "會議",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "溝通",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "狀態指示",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "納比爾-庫雷希的原則",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "聊天",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "良善",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "規模化敏捷框架-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "討論",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "詞彙表",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "軟件工作建議-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "電郵",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "非同步",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "項目",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "高效能人士的七個習慣",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "高速決策-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "麥卡錫-核心協議",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			}
+		]
+	},
+	"yue-hk": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "粵語 - 中國香港特別行政區",
+		"pages": [
+			{
+				"slug": "basecamp-如何組織工作與團隊",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "get-the-picture-有效會議基本規則",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "google-軟件工程",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "hackernews-項目管理做法",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "jane-haskell-工作協議",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "stedi-工程不成文法則",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "tesla-基本規則-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "一對一面談",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "一日多節議程",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "互相",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "人是整套組合-史蒂夫喬布斯與terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "傑利-佩倫基奧-處世守則",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "入職及迎新檢查清單-employment-hero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "共享空間",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "凝聚團隊",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "凱文-凱利-額外一百零一條忠告",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "創作者日程-經理日程-保羅-格雷厄姆",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "務實的開源貢獻者",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "反思",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "合作夥伴",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "回饋",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "團隊工作協議範例-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "團隊規範-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "基本規則-崔-布雷森",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "如何發送進度更新-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "安全",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "家人還是同事",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "專注",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "尊重",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "工程管理檢查清單-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "憑證",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "成功google團隊的五大關鍵",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "成年人的原則-約翰-佩里-巴洛",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "我們的價值觀-在zoe工作的意義",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "戴夫-帕卡德-十一條簡單守則",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "戴夫-帕卡德-對惠普經理的演說",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "手語",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "改善職場溝通的策略-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "新人導引",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "日期時間格式",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "日程安排",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "會議",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "溝通",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "狀態指示",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "納比爾-庫雷希的原則",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "聊天",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "良善",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "規模化敏捷框架-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "討論",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "詞彙表",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "軟件工作建議-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "電郵",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "非同步",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "項目",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "高效能人士的七個習慣",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "高速決策-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "麥卡錫-核心協議",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			}
+		]
+	},
 	"zh-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "中文",
