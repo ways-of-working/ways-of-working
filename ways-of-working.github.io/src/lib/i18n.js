@@ -583,6 +583,47 @@ const UR_STR = {
 	chooseLanguage: 'زبان منتخب کریں'
 };
 
+const PCM_STR = {
+	tagline: 'How people dey work, especially for teams: principles, values, ground rules, working agreements, and 100+ tips for teamwork',
+	translations: 'Translations: ',
+	navHome: 'Home',
+	navArticles: 'Articles',
+	navGlossary: 'Glossary',
+	navMain: 'Main menu',
+	browseArticles: 'See all {count} articles',
+	articlesHeading: 'All articles',
+	backToArticles: 'All articles',
+	editOnGitHub: 'Edit this page for GitHub',
+	skipToContent: 'Skip go content',
+	pickerLinks: 'Pages',
+	pickerSearch: 'Search',
+	pickerSearchInput: 'Search words',
+	pickerSearchSubmit: 'Search',
+	pickerTheme: 'Theme',
+	pickerLanguage: 'Language',
+	pickerTextSize: 'Text size',
+	pickerShare: 'Share',
+	shareCopyLink: 'Copy link',
+	shareCopied: 'Link don copy',
+	shareCopyFailed: 'Link no copy',
+	shareEmail: 'Email the link',
+	shareLinkedin: 'Share for LinkedIn',
+	shareReddit: 'Share for Reddit',
+	shareBluesky: 'Share for Bluesky',
+	shareMastodon: 'Share for Mastodon',
+	searchTitle: 'Search: {query}',
+	searchLoading: 'Dey search…',
+	searchUnavailable: 'Search no dey available now',
+	searchResults: '{count} results for {query}',
+	searchResult: '1 result for {query}',
+	searchNone: 'Try fewer words or different words, or see all articles.',
+	footerAbout: 'How people dey work, especially for teams',
+	footerNote: 'Suggestions and corrections dey welcome: open one issue or pull request.',
+	notFoundTitle: 'We no see the page',
+	notFoundText: 'This page no dey. Dem fit don move am, or the link no correct.',
+	chooseLanguage: 'Choose language'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -917,7 +958,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

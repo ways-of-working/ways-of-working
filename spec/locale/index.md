@@ -59,6 +59,8 @@ shared globally.
 | `pt-001` | português (mundo)      | Complete; copy of pt-br      |
 | `ur-pk` | اردو (پاکستان)         | Complete; Urdu translation, Urdu slugs, right-to-left |
 | `ur-001` | اردو (دنیا)           | Complete; copy of ur-pk      |
+| `pcm-ng` | Naijá (Nigeria)      | Complete; Nigerian Pidgin translation, Latin-script slugs |
+| `pcm-001` | Naijá (world)       | Complete; copy of pcm-ng     |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -219,6 +221,8 @@ and slug matching accepts any characters except `/`.
 - pt-001: same text as pt-br.
 - ur-pk: Urdu in a neutral written register using "آپ"; right-to-left.
 - ur-001: same text as ur-pk.
+- pcm-ng: Nigerian Pidgin (Naijá) in a neutral, respectful written register, Latin script.
+- pcm-001: same text as pcm-ng.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
