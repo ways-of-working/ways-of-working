@@ -870,6 +870,47 @@ const TL_STR = {
 	chooseLanguage: 'Pumili ng wika'
 };
 
+const WUU_STR = {
+	tagline: '人哪能做生活，特别是勒团队里向：原则、价值观、基本规则、工作协议，搭 100 多条团队合作小窍门',
+	translations: '翻译：',
+	navHome: '首页',
+	navArticles: '文章',
+	navGlossary: '词汇表',
+	navMain: '主导航',
+	browseArticles: '浏览全部 {count} 篇文章',
+	articlesHeading: '全部文章',
+	backToArticles: '全部文章',
+	editOnGitHub: '勒 GitHub 上编辑该一页',
+	skipToContent: '跳到内容',
+	pickerLinks: '页面',
+	pickerSearch: '搜索',
+	pickerSearchInput: '搜索词语',
+	pickerSearchSubmit: '搜索',
+	pickerTheme: '主题',
+	pickerLanguage: '语言',
+	pickerTextSize: '字体大小',
+	pickerShare: '分享',
+	shareCopyLink: '复制链接',
+	shareCopied: '链接已经复制',
+	shareCopyFailed: '链接复制勿成功',
+	shareEmail: '用电邮发送链接',
+	shareLinkedin: '勒 LinkedIn 分享',
+	shareReddit: '勒 Reddit 分享',
+	shareBluesky: '勒 Bluesky 分享',
+	shareMastodon: '勒 Mastodon 分享',
+	searchTitle: '搜索：{query}',
+	searchLoading: '搜索勒浪…',
+	searchUnavailable: '搜索暂时用勿了',
+	searchResults: '{query} 有 {count} 个结果',
+	searchResult: '{query} 有 1 个结果',
+	searchNone: '试试少一眼词语或者换一个词语，或者浏览全部文章。',
+	footerAbout: '人哪能做生活，特别是勒团队里向',
+	footerNote: '欢迎提意见搭修改：请开一个 issue 或者 pull request。',
+	notFoundTitle: '寻勿着该一页',
+	notFoundText: '该一页勿存在。可能已经搬脱，或者链接有误。',
+	chooseLanguage: '选择语言'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -1204,7 +1245,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR, 'wuu-cn': WUU_STR, 'wuu-001': WUU_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

@@ -73,6 +73,8 @@ shared globally.
 | `yue-001` | 粵語 (world) | Complete; copy of yue-hk |
 | `tl-ph` | Filipino (Philippines) | Complete; Tagalog translation, Latin-script slugs |
 | `tl-001` | Filipino (world) | Complete; copy of tl-ph |
+| `wuu-cn` | Wu Chinese (China) | Complete; Wu translation in Simplified characters, native-script slugs |
+| `wuu-001` | Wu Chinese (world) | Complete; copy of wuu-cn |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -247,6 +249,8 @@ and slug matching accepts any characters except `/`.
 - yue-001: same text as yue-hk.
 - tl-ph: Filipino (Tagalog) in a neutral, respectful register, Latin script.
 - tl-001: same text as tl-ph.
+- wuu-cn: Wu Chinese (written Shanghainese style) in a neutral, respectful register, Simplified characters.
+- wuu-001: same text as wuu-cn.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
