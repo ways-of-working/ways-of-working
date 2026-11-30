@@ -65,6 +65,8 @@ shared globally.
 | `mr-001` | मराठी (world)      | Complete; copy of mr-in      |
 | `te-in` | తెలుగు (India) | Complete; Telugu translation, Telugu-script slugs |
 | `te-001` | తెలుగు (world) | Complete; copy of te-in |
+| `ta-in` | தமிழ் (India) | Complete; Tamil translation, Tamil-script slugs |
+| `ta-001` | தமிழ் (world) | Complete; copy of ta-in |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -231,6 +233,8 @@ and slug matching accepts any characters except `/`.
 - mr-001: same text as mr-in.
 - te-in: Telugu in a neutral, respectful register (మీరు), Telugu script.
 - te-001: same text as te-in.
+- ta-in: Tamil in a neutral, respectful register (நீங்கள்), Tamil script.
+- ta-001: same text as ta-in.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

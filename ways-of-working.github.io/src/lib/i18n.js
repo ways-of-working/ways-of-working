@@ -706,6 +706,47 @@ const TE_STR = {
 	chooseLanguage: 'భాషను ఎంచుకోండి'
 };
 
+const TA_STR = {
+	tagline: 'மக்கள் எவ்வாறு பணியாற்றுகிறார்கள், குறிப்பாக குழுக்களில்: கொள்கைகள், மதிப்புகள், அடிப்படை விதிகள், பணி ஒப்பந்தங்கள், குழுப்பணிக்கான 100+ குறிப்புகள்',
+	translations: 'மொழிபெயர்ப்புகள்: ',
+	navHome: 'முகப்பு',
+	navArticles: 'கட்டுரைகள்',
+	navGlossary: 'சொற்களஞ்சியம்',
+	navMain: 'முதன்மை மெனு',
+	browseArticles: 'மொத்தம் {count} கட்டுரைகளைப் பாருங்கள்',
+	articlesHeading: 'அனைத்துக் கட்டுரைகள்',
+	backToArticles: 'அனைத்துக் கட்டுரைகள்',
+	editOnGitHub: 'இந்தப் பக்கத்தை GitHub-இல் திருத்துங்கள்',
+	skipToContent: 'உள்ளடக்கத்திற்குச் செல்லுங்கள்',
+	pickerLinks: 'பக்கங்கள்',
+	pickerSearch: 'தேடல்',
+	pickerSearchInput: 'தேடல் சொற்கள்',
+	pickerSearchSubmit: 'தேடுங்கள்',
+	pickerTheme: 'தீம்',
+	pickerLanguage: 'மொழி',
+	pickerTextSize: 'எழுத்தின் அளவு',
+	pickerShare: 'பகிருங்கள்',
+	shareCopyLink: 'இணைப்பை நகலெடுங்கள்',
+	shareCopied: 'இணைப்பு நகலெடுக்கப்பட்டது',
+	shareCopyFailed: 'இணைப்பை நகலெடுக்க முடியவில்லை',
+	shareEmail: 'இணைப்பை மின்னஞ்சல் செய்யுங்கள்',
+	shareLinkedin: 'LinkedIn-இல் பகிருங்கள்',
+	shareReddit: 'Reddit-இல் பகிருங்கள்',
+	shareBluesky: 'Bluesky-இல் பகிருங்கள்',
+	shareMastodon: 'Mastodon-இல் பகிருங்கள்',
+	searchTitle: 'தேடல்: {query}',
+	searchLoading: 'தேடுகிறது…',
+	searchUnavailable: 'தேடல் தற்போது கிடைக்கவில்லை',
+	searchResults: '{query} க்கு {count} முடிவுகள்',
+	searchResult: '{query} க்கு 1 முடிவு',
+	searchNone: 'குறைவான சொற்களுடன் அல்லது வேறு சொற்களுடன் முயலுங்கள், அல்லது அனைத்துக் கட்டுரைகளையும் பாருங்கள்.',
+	footerAbout: 'மக்கள் எவ்வாறு பணியாற்றுகிறார்கள், குறிப்பாக குழுக்களில்',
+	footerNote: 'பரிந்துரைகளும் திருத்தங்களும் வரவேற்கப்படுகின்றன: ஒரு issue அல்லது pull request திறக்கவும்.',
+	notFoundTitle: 'பக்கம் கிடைக்கவில்லை',
+	notFoundText: 'இந்தப் பக்கம் இல்லை. அது நகர்த்தப்பட்டிருக்கலாம், அல்லது இணைப்பு தவறாக இருக்கலாம்.',
+	chooseLanguage: 'மொழியைத் தேர்ந்தெடுங்கள்'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -1040,7 +1081,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {
