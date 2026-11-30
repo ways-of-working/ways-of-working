@@ -116,6 +116,9 @@ test('locales', () => {
 	assert.equal(routeForLanguages(['tr-TR']), 'tr-tr');
 	assert.equal(routeForLanguages(['tr']), 'tr-001');
 	assert.equal(pathForLocale('/en-us/meetings/', 'tr-tr'), '/tr-tr/toplantılar/');
+	assert.equal(routeForLanguages(['it-IT']), 'it-it');
+	assert.equal(routeForLanguages(['it']), 'it-001');
+	assert.equal(pathForLocale('/en-us/meetings/', 'it-it'), '/it-it/riunioni/');
 	assert.equal(routeForLanguages(['ko-KR']), 'ko-kr');
 	assert.equal(routeForLanguages(['ko']), 'ko-001');
 	assert.equal(localeLabel('ko-001'), '한국어');

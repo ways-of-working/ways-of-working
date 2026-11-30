@@ -45,6 +45,8 @@ shared globally.
 | `bn-in` | বাংলা (ভারত)              | Complete; same text as bn-001 |
 | `tr-tr` | Türkçe (Türkiye)          | Complete; Turkish translation, Turkish slugs |
 | `tr-001` | Türkçe (Dünya)           | Complete; copy of tr-tr      |
+| `it-it` | Italiano (Italia)         | Complete; Italian translation, Italian slugs |
+| `it-001` | Italiano (Mondo)         | Complete; copy of it-it      |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -175,6 +177,11 @@ and slug matching accepts any characters except `/`.
   `sözlük`, `esther-derby-takım-normları`), NFC-normalized; names, titles of cited
   works, and company, product, and project names stay as written.
 - tr-001: same text as tr-tr.
+- it-it: Italian, addressing the reader formally with Lei (polite imperatives such
+  as "provi", "chieda") or impersonal forms; Italian slugs (e.g. `riunioni`,
+  `glossario`), NFC-normalized; names, titles of cited works, and company,
+  product, and project names stay as written.
+- it-001: same text as it-it.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
