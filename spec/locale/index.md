@@ -67,6 +67,8 @@ shared globally.
 | `te-001` | తెలుగు (world) | Complete; copy of te-in |
 | `ta-in` | தமிழ் (India) | Complete; Tamil translation, Tamil-script slugs |
 | `ta-001` | தமிழ் (world) | Complete; copy of ta-in |
+| `vi-vn` | Tiếng Việt (Vietnam) | Complete; Vietnamese translation, Vietnamese slugs |
+| `vi-001` | Tiếng Việt (world) | Complete; copy of vi-vn |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -235,6 +237,8 @@ and slug matching accepts any characters except `/`.
 - te-001: same text as te-in.
 - ta-in: Tamil in a neutral, respectful register (நீங்கள்), Tamil script.
 - ta-001: same text as ta-in.
+- vi-vn: Vietnamese in a neutral, respectful register (bạn), Latin script with diacritics.
+- vi-001: same text as vi-vn.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

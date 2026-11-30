@@ -747,6 +747,47 @@ const TA_STR = {
 	chooseLanguage: 'மொழியைத் தேர்ந்தெடுங்கள்'
 };
 
+const VI_STR = {
+	tagline: 'Cách mọi người làm việc, đặc biệt là trong các nhóm: nguyên tắc, giá trị, quy tắc chung, thỏa thuận làm việc và hơn 100 mẹo làm việc nhóm',
+	translations: 'Bản dịch: ',
+	navHome: 'Trang chủ',
+	navArticles: 'Bài viết',
+	navGlossary: 'Bảng thuật ngữ',
+	navMain: 'Menu chính',
+	browseArticles: 'Xem tất cả {count} bài viết',
+	articlesHeading: 'Tất cả bài viết',
+	backToArticles: 'Tất cả bài viết',
+	editOnGitHub: 'Chỉnh sửa trang này trên GitHub',
+	skipToContent: 'Chuyển đến nội dung',
+	pickerLinks: 'Các trang',
+	pickerSearch: 'Tìm kiếm',
+	pickerSearchInput: 'Từ khóa tìm kiếm',
+	pickerSearchSubmit: 'Tìm',
+	pickerTheme: 'Giao diện',
+	pickerLanguage: 'Ngôn ngữ',
+	pickerTextSize: 'Cỡ chữ',
+	pickerShare: 'Chia sẻ',
+	shareCopyLink: 'Sao chép liên kết',
+	shareCopied: 'Đã sao chép liên kết',
+	shareCopyFailed: 'Không thể sao chép liên kết',
+	shareEmail: 'Gửi liên kết qua email',
+	shareLinkedin: 'Chia sẻ trên LinkedIn',
+	shareReddit: 'Chia sẻ trên Reddit',
+	shareBluesky: 'Chia sẻ trên Bluesky',
+	shareMastodon: 'Chia sẻ trên Mastodon',
+	searchTitle: 'Tìm kiếm: {query}',
+	searchLoading: 'Đang tìm…',
+	searchUnavailable: 'Hiện chưa thể tìm kiếm',
+	searchResults: '{count} kết quả cho {query}',
+	searchResult: '1 kết quả cho {query}',
+	searchNone: 'Hãy thử ít từ hơn hoặc từ khác, hoặc xem tất cả bài viết.',
+	footerAbout: 'Cách mọi người làm việc, đặc biệt là trong các nhóm',
+	footerNote: 'Chúng tôi hoan nghênh góp ý và chỉnh sửa: hãy mở một issue hoặc pull request.',
+	notFoundTitle: 'Không tìm thấy trang',
+	notFoundText: 'Trang này không tồn tại. Có thể nó đã được chuyển đi, hoặc liên kết bị sai.',
+	chooseLanguage: 'Chọn ngôn ngữ'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -1081,7 +1122,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {
