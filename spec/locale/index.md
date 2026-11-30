@@ -55,6 +55,8 @@ shared globally.
 | `fi-001` | suomi (maailma)         | Complete; copy of fi-fi      |
 | `is-is` | íslenska (Ísland)       | Complete; Icelandic translation, Icelandic slugs |
 | `is-001` | íslenska (heimurinn)   | Complete; copy of is-is      |
+| `pt-br` | português (Brasil)      | Complete; Portuguese translation, Portuguese slugs |
+| `pt-001` | português (mundo)      | Complete; copy of pt-br      |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -211,6 +213,8 @@ and slug matching accepts any characters except `/`.
   "ways of working" is "vinnubrögð"; company, product, and person names stay in
   Latin script.
 - is-001: same text as is-is.
+- pt-br: Brazilian Portuguese, in a neutral written register using "você"
+- pt-001: same text as pt-br.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
