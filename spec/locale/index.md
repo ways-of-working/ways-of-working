@@ -49,6 +49,8 @@ shared globally.
 | `it-001` | Italiano (Mondo)         | Complete; copy of it-it      |
 | `th-th` | ไทย (ประเทศไทย)          | Complete; Thai translation, Thai slugs |
 | `th-001` | ไทย (โลก)                | Complete; copy of th-th      |
+| `et-ee` | eesti (Eesti)            | Complete; Estonian translation, Estonian slugs |
+| `et-001` | eesti (maailm)          | Complete; copy of et-ee      |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -190,6 +192,11 @@ and slug matching accepts any characters except `/`.
   are transliterated with the original in brackets on first use, and company,
   product, and project names stay in Latin script.
 - th-001: same text as th-th.
+- et-ee: Estonian, in a neutral written register with informal-professional
+  "sina" forms where a pronoun is needed; Estonian slugs (e.g. `koosolekud`,
+  `töövõtete-sõnastik`), NFC-normalized; "ways of working" is "töövõtted";
+  company, product, and person names stay in Latin script.
+- et-001: same text as et-ee.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
