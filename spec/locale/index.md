@@ -57,6 +57,8 @@ shared globally.
 | `is-001` | íslenska (heimurinn)   | Complete; copy of is-is      |
 | `pt-br` | português (Brasil)      | Complete; Portuguese translation, Portuguese slugs |
 | `pt-001` | português (mundo)      | Complete; copy of pt-br      |
+| `ur-pk` | اردو (پاکستان)         | Complete; Urdu translation, Urdu slugs, right-to-left |
+| `ur-001` | اردو (دنیا)           | Complete; copy of ur-pk      |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -215,6 +217,8 @@ and slug matching accepts any characters except `/`.
 - is-001: same text as is-is.
 - pt-br: Brazilian Portuguese, in a neutral written register using "você"
 - pt-001: same text as pt-br.
+- ur-pk: Urdu in a neutral written register using "آپ"; right-to-left.
+- ur-001: same text as ur-pk.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
