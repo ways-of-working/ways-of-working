@@ -460,6 +460,47 @@ const FI_STR = {
 	chooseLanguage: 'Valitse kieli'
 };
 
+const IS_STR = {
+	tagline: 'Hvernig fólk vinnur, sérstaklega í teymum: meginreglur, gildi, grunnreglur, vinnusamkomulag og yfir 100 ráð um teymisvinnu',
+	translations: 'Þýðingar: ',
+	navHome: 'Forsíða',
+	navArticles: 'Greinar',
+	navGlossary: 'Orðalisti',
+	navMain: 'Aðalvalmynd',
+	browseArticles: 'Skoða allar {count} greinarnar',
+	articlesHeading: 'Allar greinar',
+	backToArticles: 'Allar greinar',
+	editOnGitHub: 'Breyta þessari síðu á GitHub',
+	skipToContent: 'Fara beint í efnið',
+	pickerLinks: 'Síður',
+	pickerSearch: 'Leit',
+	pickerSearchInput: 'Leitarorð',
+	pickerSearchSubmit: 'Leita',
+	pickerTheme: 'Þema',
+	pickerLanguage: 'Tungumál',
+	pickerTextSize: 'Textastærð',
+	pickerShare: 'Deila',
+	shareCopyLink: 'Afrita tengil',
+	shareCopied: 'Tengill afritaður',
+	shareCopyFailed: 'Ekki tókst að afrita tengilinn',
+	shareEmail: 'Senda tengil í tölvupósti',
+	shareLinkedin: 'Deila á LinkedIn',
+	shareReddit: 'Deila á Reddit',
+	shareBluesky: 'Deila á Bluesky',
+	shareMastodon: 'Deila á Mastodon',
+	searchTitle: 'Leit: {query}',
+	searchLoading: 'Leita…',
+	searchUnavailable: 'Leit er ekki tiltæk eins og er',
+	searchResults: '{count} niðurstöður fyrir {query}',
+	searchResult: '1 niðurstaða fyrir {query}',
+	searchNone: 'Prófaðu færri eða önnur orð, eða skoðaðu allar greinar.',
+	footerAbout: 'Hvernig fólk vinnur, sérstaklega í teymum',
+	footerNote: 'Tillögur og leiðréttingar eru vel þegnar: opnaðu issue eða pull request.',
+	notFoundTitle: 'Síðan fannst ekki',
+	notFoundText: 'Þessi síða er ekki til. Hún gæti hafa verið færð eða tengillinn er rangt skrifaður.',
+	chooseLanguage: 'Veldu tungumál'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -794,7 +835,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

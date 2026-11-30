@@ -53,6 +53,8 @@ shared globally.
 | `et-001` | eesti (maailm)          | Complete; copy of et-ee      |
 | `fi-fi` | suomi (Suomi)            | Complete; Finnish translation, Finnish slugs |
 | `fi-001` | suomi (maailma)         | Complete; copy of fi-fi      |
+| `is-is` | íslenska (Ísland)       | Complete; Icelandic translation, Icelandic slugs |
+| `is-001` | íslenska (heimurinn)   | Complete; copy of is-is      |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -204,6 +206,11 @@ and slug matching accepts any characters except `/`.
   "ways of working" is "työtavat"; company, product, and person names stay in
   Latin script.
 - fi-001: same text as fi-fi.
+- is-is: Icelandic, in a neutral written register with informal "þú" forms
+  where a pronoun is needed; Icelandic slugs (e.g. `fundir`), NFC-normalized;
+  "ways of working" is "vinnubrögð"; company, product, and person names stay in
+  Latin script.
+- is-001: same text as is-is.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
