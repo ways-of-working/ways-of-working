@@ -75,6 +75,8 @@ shared globally.
 | `tl-001` | Filipino (world) | Complete; copy of tl-ph |
 | `wuu-cn` | Wu Chinese (China) | Complete; Wu translation in Simplified characters, native-script slugs |
 | `wuu-001` | Wu Chinese (world) | Complete; copy of wuu-cn |
+| `fa-ir` | Persian (Iran) | Complete; Persian translation, native-script slugs |
+| `fa-001` | Persian (world) | Complete; copy of fa-ir |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -251,6 +253,8 @@ and slug matching accepts any characters except `/`.
 - tl-001: same text as tl-ph.
 - wuu-cn: Wu Chinese (written Shanghainese style) in a neutral, respectful register, Simplified characters.
 - wuu-001: same text as wuu-cn.
+- fa-ir: Persian in a neutral, respectful register, Persian script, right-to-left.
+- fa-001: same text as fa-ir.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
