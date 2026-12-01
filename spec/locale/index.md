@@ -95,6 +95,7 @@ shared globally.
 | `el-gr` | Greek (Greece) | Complete |
 | `bg-bg` | Bulgarian (Bulgaria) | Complete |
 | `da-dk` | Danish (Denmark) | Complete |
+| `sk-sk` | Slovak (Slovakia) | Complete |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -291,6 +292,7 @@ and slug matching accepts any characters except `/`.
 - el-gr: Greek script slugs (NFC, with tonos).
 - bg-bg: Cyrillic script slugs (NFC).
 - da-dk: ASCII slugs with diacritics stripped (æ→ae, ø→o, å→a).
+- sk-sk: ASCII slugs with diacritics stripped (š→s, č→c, ž→z, ľ→l, ô→o, vowels with acute→base).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
