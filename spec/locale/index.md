@@ -77,6 +77,8 @@ shared globally.
 | `wuu-001` | Wu Chinese (world) | Complete; copy of wuu-cn |
 | `fa-ir` | Persian (Iran) | Complete; Persian translation, native-script slugs |
 | `fa-001` | Persian (world) | Complete; copy of fa-ir |
+| `ha-ng` | Hausa (Nigeria) | Complete; Hausa translation, ASCII slugs |
+| `ha-001` | Hausa (world) | Complete; copy of ha-ng |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -255,6 +257,8 @@ and slug matching accepts any characters except `/`.
 - wuu-001: same text as wuu-cn.
 - fa-ir: Persian in a neutral, respectful register, Persian script, right-to-left.
 - fa-001: same text as fa-ir.
+- ha-ng: Hausa in a neutral, respectful register, Latin script (boko).
+- ha-001: same text as ha-ng.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
