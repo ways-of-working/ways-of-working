@@ -86,6 +86,7 @@ shared globally.
 | `pl-pl` | Polish (Poland) | Complete; Polish translation, ASCII slugs |
 | `pl-001` | Polish (world) | Complete; copy of pl-pl |
 | `ro-ro` | Romanian (Romania) | Complete; Romanian translation, ASCII slugs |
+| `nl-nl` | Dutch (Netherlands) | Complete; Dutch translation, ASCII slugs |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -273,6 +274,7 @@ and slug matching accepts any characters except `/`.
 - pl-pl: Polish in a neutral, respectful register, ASCII slugs.
 - pl-001: same text as pl-pl.
 - ro-ro: Romanian in a neutral, respectful register, ASCII slugs.
+- nl-nl: Dutch in a neutral, respectful register, ASCII slugs.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

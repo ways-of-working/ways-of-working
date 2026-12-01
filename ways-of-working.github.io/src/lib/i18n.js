@@ -1157,6 +1157,47 @@ const RO_STR = {
 	chooseLanguage: 'Alege limba'
 };
 
+const NL_STR = {
+	tagline: 'Hoe mensen werken, vooral in teams: principes, waarden, spelregels, werkafspraken en meer dan 100 tips voor teamwerk',
+	translations: 'Vertalingen:',
+	navHome: 'Home',
+	navArticles: 'Artikelen',
+	navGlossary: 'Woordenlijst',
+	navMain: 'Hoofdnavigatie',
+	browseArticles: 'Bekijk alle {count} artikelen',
+	articlesHeading: 'Alle artikelen',
+	backToArticles: 'Alle artikelen',
+	editOnGitHub: 'Bewerk deze pagina op GitHub',
+	skipToContent: 'Ga naar de inhoud',
+	pickerLinks: 'Pagina\'s',
+	pickerSearch: 'Zoeken',
+	pickerSearchInput: 'Zoek op woorden',
+	pickerSearchSubmit: 'Zoeken',
+	pickerTheme: 'Thema',
+	pickerLanguage: 'Taal',
+	pickerTextSize: 'Tekstgrootte',
+	pickerShare: 'Delen',
+	shareCopyLink: 'Link kopiëren',
+	shareCopied: 'Link gekopieerd',
+	shareCopyFailed: 'Link kopiëren is mislukt',
+	shareEmail: 'Link per e-mail versturen',
+	shareLinkedin: 'Delen op LinkedIn',
+	shareReddit: 'Delen op Reddit',
+	shareBluesky: 'Delen op Bluesky',
+	shareMastodon: 'Delen op Mastodon',
+	searchTitle: 'Zoeken: {query}',
+	searchLoading: 'Zoeken…',
+	searchUnavailable: 'Zoeken is momenteel niet beschikbaar',
+	searchResults: '{count} resultaten voor {query}',
+	searchResult: '1 resultaat voor {query}',
+	searchNone: 'Probeer minder of andere woorden, of bekijk alle artikelen.',
+	footerAbout: 'Hoe mensen werken, vooral in teams',
+	footerNote: 'Suggesties en correcties zijn welkom: open een issue of pull request.',
+	notFoundTitle: 'Pagina niet gevonden',
+	notFoundText: 'Deze pagina bestaat niet. Misschien is ze verplaatst, of klopt de link niet.',
+	chooseLanguage: 'Kies een taal'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -1491,7 +1532,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR, 'wuu-cn': WUU_STR, 'wuu-001': WUU_STR, 'fa-ir': FA_STR, 'fa-001': FA_STR, 'ha-ng': HA_STR, 'ha-001': HA_STR, 'gu-in': GU_STR, 'gu-001': GU_STR, 'kn-in': KN_STR, 'kn-001': KN_STR, 'pl-pl': PL_STR, 'pl-001': PL_STR, 'ro-ro': RO_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR, 'wuu-cn': WUU_STR, 'wuu-001': WUU_STR, 'fa-ir': FA_STR, 'fa-001': FA_STR, 'ha-ng': HA_STR, 'ha-001': HA_STR, 'gu-in': GU_STR, 'gu-001': GU_STR, 'kn-in': KN_STR, 'kn-001': KN_STR, 'pl-pl': PL_STR, 'pl-001': PL_STR, 'ro-ro': RO_STR, 'nl-nl': NL_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {
