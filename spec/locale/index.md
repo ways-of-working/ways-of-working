@@ -102,6 +102,7 @@ shared globally.
 | `sl-si` | Slovenščina | Complete |
 | `lv-lv` | Latviešu | Complete |
 | `el-cy` | Greek (Cyprus) | Complete |
+| `lb-lu` | Luxembourgish | Complete |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -305,6 +306,7 @@ and slug matching accepts any characters except `/`.
 - sl-si: ASCII slugs with diacritics stripped (č→c, š→s, ž→z).
 - lv-lv: ASCII slugs with diacritics stripped (ā→a, č→c, ē→e, ģ→g, ī→i, ķ→k, ļ→l, ņ→n, š→s, ū→u, ž→z).
 - el-cy: Greek script slugs (NFC, with tonos), shared with el-gr.
+- lb-lu: Latin script slugs, lowercase ASCII with diacritics stripped (ä→a, ë→e, é→e).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
