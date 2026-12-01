@@ -99,6 +99,7 @@ shared globally.
 | `fr-be` | Français (Belgique) | Complete; copy of fr-fr |
 | `hr-hr` | Hrvatski | Complete |
 | `lt-lt` | Lietuvių | Complete |
+| `sl-si` | Slovenščina | Complete |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -299,6 +300,7 @@ and slug matching accepts any characters except `/`.
 - fr-be: same text and accented slugs as fr-fr.
 - hr-hr: ASCII slugs with diacritics stripped (č→c, ć→c, š→s, ž→z, đ→d).
 - lt-lt: ASCII slugs with diacritics stripped (ą→a, č→c, ę→e, ė→e, į→i, š→s, ų→u, ū→u, ž→z).
+- sl-si: ASCII slugs with diacritics stripped (č→c, š→s, ž→z).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
