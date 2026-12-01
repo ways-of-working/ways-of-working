@@ -46,7 +46,7 @@ test('locales', () => {
 	assert.equal(toTag('en-gb-oxendict'), 'en-GB-oxendict');
 	assert.equal(localeLabel('en-us'), 'English - United States');
 	assert.equal(localeLabel('en-001'), 'English');
-	assert.equal(routeForLanguages(['sv-SE', 'en-GB']), 'en-gb');
+	assert.equal(routeForLanguages(['zu-ZA', 'en-GB']), 'en-gb');
 	assert.equal(routeForLanguages(['en-US']), 'en-us');
 	assert.equal(routeForLanguages(['en-AU']), 'en-001');
 	assert.equal(routeForLanguages(['cy']), 'cy-001');
@@ -55,7 +55,7 @@ test('locales', () => {
 	assert.equal(routeForLanguages(['cy-AR']), 'cy-ar');
 	assert.equal(localeLabel('cy-ar'), 'Cymraeg - Yr Ariannin');
 	assert.equal(pathForLocale('/en-us/meetings/', 'cy-001'), '/cy-001/cyfarfodydd/');
-	assert.equal(routeForLanguages(['sv-SE']), 'en-us');
+	assert.equal(routeForLanguages(['zu-ZA']), 'en-us');
 	assert.equal(routeForLanguages(['zh-CN']), 'zh-cn');
 	assert.equal(routeForLanguages(['zh-TW']), 'zh-tw');
 	assert.equal(routeForLanguages(['zh-HK']), 'zh-001');
@@ -182,6 +182,8 @@ test('locales', () => {
 	assert.equal(pathForLocale('/en-us/meetings/', 'nl-nl'), '/nl-nl/vergaderingen/');
 	assert.equal(routeForLanguages(['cs-CZ']), 'cs-cz');
 	assert.equal(pathForLocale('/en-us/meetings/', 'cs-cz'), '/cs-cz/schuzky/');
+	assert.equal(routeForLanguages(['sv-SE']), 'sv-se');
+	assert.equal(pathForLocale('/en-us/meetings/', 'sv-se'), '/sv-se/moten/');
 	assert.equal(routeForLanguages(['ko-KR']), 'ko-kr');
 	assert.equal(routeForLanguages(['ko']), 'ko-001');
 	assert.equal(localeLabel('ko-001'), '한국어');
