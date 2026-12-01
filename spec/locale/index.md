@@ -97,6 +97,7 @@ shared globally.
 | `da-dk` | Danish (Denmark) | Complete |
 | `sk-sk` | Slovak (Slovakia) | Complete |
 | `fr-be` | Français (Belgique) | Complete; copy of fr-fr |
+| `hr-hr` | Hrvatski | Complete |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -295,6 +296,7 @@ and slug matching accepts any characters except `/`.
 - da-dk: ASCII slugs with diacritics stripped (æ→ae, ø→o, å→a).
 - sk-sk: ASCII slugs with diacritics stripped (š→s, č→c, ž→z, ľ→l, ô→o, vowels with acute→base).
 - fr-be: same text and accented slugs as fr-fr.
+- hr-hr: ASCII slugs with diacritics stripped (č→c, ć→c, š→s, ž→z, đ→d).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
