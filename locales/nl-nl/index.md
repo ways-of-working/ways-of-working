@@ -18,6 +18,8 @@ Jij en je teamgenoten kunnen deze pagina gebruiken om jullie werkwijzen te verbe
 
 WOW kunnen gebaseerd zijn op principes, waarden, motivaties, overtuigingen, spelregels, ambities, normen, werkafspraken, cultuur en meer.
 
+Vertalingen: [Bahasa Indonesia](../id-001/), [Čeština - Česko](../cs-cz/), [Cymraeg](../cy-001/), [Dansk - Danmark](../da-dk/), [Deutsch](../de-001/), [Eesti](../et-001/), [English](../en-001/), [Español](../es-001/), [Filipino](../tl-001/), [Français](../fr-001/), [Gaeilge - Éire](../ga-ie/), [Hausa](../ha-001/), [Hrvatski - Hrvatska](../hr-hr/), [Íslenska](../is-001/), [Italiano](../it-001/), [Latviešu - Latvija](../lv-lv/), [Lëtzebuergesch - Lëtzebuerg](../lb-lu/), [Lietuvių - Lietuva](../lt-lt/), [Magyar - Magyarország](../hu-hu/), [Malti - Malta](../mt-mt/), [Naijíriá Píjin](../pcm-001/), **Nederlands - Nederland**, [Polski](../pl-001/), [Português](../pt-001/), [Română - România](../ro-ro/), [Slovenčina - Slovensko](../sk-sk/), [Slovenščina - Slovenija](../sl-si/), [Suomi](../fi-001/), [Svenska - Sverige](../sv-se/), [Tiếng Việt](../vi-001/), [Türkçe](../tr-001/), [Wu Chinese](../wuu-001/), [Ελληνικά - Κύπρος](../el-cy/), [Български - България](../bg-bg/), [Русский](../ru-001/), [اردو](../ur-001/), [العربية](../ar-001/), [فارسی](../fa-001/), [मराठी](../mr-001/), [हिन्दी](../hi-001/), [বাংলা](../bn-001/), [ગુજરાતી](../gu-001/), [தமிழ்](../ta-001/), [తెలుగు](../te-001/), [ಕನ್ನಡ](../kn-001/), [ไทย](../th-001/), [한국어](../ko-001/), [中文](../zh-001/), [日本語](../ja-001/), [粵語](../yue-001/)
+
 [Woordenlijst](woordenlijst/)
 
 ## Zo ziet succes eruit
