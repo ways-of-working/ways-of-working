@@ -12869,6 +12869,240 @@
 			}
 		]
 	},
+	"lv-lv": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Latviešu - Latvija",
+		"pages": [
+			{
+				"slug": "101-papildu-padomi-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-vienkarsie-noteikumi-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "asinhrons",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "atra-lemumu-pienemsana-no-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "atsauksmes",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "cela-noteikumi-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "ciena",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "cilveki-ir-pilns-komplekts-steve-jobs-un-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "darba-vienosanas-no-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "datuma-un-laika-formati",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packard-runa-hewlett-packard-vaditajiem",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "diskusijas",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "drosiba",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "e-pasts",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "fokuss",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "gimene-vai-darba-biedri",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "grafiki",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "ievadisanas-un-adaptacijas-kontrolsaraksts-no-employmenthero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "inzenierijas-vadibas-kontrolsaraksts-no-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "ka-mes-strukturejam-darbu-un-komandas-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "ka-sutit-progresa-atjauninajumus-no-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "kodola-protokoli-pec-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "komandas-darba-vienosanas-piemers-no-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "komandas-normas-no-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "komunikacija",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "kopigas-telpas",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "labestiba",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "loti-efektivu-cilveku-7-ieradumi",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "musu-vertibas-ko-nozime-stradat-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "negrafetie-inzenierijas-likumi-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "orientacija",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "pamatnoteikumi-efektivam-sapulcem-no-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "pamatnoteikumi-tesla-no-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "pamatnoteikumi-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "pieauguso-principi-no-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "piecas-atslegas-veiksmigai-google-komandai",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "piekluves-dati",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "pragmatisks-atversta-koda-lidzdalibnieks",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "principi-no-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "programmatparas-inzenierija-uznemuma-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "programmaturas-darba-padomi-no-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "projekti",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "projektu-vadibas-prakses-no-hacker-news",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "refleksija",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "sadarbibas-partneri",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "saliedesana",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "sapulces",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "savstarpejs",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "sesiju-dienas-darba-kartiba",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "statusa-raditaji",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "strategijas-darba-vietas-komunikacijas-uzlabosanai-no-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "terzesana",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "vardnica",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "veidotaja-grafiks-vaditaja-grafiks-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "viens-ar-vienu",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "zimju-valoda",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			}
+		]
+	},
 	"mr-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "मराठी",
