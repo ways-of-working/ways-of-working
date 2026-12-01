@@ -87,7 +87,7 @@ test('locales', () => {
 	assert.equal(localeLabel('es-001'), 'Español');
 	assert.equal(pathForLocale('/en-us/meetings/', 'es-es'), '/es-es/reuniones/');
 	assert.equal(routeForLanguages(['de-DE']), 'de-de');
-	assert.equal(routeForLanguages(['de-AT']), 'de-001');
+	assert.equal(routeForLanguages(['de-CH']), 'de-001');
 	assert.equal(localeLabel('de-001'), 'Deutsch');
 	assert.equal(localeLabel('id-001'), 'Bahasa Indonesia');
 	assert.equal(routeForLanguages(['id-ID']), 'id-id');
@@ -188,6 +188,8 @@ test('locales', () => {
 	assert.equal(pathForLocale('/en-us/meetings/', 'pt-pt'), '/pt-pt/reunioes/');
 	assert.equal(routeForLanguages(['hu-HU']), 'hu-hu');
 	assert.equal(pathForLocale('/en-us/meetings/', 'hu-hu'), '/hu-hu/ertekezletek/');
+	assert.equal(routeForLanguages(['de-AT']), 'de-at');
+	assert.equal(pathForLocale('/en-us/meetings/', 'de-at'), '/de-at/meetings/');
 	assert.equal(routeForLanguages(['ko-KR']), 'ko-kr');
 	assert.equal(routeForLanguages(['ko']), 'ko-001');
 	assert.equal(localeLabel('ko-001'), '한국어');
