@@ -83,6 +83,8 @@ shared globally.
 | `gu-001` | Gujarati (world) | Complete; copy of gu-in |
 | `kn-in` | Kannada (India) | Complete; Kannada translation, Kannada-script slugs |
 | `kn-001` | Kannada (world) | Complete; copy of kn-in |
+| `pl-pl` | Polish (Poland) | Complete; Polish translation, ASCII slugs |
+| `pl-001` | Polish (world) | Complete; copy of pl-pl |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -267,6 +269,8 @@ and slug matching accepts any characters except `/`.
 - gu-001: same text as gu-in.
 - kn-in: Kannada in a neutral, respectful register, Kannada script.
 - kn-001: same text as kn-in.
+- pl-pl: Polish in a neutral, respectful register, ASCII slugs.
+- pl-001: same text as pl-pl.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
