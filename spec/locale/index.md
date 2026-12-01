@@ -98,6 +98,7 @@ shared globally.
 | `sk-sk` | Slovak (Slovakia) | Complete |
 | `fr-be` | Français (Belgique) | Complete; copy of fr-fr |
 | `hr-hr` | Hrvatski | Complete |
+| `lt-lt` | Lietuvių | Complete |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -297,6 +298,7 @@ and slug matching accepts any characters except `/`.
 - sk-sk: ASCII slugs with diacritics stripped (š→s, č→c, ž→z, ľ→l, ô→o, vowels with acute→base).
 - fr-be: same text and accented slugs as fr-fr.
 - hr-hr: ASCII slugs with diacritics stripped (č→c, ć→c, š→s, ž→z, đ→d).
+- lt-lt: ASCII slugs with diacritics stripped (ą→a, č→c, ę→e, ė→e, į→i, š→s, ų→u, ū→u, ž→z).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
