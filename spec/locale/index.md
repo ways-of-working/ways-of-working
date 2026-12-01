@@ -94,6 +94,7 @@ shared globally.
 | `de-at` | German (Austria) | Complete; copy of de-de |
 | `el-gr` | Greek (Greece) | Complete |
 | `bg-bg` | Bulgarian (Bulgaria) | Complete |
+| `da-dk` | Danish (Denmark) | Complete |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -289,6 +290,7 @@ and slug matching accepts any characters except `/`.
 - de-at: same text and slugs as de-de.
 - el-gr: Greek script slugs (NFC, with tonos).
 - bg-bg: Cyrillic script slugs (NFC).
+- da-dk: ASCII slugs with diacritics stripped (æ→ae, ø→o, å→a).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
