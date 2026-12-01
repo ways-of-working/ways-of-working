@@ -993,6 +993,47 @@ const HA_STR = {
 	chooseLanguage: 'Zabi harshe'
 };
 
+const GU_STR = {
+	tagline: 'લોકો કેવી રીતે કામ કરે છે, ખાસ કરીને ટીમમાં: સિદ્ધાંતો, મૂલ્યો, મૂળભૂત નિયમો, કાર્ય કરારો અને ટીમવર્ક માટેની 100થી વધુ ટીપ્સ',
+	translations: 'અનુવાદો:',
+	navHome: 'હોમ',
+	navArticles: 'લેખો',
+	navGlossary: 'શબ્દકોશ',
+	navMain: 'મુખ્ય નેવિગેશન',
+	browseArticles: 'બધા {count} લેખો જુઓ',
+	articlesHeading: 'બધા લેખો',
+	backToArticles: 'બધા લેખો',
+	editOnGitHub: 'GitHub પર આ પાનું સંપાદિત કરો',
+	skipToContent: 'સામગ્રી પર જાઓ',
+	pickerLinks: 'પાનાં',
+	pickerSearch: 'શોધ',
+	pickerSearchInput: 'શબ્દો શોધો',
+	pickerSearchSubmit: 'શોધો',
+	pickerTheme: 'થીમ',
+	pickerLanguage: 'ભાષા',
+	pickerTextSize: 'લખાણનું કદ',
+	pickerShare: 'શેર કરો',
+	shareCopyLink: 'લિંક કૉપિ કરો',
+	shareCopied: 'લિંક કૉપિ થઈ',
+	shareCopyFailed: 'લિંક કૉપિ થઈ શકી નહીં',
+	shareEmail: 'લિંક ઇમેઇલથી મોકલો',
+	shareLinkedin: 'LinkedIn પર શેર કરો',
+	shareReddit: 'Reddit પર શેર કરો',
+	shareBluesky: 'Bluesky પર શેર કરો',
+	shareMastodon: 'Mastodon પર શેર કરો',
+	searchTitle: 'શોધ: {query}',
+	searchLoading: 'શોધી રહ્યા છીએ…',
+	searchUnavailable: 'શોધ હાલમાં ઉપલબ્ધ નથી',
+	searchResults: '{query} માટે {count} પરિણામો',
+	searchResult: '{query} માટે 1 પરિણામ',
+	searchNone: 'ઓછા અથવા અલગ શબ્દો અજમાવો, અથવા બધા લેખો જુઓ.',
+	footerAbout: 'લોકો કેવી રીતે કામ કરે છે, ખાસ કરીને ટીમમાં',
+	footerNote: 'સૂચનો અને સુધારાઓનું સ્વાગત છે: issue અથવા pull request ખોલો.',
+	notFoundTitle: 'પાનું મળ્યું નથી',
+	notFoundText: 'આ પાનું અસ્તિત્વમાં નથી. કદાચ તે ખસેડાયું છે, અથવા લિંક ખોટી છે.',
+	chooseLanguage: 'ભાષા પસંદ કરો'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -1327,7 +1368,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR, 'wuu-cn': WUU_STR, 'wuu-001': WUU_STR, 'fa-ir': FA_STR, 'fa-001': FA_STR, 'ha-ng': HA_STR, 'ha-001': HA_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR, 'wuu-cn': WUU_STR, 'wuu-001': WUU_STR, 'fa-ir': FA_STR, 'fa-001': FA_STR, 'ha-ng': HA_STR, 'ha-001': HA_STR, 'gu-in': GU_STR, 'gu-001': GU_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

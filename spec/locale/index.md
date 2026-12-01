@@ -79,6 +79,8 @@ shared globally.
 | `fa-001` | Persian (world) | Complete; copy of fa-ir |
 | `ha-ng` | Hausa (Nigeria) | Complete; Hausa translation, ASCII slugs |
 | `ha-001` | Hausa (world) | Complete; copy of ha-ng |
+| `gu-in` | Gujarati (India) | Complete; Gujarati translation, Gujarati-script slugs |
+| `gu-001` | Gujarati (world) | Complete; copy of gu-in |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -259,6 +261,8 @@ and slug matching accepts any characters except `/`.
 - fa-001: same text as fa-ir.
 - ha-ng: Hausa in a neutral, respectful register, Latin script (boko).
 - ha-001: same text as ha-ng.
+- gu-in: Gujarati in a neutral, respectful register, Gujarati script.
+- gu-001: same text as gu-in.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
