@@ -93,6 +93,7 @@ shared globally.
 | `hu-hu` | Hungarian (Hungary) | Complete; Hungarian translation, ASCII slugs |
 | `de-at` | German (Austria) | Complete; copy of de-de |
 | `el-gr` | Greek (Greece) | Complete |
+| `bg-bg` | Bulgarian (Bulgaria) | Complete |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -287,6 +288,7 @@ and slug matching accepts any characters except `/`.
 - hu-hu: Hungarian in a neutral, respectful register, ASCII slugs.
 - de-at: same text and slugs as de-de.
 - el-gr: Greek script slugs (NFC, with tonos).
+- bg-bg: Cyrillic script slugs (NFC).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
