@@ -1772,6 +1772,47 @@ const MT_STR = {
 	chooseLanguage: 'Agħżel lingwa'
 };
 
+const GA_STR = {
+	tagline: 'Conas a oibríonn daoine, go háirithe i bhfoirne: prionsabail, luachanna, bunrialacha, comhaontuithe oibre agus breis is 100 leid don obair foirne',
+	translations: 'Aistriúcháin:',
+	navHome: 'Baile',
+	navArticles: 'Alt',
+	navGlossary: 'Gluais',
+	navMain: 'Príomhnavigáid',
+	browseArticles: 'Brabhsáil na {count} alt go léir',
+	articlesHeading: 'Gach alt',
+	backToArticles: 'Gach alt',
+	editOnGitHub: 'Cuir an leathanach seo in eagar ar GitHub',
+	skipToContent: 'Léim go dtí an t-ábhar',
+	pickerLinks: 'Leathanaigh',
+	pickerSearch: 'Cuardach',
+	pickerSearchInput: 'Cuardaigh focail',
+	pickerSearchSubmit: 'Cuardaigh',
+	pickerTheme: 'Téama',
+	pickerLanguage: 'Teanga',
+	pickerTextSize: 'Méid an téacs',
+	pickerShare: 'Comhroinn',
+	shareCopyLink: 'Cóipeáil an nasc',
+	shareCopied: 'Cóipeáladh an nasc',
+	shareCopyFailed: 'Níorbh fhéidir an nasc a chóipeáil',
+	shareEmail: 'Seol an nasc leis an ríomhphost',
+	shareLinkedin: 'Comhroinn ar LinkedIn',
+	shareReddit: 'Comhroinn ar Reddit',
+	shareBluesky: 'Comhroinn ar Bluesky',
+	shareMastodon: 'Comhroinn ar Mastodon',
+	searchTitle: 'Cuardach: {query}',
+	searchLoading: 'Ag cuardach…',
+	searchUnavailable: 'Níl an cuardach ar fáil faoi láthair',
+	searchResults: '{count} toradh le haghaidh {query}',
+	searchResult: '1 toradh le haghaidh {query}',
+	searchNone: 'Bain triail as níos lú focal nó focail eile, nó brabhsáil na hailt go léir.',
+	footerAbout: 'Conas a oibríonn daoine, go háirithe i bhfoirne',
+	footerNote: 'Fáilte roimh moltaí agus ceartúcháin: oscail issue nó pull request.',
+	notFoundTitle: 'Níor aimsíodh an leathanach',
+	notFoundText: 'Níl an leathanach seo ann. B\'fhéidir gur athraíodh a shuíomh, nó go bhfuil an nasc mícheart.',
+	chooseLanguage: 'Roghnaigh teanga'
+};
+
 const TH_STR = {
 	tagline: 'วิธีที่ผู้คนทำงาน โดยเฉพาะการทำงานร่วมกันเป็นทีม: หลักการ ค่านิยม กฎพื้นฐาน ข้อตกลงในการทำงาน และเคล็ดลับการทำงานเป็นทีมกว่า 100 ข้อ',
 	translations: 'ฉบับแปล: ',
@@ -2106,7 +2147,7 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR, 'wuu-cn': WUU_STR, 'wuu-001': WUU_STR, 'fa-ir': FA_STR, 'fa-001': FA_STR, 'ha-ng': HA_STR, 'ha-001': HA_STR, 'gu-in': GU_STR, 'gu-001': GU_STR, 'kn-in': KN_STR, 'kn-001': KN_STR, 'pl-pl': PL_STR, 'pl-001': PL_STR, 'ro-ro': RO_STR, 'nl-nl': NL_STR, 'cs-cz': CS_STR, 'sv-se': SV_STR, 'pt-pt': PT_PT_STR, 'hu-hu': HU_STR, 'de-at': DE_STR, 'el-gr': EL_STR, 'bg-bg': BG_STR, 'da-dk': DA_STR, 'sk-sk': SK_STR, 'fr-be': FR_STR, 'hr-hr': HR_STR, 'lt-lt': LT_STR, 'sl-si': SL_STR, 'lv-lv': LV_STR, 'el-cy': EL_STR, 'lb-lu': LB_STR, 'mt-mt': MT_STR };
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR, 'wuu-cn': WUU_STR, 'wuu-001': WUU_STR, 'fa-ir': FA_STR, 'fa-001': FA_STR, 'ha-ng': HA_STR, 'ha-001': HA_STR, 'gu-in': GU_STR, 'gu-001': GU_STR, 'kn-in': KN_STR, 'kn-001': KN_STR, 'pl-pl': PL_STR, 'pl-001': PL_STR, 'ro-ro': RO_STR, 'nl-nl': NL_STR, 'cs-cz': CS_STR, 'sv-se': SV_STR, 'pt-pt': PT_PT_STR, 'hu-hu': HU_STR, 'de-at': DE_STR, 'el-gr': EL_STR, 'bg-bg': BG_STR, 'da-dk': DA_STR, 'sk-sk': SK_STR, 'fr-be': FR_STR, 'hr-hr': HR_STR, 'lt-lt': LT_STR, 'sl-si': SL_STR, 'lv-lv': LV_STR, 'el-cy': EL_STR, 'lb-lu': LB_STR, 'mt-mt': MT_STR, 'ga-ie': GA_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {

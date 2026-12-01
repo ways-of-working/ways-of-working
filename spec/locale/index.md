@@ -104,6 +104,7 @@ shared globally.
 | `el-cy` | Greek (Cyprus) | Complete |
 | `lb-lu` | Luxembourgish | Complete |
 | `mt-mt` | Maltese | Complete |
+| `ga-ie` | Irish | Complete |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -309,6 +310,7 @@ and slug matching accepts any characters except `/`.
 - el-cy: Greek script slugs (NFC, with tonos), shared with el-gr.
 - lb-lu: Latin script slugs, lowercase ASCII with diacritics stripped (ä→a, ë→e, é→e).
 - mt-mt: Latin script slugs, lowercase ASCII with diacritics stripped (ċ→c, ġ→g, ħ→h, ż→z).
+- ga-ie: Latin script slugs, lowercase ASCII with fadas stripped (á→a, é→e, í→i, ó→o, ú→u).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
