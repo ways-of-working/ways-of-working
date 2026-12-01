@@ -92,6 +92,7 @@ shared globally.
 | `pt-pt` | Portuguese (Portugal) | Complete; European Portuguese translation, ASCII slugs |
 | `hu-hu` | Hungarian (Hungary) | Complete; Hungarian translation, ASCII slugs |
 | `de-at` | German (Austria) | Complete; copy of de-de |
+| `el-gr` | Greek (Greece) | Complete |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -285,6 +286,7 @@ and slug matching accepts any characters except `/`.
 - pt-pt: European Portuguese in a neutral, respectful register, ASCII slugs.
 - hu-hu: Hungarian in a neutral, respectful register, ASCII slugs.
 - de-at: same text and slugs as de-de.
+- el-gr: Greek script slugs (NFC, with tonos).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
