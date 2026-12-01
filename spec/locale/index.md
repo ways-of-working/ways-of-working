@@ -81,6 +81,8 @@ shared globally.
 | `ha-001` | Hausa (world) | Complete; copy of ha-ng |
 | `gu-in` | Gujarati (India) | Complete; Gujarati translation, Gujarati-script slugs |
 | `gu-001` | Gujarati (world) | Complete; copy of gu-in |
+| `kn-in` | Kannada (India) | Complete; Kannada translation, Kannada-script slugs |
+| `kn-001` | Kannada (world) | Complete; copy of kn-in |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -263,6 +265,8 @@ and slug matching accepts any characters except `/`.
 - ha-001: same text as ha-ng.
 - gu-in: Gujarati in a neutral, respectful register, Gujarati script.
 - gu-001: same text as gu-in.
+- kn-in: Kannada in a neutral, respectful register, Kannada script.
+- kn-001: same text as kn-in.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
