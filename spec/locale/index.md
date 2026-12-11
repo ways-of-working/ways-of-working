@@ -86,6 +86,7 @@ shared globally.
 | `pl-pl` | Polish (Poland) | Complete; Polish translation, ASCII slugs |
 | `pl-001` | Polish (world) | Complete; copy of pl-pl |
 | `ro-ro` | Romanian (Romania) | Complete; Romanian translation, ASCII slugs |
+| `ro-001` | Romanian (world) | Complete; copy of ro-ro |
 | `nl-nl` | Dutch (Netherlands) | Complete; Dutch translation, ASCII slugs |
 | `nl-001` | Dutch (world) | Complete; copy of nl-nl |
 | `cs-cz` | Czech (Czechia) | Complete; Czech translation, ASCII slugs |
@@ -304,6 +305,7 @@ and slug matching accepts any characters except `/`.
 - pl-pl: Polish in a neutral, respectful register, ASCII slugs.
 - pl-001: same text as pl-pl.
 - ro-ro: Romanian in a neutral, respectful register, ASCII slugs.
+- ro-001: same text as ro-ro.
 - nl-nl: Dutch in a neutral, respectful register, ASCII slugs.
 - nl-001: same text as nl-nl.
 - cs-cz: Czech in a neutral, respectful register, ASCII slugs.
