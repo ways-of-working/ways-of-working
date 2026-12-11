@@ -92,6 +92,7 @@ shared globally.
 | `cs-cz` | Czech (Czechia) | Complete; Czech translation, ASCII slugs |
 | `cs-001` | Czech (world) | Complete; copy of cs-cz |
 | `sv-se` | Swedish (Sweden) | Complete; Swedish translation, ASCII slugs |
+| `sv-001` | Swedish (world) | Complete; copy of sv-se |
 | `pt-pt` | Portuguese (Portugal) | Complete; European Portuguese translation, ASCII slugs |
 | `hu-hu` | Hungarian (Hungary) | Complete; Hungarian translation, ASCII slugs |
 | `hu-001` | Hungarian (world) | Complete; copy of hu-hu |
@@ -313,6 +314,7 @@ and slug matching accepts any characters except `/`.
 - cs-cz: Czech in a neutral, respectful register, ASCII slugs.
 - cs-001: same text as cs-cz.
 - sv-se: Swedish in a neutral, respectful register, ASCII slugs.
+- sv-001: same text as sv-se.
 - pt-pt: European Portuguese in a neutral, respectful register, ASCII slugs.
 - hu-hu: Hungarian in a neutral, respectful register, ASCII slugs.
 - hu-001: same text as hu-hu.
