@@ -20,14 +20,14 @@
 	},
 	"devDependencies": {
 		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.4.1",
-		"@sveltejs/vite-plugin-svelte": "^7.3.2",
+		"@sveltejs/kit": "^3.5.0",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"axe-core": "^4.14.1",
-		"playwright": "^1.65.1",
-		"svelte": "^5.59.2",
-		"svelte-check": "^4.7.8",
+		"playwright": "^1.65.2",
+		"svelte": "^5.60.2",
+		"svelte-check": "^4.7.9",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.0"
+		"vite": "^8.4.1"
 	},
 	"dependencies": {
 		"@lilydesignsystem/svelte-headless": "^0.13.1",
@@ -39,7 +39,7 @@
 		"@lilydesignsystem/svelte-text-size-picker": "^0.3.2",
 		"@lilydesignsystem/svelte-theme-picker": "^0.6.0",
 		"@lilydesignsystem/themes": "^0.10.0",
-		"marked": "^18.3.0"
+		"marked": "^18.4.0"
 	},
 	"imports": {
 		"#lib": "./src/lib/index.js",
