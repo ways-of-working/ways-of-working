@@ -105,6 +105,7 @@ shared globally.
 | `hr-hr` | Hrvatski | Complete |
 | `hr-001` | Croatian (world) | Complete; copy of hr-hr |
 | `lt-lt` | Lietuvių | Complete |
+| `lt-001` | Lithuanian (world) | Complete; copy of lt-lt |
 | `sl-si` | Slovenščina | Complete |
 | `lv-lv` | Latviešu | Complete |
 | `el-cy` | Greek (Cyprus) | Complete |
@@ -319,6 +320,7 @@ and slug matching accepts any characters except `/`.
 - hr-hr: ASCII slugs with diacritics stripped (č→c, ć→c, š→s, ž→z, đ→d).
 - hr-001: same text as hr-hr.
 - lt-lt: ASCII slugs with diacritics stripped (ą→a, č→c, ę→e, ė→e, į→i, š→s, ų→u, ū→u, ž→z).
+- lt-001: same text as lt-lt.
 - sl-si: ASCII slugs with diacritics stripped (č→c, š→s, ž→z).
 - lv-lv: ASCII slugs with diacritics stripped (ā→a, č→c, ē→e, ģ→g, ī→i, ķ→k, ļ→l, ņ→n, š→s, ū→u, ž→z).
 - el-cy: Greek script slugs (NFC, with tonos), shared with el-gr.
