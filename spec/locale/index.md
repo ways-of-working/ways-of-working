@@ -94,6 +94,7 @@ shared globally.
 | `de-at` | German (Austria) | Complete; copy of de-de |
 | `el-gr` | Greek (Greece) | Complete |
 | `bg-bg` | Bulgarian (Bulgaria) | Complete |
+| `bg-001` | Bulgarian (world) | Complete; copy of bg-bg |
 | `da-dk` | Danish (Denmark) | Complete |
 | `sk-sk` | Slovak (Slovakia) | Complete |
 | `fr-be` | Français (Belgique) | Complete; copy of fr-fr |
@@ -300,6 +301,7 @@ and slug matching accepts any characters except `/`.
 - de-at: same text and slugs as de-de.
 - el-gr: Greek script slugs (NFC, with tonos).
 - bg-bg: Cyrillic script slugs (NFC).
+- bg-001: same text as bg-bg.
 - da-dk: ASCII slugs with diacritics stripped (æ→ae, ø→o, å→a).
 - sk-sk: ASCII slugs with diacritics stripped (š→s, č→c, ž→z, ľ→l, ô→o, vowels with acute→base).
 - fr-be: same text and accented slugs as fr-fr.
