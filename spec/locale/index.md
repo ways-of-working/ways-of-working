@@ -123,6 +123,7 @@ shared globally.
 | `ga-001` | Irish (world) | Complete; copy of ga-ie |
 | `bho-in` | Bhojpuri (India) | Complete; Bhojpuri (India) translation |
 | `bho-001` | Bhojpuri (world) | Complete; copy of bho-in |
+| `jv-001` | Javanese (world) | Complete; Javanese translation, Latin ASCII slugs |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -347,6 +348,7 @@ and slug matching accepts any characters except `/`.
 - ga-001: same text as ga-ie.
 - bho-in: Bhojpuri in Devanagari, addressing the reader as रउआ; Devanagari slugs (e.g. `बइठक`, `शब्दावली`).
 - bho-001: same text as bho-in.
+- jv-001: Javanese (Basa Jawa) in Latin script, ngoko alus addressing the reader as panjenengan; ASCII slugs (e.g. `rapat`, `glosarium`).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
