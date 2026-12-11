@@ -103,6 +103,7 @@ shared globally.
 | `da-dk` | Danish (Denmark) | Complete |
 | `da-001` | Danish (world) | Complete; copy of da-dk |
 | `sk-sk` | Slovak (Slovakia) | Complete |
+| `sk-001` | Slovak (world) | Complete; copy of sk-sk |
 | `fr-be` | Français (Belgique) | Complete; copy of fr-fr |
 | `hr-hr` | Hrvatski | Complete |
 | `hr-001` | Croatian (world) | Complete; copy of hr-hr |
@@ -322,6 +323,7 @@ and slug matching accepts any characters except `/`.
 - da-dk: ASCII slugs with diacritics stripped (æ→ae, ø→o, å→a).
 - da-001: same text as da-dk.
 - sk-sk: ASCII slugs with diacritics stripped (š→s, č→c, ž→z, ľ→l, ô→o, vowels with acute→base).
+- sk-001: same text as sk-sk.
 - fr-be: same text and accented slugs as fr-fr.
 - hr-hr: ASCII slugs with diacritics stripped (č→c, ć→c, š→s, ž→z, đ→d).
 - hr-001: same text as hr-hr.
