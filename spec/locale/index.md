@@ -121,6 +121,8 @@ shared globally.
 | `mt-001` | Maltese (world) | Complete; copy of mt-mt |
 | `ga-ie` | Irish | Complete |
 | `ga-001` | Irish (world) | Complete; copy of ga-ie |
+| `bho-in` | Bhojpuri (India) | Complete; Bhojpuri (India) translation |
+| `bho-001` | Bhojpuri (world) | Complete; copy of bho-in |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -343,6 +345,8 @@ and slug matching accepts any characters except `/`.
 - mt-001: same text as mt-mt.
 - ga-ie: Latin script slugs, lowercase ASCII with fadas stripped (á→a, é→e, í→i, ó→o, ú→u).
 - ga-001: same text as ga-ie.
+- bho-in: Bhojpuri in Devanagari, addressing the reader as रउआ; Devanagari slugs (e.g. `बइठक`, `शब्दावली`).
+- bho-001: same text as bho-in.
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.

@@ -2147,7 +2147,48 @@ const BN_STR = {
 const FR_CA = { ...FR_STR, shareEmail: 'Envoyer le lien par courriel' };
 
 /** @type {Record<string, Partial<Strings>>} */
-const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR, 'wuu-cn': WUU_STR, 'wuu-001': WUU_STR, 'fa-ir': FA_STR, 'fa-001': FA_STR, 'ha-ng': HA_STR, 'ha-001': HA_STR, 'gu-in': GU_STR, 'gu-001': GU_STR, 'kn-in': KN_STR, 'kn-001': KN_STR, 'pl-pl': PL_STR, 'pl-001': PL_STR, 'ro-ro': RO_STR, 'ro-001': RO_STR, 'nl-nl': NL_STR, 'nl-001': NL_STR, 'cs-cz': CS_STR, 'cs-001': CS_STR, 'sv-se': SV_STR, 'sv-001': SV_STR, 'pt-pt': PT_PT_STR, 'hu-hu': HU_STR, 'hu-001': HU_STR, 'de-at': DE_STR, 'el-gr': EL_STR, 'el-001': EL_STR, 'bg-bg': BG_STR, 'bg-001': BG_STR, 'da-dk': DA_STR, 'da-001': DA_STR, 'sk-sk': SK_STR, 'sk-001': SK_STR, 'fr-be': FR_STR, 'hr-hr': HR_STR, 'hr-001': HR_STR, 'lt-lt': LT_STR, 'lt-001': LT_STR, 'sl-si': SL_STR, 'sl-001': SL_STR, 'lv-lv': LV_STR, 'lv-001': LV_STR, 'el-cy': EL_STR, 'lb-lu': LB_STR, 'lb-001': LB_STR, 'mt-mt': MT_STR, 'mt-001': MT_STR, 'ga-ie': GA_STR, 'ga-001': GA_STR };
+const BHO_STR = {
+	tagline: 'लोग कइसे काम करेलें, खास करके टीम में एक संगे: सिद्धांत, मूल्य, बुनियादी नियम, काम के समझौता, आ टीम के काम खातिर 100 से बेसी सुझाव',
+	translations: 'अनुवाद:',
+	navHome: 'मुख पन्ना',
+	navArticles: 'लेख',
+	navGlossary: 'शब्दावली',
+	navMain: 'मुख्य नेविगेशन',
+	browseArticles: 'सब {count} लेख देखीं',
+	articlesHeading: 'सब लेख',
+	backToArticles: 'सब लेख',
+	editOnGitHub: 'एह पन्ना के GitHub पर संपादित करीं',
+	skipToContent: 'सामग्री पर जाईं',
+	pickerLinks: 'पन्ना',
+	pickerSearch: 'खोज',
+	pickerSearchInput: 'शब्द खोजीं',
+	pickerSearchSubmit: 'खोजीं',
+	pickerTheme: 'थीम',
+	pickerLanguage: 'भाषा',
+	pickerTextSize: 'अक्षर के आकार',
+	pickerShare: 'साझा करीं',
+	shareCopyLink: 'लिंक कॉपी करीं',
+	shareCopied: 'लिंक कॉपी हो गइल',
+	shareCopyFailed: 'लिंक कॉपी ना हो पाइल',
+	shareEmail: 'लिंक ईमेल से भेजीं',
+	shareLinkedin: 'LinkedIn पर साझा करीं',
+	shareReddit: 'Reddit पर साझा करीं',
+	shareBluesky: 'Bluesky पर साझा करीं',
+	shareMastodon: 'Mastodon पर साझा करीं',
+	searchTitle: 'खोज: {query}',
+	searchLoading: 'खोजत बानी…',
+	searchUnavailable: 'खोज अबहीं उपलब्ध नइखे',
+	searchResults: '{query} खातिर {count} नतीजा',
+	searchResult: '{query} खातिर 1 नतीजा',
+	searchNone: 'कम भा अलग शब्द आजमाईं, भा सब लेख देखीं।',
+	footerAbout: 'लोग कइसे काम करेलें, खास करके टीम में एक संगे',
+	footerNote: 'सुझाव आ सुधार के स्वागत बा: एगो issue भा pull request खोलीं।',
+	notFoundTitle: 'पन्ना ना मिलल',
+	notFoundText: 'ई पन्ना मौजूद नइखे। हो सकेला कि ई हटा दिहल गइल होखे, भा लिंक गलत होखे।',
+	chooseLanguage: 'भाषा चुनीं'
+};
+
+const STRINGS = { 'en-us': EN_US, 'cy-gb': CY_GB, 'cy-001': CY_GB, 'cy-ar': CY_GB, 'zh-cn': ZH_CN, 'zh-001': ZH_CN, 'zh-tw': ZH_TW, 'hi-in': HI_IN, 'hi-001': HI_IN, 'hi-np': HI_IN, 'ar-001': AR_001, 'ar-eg': AR_001, 'ar-dz': AR_001, 'es-mx': ES, 'es-001': ES, 'es-es': ES, 'de-de': DE_STR, 'de-001': DE_STR, 'id-id': ID_STR, 'id-001': ID_STR, 'id-my': ID_STR, 'ru-ru': RU_STR, 'ru-001': RU_STR, 'ru-by': RU_STR, 'fr-fr': FR_STR, 'fr-001': FR_STR, 'fr-ca': FR_CA, 'ja-jp': JA_STR, 'ja-001': JA_STR, 'ko-kr': KO_STR, 'ko-001': KO_STR, 'bn-bd': BN_STR, 'bn-001': BN_STR, 'bn-in': BN_STR, 'tr-tr': TR_STR, 'tr-001': TR_STR, 'it-it': IT_STR, 'it-001': IT_STR, 'th-th': TH_STR, 'th-001': TH_STR, 'et-ee': ET_STR, 'et-001': ET_STR, 'fi-fi': FI_STR, 'fi-001': FI_STR, 'is-is': IS_STR, 'is-001': IS_STR, 'pt-br': PT_STR, 'pt-001': PT_STR, 'ur-pk': UR_STR, 'ur-001': UR_STR, 'pcm-ng': PCM_STR, 'pcm-001': PCM_STR, 'mr-in': MR_STR, 'mr-001': MR_STR, 'te-in': TE_STR, 'te-001': TE_STR, 'ta-in': TA_STR, 'ta-001': TA_STR, 'vi-vn': VI_STR, 'vi-001': VI_STR, 'yue-hk': YUE_STR, 'yue-001': YUE_STR, 'tl-ph': TL_STR, 'tl-001': TL_STR, 'wuu-cn': WUU_STR, 'wuu-001': WUU_STR, 'fa-ir': FA_STR, 'fa-001': FA_STR, 'ha-ng': HA_STR, 'ha-001': HA_STR, 'gu-in': GU_STR, 'gu-001': GU_STR, 'kn-in': KN_STR, 'kn-001': KN_STR, 'pl-pl': PL_STR, 'pl-001': PL_STR, 'ro-ro': RO_STR, 'ro-001': RO_STR, 'nl-nl': NL_STR, 'nl-001': NL_STR, 'cs-cz': CS_STR, 'cs-001': CS_STR, 'sv-se': SV_STR, 'sv-001': SV_STR, 'pt-pt': PT_PT_STR, 'hu-hu': HU_STR, 'hu-001': HU_STR, 'de-at': DE_STR, 'el-gr': EL_STR, 'el-001': EL_STR, 'bg-bg': BG_STR, 'bg-001': BG_STR, 'da-dk': DA_STR, 'da-001': DA_STR, 'sk-sk': SK_STR, 'sk-001': SK_STR, 'fr-be': FR_STR, 'hr-hr': HR_STR, 'hr-001': HR_STR, 'lt-lt': LT_STR, 'lt-001': LT_STR, 'sl-si': SL_STR, 'sl-001': SL_STR, 'lv-lv': LV_STR, 'lv-001': LV_STR, 'el-cy': EL_STR, 'lb-lu': LB_STR, 'lb-001': LB_STR, 'mt-mt': MT_STR, 'mt-001': MT_STR, 'ga-ie': GA_STR, 'ga-001': GA_STR, 'bho-in': BHO_STR, 'bho-001': BHO_STR };
 
 /** @param {string} code @returns {Strings} */
 export function ui(code) {
