@@ -92,6 +92,7 @@ shared globally.
 | `sv-se` | Swedish (Sweden) | Complete; Swedish translation, ASCII slugs |
 | `pt-pt` | Portuguese (Portugal) | Complete; European Portuguese translation, ASCII slugs |
 | `hu-hu` | Hungarian (Hungary) | Complete; Hungarian translation, ASCII slugs |
+| `hu-001` | Hungarian (world) | Complete; copy of hu-hu |
 | `de-at` | German (Austria) | Complete; copy of de-de |
 | `el-gr` | Greek (Greece) | Complete |
 | `el-001` | Greek (world) | Complete; copy of el-gr |
@@ -304,6 +305,7 @@ and slug matching accepts any characters except `/`.
 - sv-se: Swedish in a neutral, respectful register, ASCII slugs.
 - pt-pt: European Portuguese in a neutral, respectful register, ASCII slugs.
 - hu-hu: Hungarian in a neutral, respectful register, ASCII slugs.
+- hu-001: same text as hu-hu.
 - de-at: same text and slugs as de-de.
 - el-gr: Greek script slugs (NFC, with tonos).
 - el-001: same text as el-gr.
