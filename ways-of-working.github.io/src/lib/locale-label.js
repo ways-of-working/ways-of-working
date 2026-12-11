@@ -12,7 +12,7 @@ export function toTag(code) {
 
 // Endonyms that Intl.DisplayNames renders differently from common usage.
 /** @type {Record<string, string>} */
-const LANGUAGE_NAMES = { id: 'Bahasa Indonesia', jv: 'Basa Jawa' };
+const LANGUAGE_NAMES = { id: 'Bahasa Indonesia', jv: 'Basa Jawa', ms: 'Bahasa Melayu' };
 
 /**
  * The locale's name in its own language: "English - United States"; a -001

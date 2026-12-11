@@ -125,8 +125,32 @@ shared globally.
 | `bho-001` | Bhojpuri (world) | Complete; copy of bho-in |
 | `jv-001` | Javanese (world) | Complete; Javanese translation, Latin ASCII slugs |
 | `pa-001` | Punjabi (world) | Complete; Punjabi translation, Gurmukhi slugs |
-
-Planned order for new locales: en-gb-oxendict.
+| `en-150` | English (Europe) | Complete; copy of en-gb |
+| `en-ie` | English (Ireland) | Complete; copy of en-gb |
+| `en-gb-oxendict` | English (Oxford spelling) | Complete; en-gb with -ize spelling |
+| `fr-lu` | Français (Luxembourg) | Complete; copy of fr-fr |
+| `nl-be` | Nederlands (België) | Complete; nl-nl with gsm for mobile phone |
+| `zh-th` | 中文（泰国） | Complete; copy of zh-cn |
+| `uk-ua` | Українська (Україна) | Complete; Ukrainian translation, Cyrillic slugs |
+| `uk-001` | Українська (світ) | Complete; copy of uk-ua |
+| `nb-no` | Norsk bokmål (Norge) | Complete; Norwegian Bokmål translation |
+| `nb-001` | Norsk bokmål (verden) | Complete; copy of nb-no |
+| `no-no` | Norsk (Norge) | Complete; copy of nb-no |
+| `no-001` | Norsk (verden) | Complete; copy of nb-no |
+| `ms-001` | Bahasa Melayu (dunia) | Complete; Malay translation, Latin ASCII slugs |
+| `sw-tz` | Kiswahili (Tanzania) | Complete; Swahili translation, Latin ASCII slugs |
+| `sw-001` | Kiswahili (dunia) | Complete; copy of sw-tz |
+| `he-001` | עברית (עולם) | Complete; Hebrew translation, Hebrew slugs |
+| `eu-es` | Euskara (Espainia) | Complete; Basque translation, Latin slugs |
+| `eu-001` | Euskara (mundua) | Complete; copy of eu-es |
+| `gd-gb` | Gàidhlig (An Rìoghachd Aonaichte) | Complete; Scottish Gaelic translation, ASCII slugs |
+| `gd-001` | Gàidhlig (an saoghal) | Complete; copy of gd-gb |
+| `km-kh` | ខ្មែរ (កម្ពុជា) | Complete; Khmer translation, Khmer slugs |
+| `km-001` | ខ្មែរ (ពិភពលោក) | Complete; copy of km-kh |
+| `kw-gb` | Kernewek (Breten Veur) | Complete; Cornish translation, ASCII slugs |
+| `kw-001` | Kernewek (an bys) | Complete; copy of kw-gb |
+| `lo-la` | ລາວ (ລາວ) | Complete; Lao translation, Lao-script slugs |
+| `lo-001` | ລາວ (ໂລກ) | Complete; copy of lo-la |
 
 ## Layout
 
@@ -352,6 +376,28 @@ and slug matching accepts any characters except `/`.
 - jv-001: Javanese (Basa Jawa) in Latin script, ngoko alus addressing the reader as panjenengan; ASCII slugs (e.g. `rapat`, `glosarium`).
 - pa-001: Punjabi (ਪੰਜਾਬੀ) in Gurmukhi script, formal ਤੁਸੀਂ addressing the reader; Gurmukhi slugs (e.g. `ਮੀਟਿੰਗਾਂ`, `ਸ਼ਬਦਾਵਲੀ`).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
+- en-150, en-ie: same text as en-gb.
+- fr-lu: same text as fr-fr.
+- nl-be: nl-nl with Belgian wording (gsm for a mobile phone).
+- zh-th: same text as zh-cn.
+- uk-ua: Ukrainian, addressing the reader as ви; Cyrillic slugs (e.g. `наради`, `глосарій`), NFC-normalized; company, product, and project names stay in Latin script.
+- uk-001: same text as uk-ua.
+- nb-no: Norwegian Bokmål, addressing the reader as du; slugs are ASCII (æ→ae, ø→o, å→a); company, product, and project names stay in English.
+- nb-001, no-no, no-001: same text as nb-no (the macrolanguage code `no` serves Bokmål).
+- ms-001: Malay (Bahasa Melayu), formal standard, addressing the reader as anda; ASCII slugs (e.g. `mesyuarat`, `glosari`).
+- sw-tz: Swahili, Tanzanian standard (Kiswahili sanifu), addressing the reader as wewe; ASCII slugs (e.g. `mikutano`, `faharasa`).
+- sw-001: same text as sw-tz.
+- he-001: Hebrew (עברית), right-to-left, mostly plural address; Hebrew slugs (e.g. `פגישות`, `מילון-מונחים`), NFC-normalized; company, product, and project names stay in Latin script.
+- eu-es: Basque, standard Batua, mostly informal-polite address (zu); Basque slugs (e.g. `bilerak`, `glosarioa`).
+- eu-001: same text as eu-es.
+- gd-gb: Scottish Gaelic (Gàidhlig), plural/polite address (sibh); ASCII slugs (e.g. `coinneamhan`).
+- gd-001: same text as gd-gb.
+- km-kh: Khmer (ខ្មែរ); Khmer-script slugs (e.g. `ការប្រជុំ`).
+- km-001: same text as km-kh.
+- kw-gb: Cornish (Kernewek), Standard Written Form leaning; plural/polite address (hwi); ASCII slugs (e.g. `kuntellyow`). Machine-written; needs proofreading by a Cornish speaker.
+- kw-001: same text as kw-gb.
+- lo-la: Lao (ລາວ) in Lao script, formal register; Lao-script slugs (e.g. `ກອງປະຊຸມ`). Machine-written; needs proofreading by a Lao speaker.
+- lo-001: same text as lo-la.
 
 Keep proper nouns as written, whatever the locale.
 

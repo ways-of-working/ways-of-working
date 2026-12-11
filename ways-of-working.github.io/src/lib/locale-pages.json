@@ -5615,9 +5615,711 @@
 			}
 		]
 	},
+	"en-150": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "English - Europe",
+		"pages": [
+			{
+				"slug": "101-additional-advices-by-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-simple-rules-by-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "adult-principles-by-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "agenda-for-a-day-of-sessions",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "asynchronous",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "bonding",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "chat",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "collaborators",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "communications",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "credentials",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "date-time-formats",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packard-speech-to-hewlett-packard-managers",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "discussions",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "email",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "engineering-management-checklist-by-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "family-or-coworkers",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "feedback",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "focus",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "glossary",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "goodness",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "ground-rules-at-tesla-by-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "ground-rules-by-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "ground-rules-for-effective-meetings-by-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "high-velocity-decision-making-by-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "how-to-send-progress-updates-by-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "how-we-structure-our-work-and-teams-at-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "makers-schedule-managers-schedule-by-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "meetings",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "mutual",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "onboarding-and-induction-checklist-by-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "one-on-one",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "orientation",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "our-values-what-it-means-to-work-at-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "people-are-package-deals-by-steve-jobs-and-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "principles-by-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "project-management-practices-by-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "projects",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "reflection",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "respect",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "rules-of-the-road-by-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "safety",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "schedules",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "shared-spaces",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "signing",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "software-engineering-at-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "software-working-advice-by-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "status-indicators",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "strategies-to-improve-workplace-communication-by-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "team-norms-by-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "team-working-agreement-example-by-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "the-7-habits-of-highly-effective-people",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "the-core-protocols-by-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "the-five-keys-to-a-successful-google-team",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "the-pragmatic-open-source-contributor",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "the-unwritten-laws-of-engineering-at-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "working-agreements-by-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			}
+		]
+	},
 	"en-gb": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "English - Great Britain",
+		"pages": [
+			{
+				"slug": "101-additional-advices-by-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-simple-rules-by-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "adult-principles-by-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "agenda-for-a-day-of-sessions",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "asynchronous",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "bonding",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "chat",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "collaborators",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "communications",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "credentials",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "date-time-formats",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packard-speech-to-hewlett-packard-managers",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "discussions",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "email",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "engineering-management-checklist-by-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "family-or-coworkers",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "feedback",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "focus",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "glossary",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "goodness",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "ground-rules-at-tesla-by-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "ground-rules-by-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "ground-rules-for-effective-meetings-by-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "high-velocity-decision-making-by-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "how-to-send-progress-updates-by-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "how-we-structure-our-work-and-teams-at-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "makers-schedule-managers-schedule-by-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "meetings",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "mutual",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "onboarding-and-induction-checklist-by-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "one-on-one",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "orientation",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "our-values-what-it-means-to-work-at-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "people-are-package-deals-by-steve-jobs-and-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "principles-by-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "project-management-practices-by-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "projects",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "reflection",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "respect",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "rules-of-the-road-by-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "safety",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "schedules",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "shared-spaces",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "signing",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "software-engineering-at-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "software-working-advice-by-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "status-indicators",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "strategies-to-improve-workplace-communication-by-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "team-norms-by-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "team-working-agreement-example-by-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "the-7-habits-of-highly-effective-people",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "the-core-protocols-by-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "the-five-keys-to-a-successful-google-team",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "the-pragmatic-open-source-contributor",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "the-unwritten-laws-of-engineering-at-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "working-agreements-by-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			}
+		]
+	},
+	"en-gb-oxendict": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "English - Great Britain - Oxford",
+		"pages": [
+			{
+				"slug": "101-additional-advices-by-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-simple-rules-by-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "adult-principles-by-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "agenda-for-a-day-of-sessions",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "asynchronous",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "bonding",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "chat",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "collaborators",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "communications",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "credentials",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "date-time-formats",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packard-speech-to-hewlett-packard-managers",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "discussions",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "email",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "engineering-management-checklist-by-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "family-or-coworkers",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "feedback",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "focus",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "glossary",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "goodness",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "ground-rules-at-tesla-by-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "ground-rules-by-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "ground-rules-for-effective-meetings-by-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "high-velocity-decision-making-by-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "how-to-send-progress-updates-by-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "how-we-structure-our-work-and-teams-at-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "makers-schedule-managers-schedule-by-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "meetings",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "mutual",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "onboarding-and-induction-checklist-by-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "one-on-one",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "orientation",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "our-values-what-it-means-to-work-at-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "people-are-package-deals-by-steve-jobs-and-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "principles-by-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "project-management-practices-by-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "projects",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "reflection",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "respect",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "rules-of-the-road-by-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "safety",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "schedules",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "shared-spaces",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "signing",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "software-engineering-at-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "software-working-advice-by-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "status-indicators",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "strategies-to-improve-workplace-communication-by-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "team-norms-by-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "team-working-agreement-example-by-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "the-7-habits-of-highly-effective-people",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "the-core-protocols-by-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "the-five-keys-to-a-successful-google-team",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "the-pragmatic-open-source-contributor",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "the-unwritten-laws-of-engineering-at-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "working-agreements-by-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			}
+		]
+	},
+	"en-ie": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "English - Ireland",
 		"pages": [
 			{
 				"slug": "101-additional-advices-by-kevin-kelly",
@@ -7250,6 +7952,474 @@
 			{
 				"slug": "üks-ühele-kohtumine",
 				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			}
+		]
+	},
+	"eu-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Euskara",
+		"pages": [
+			{
+				"slug": "amazonen-abiadura-handiko-erabakiak",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "asinkronoa",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "banakako-bilerak",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "bilerak",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "calm-businessen-lantokiko-komunikazioa-hobetzeko-estrategiak",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "cyranixen-software-lanerako-aholkuak",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "data-eta-ordu-formatuak",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packarden-11-arau-sinpleak",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "dave-packarden-hitzaldia-hewlett-packardeko-zuzendariei",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "egoera-adierazleak",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "elkarrekikotasuna",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "elon-musken-oinarrizko-arauak-teslan",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "employmeren-harrera-eta-txertatze-egiaztapen-zerrenda",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "errespetua",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "espazio-partekatuak",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "esther-derbyren-talde-arauak",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "eztabaidak",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "familia-ala-lankideak",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "feedbacka",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "get-the-picture-en-bilera-eraginkorretarako-oinarrizko-arauak",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "giffconstableren-talde-lanerako-akordio-adibidea",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "glosarioa",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "google-talde-arrakastatsu-baten-bost-gakoak",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "gure-balioak-zer-esan-nahi-duen-zoen-lan-egiteak",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "hackernewsen-proiektuak-kudeatzeko-praktikak",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "hausnarketa",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "jane-haskellen-lan-akordioak",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "jerry-perenchioren-bidearen-arauak",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "john-perry-barlowen-helduen-printzipioak",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "keinuak",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "kevin-kellyren-101-aholku-gehigarri",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "kode-irekiko-ekarle-pragmatikoa",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "kolaboratzaileak",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "komunikazioak",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "kontzentrazioa",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "kredentzialak",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "mccarthyren-oinarrizko-protokoloak",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "nabeel-s-qureshiren-printzipioak",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "nola-antolatzen-ditugun-lana-eta-taldeak-basecampen",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "ontasuna",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "ordutegiak",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "orientazioa",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "oso-pertsona-eraginkorren-7-ohiturak",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "patrick-newmanen-ingeniaritza-kudeaketarako-egiaztapen-zerrenda",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "paul-grahamen-egilearen-ordutegia-kudeatzailearen-ordutegia",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "posta-elektronikoa",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "proiektuak",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "saio-egun-baterako-agenda",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "segurtasuna",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "slava-akhmecheten-aurrerapen-berriak-bidaltzeko-modua",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "software-ingeniaritza-googlen",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "stediko-ingeniaritzaren-idatzi-gabeko-legeak",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "steve-jobs-eta-terrible-software-pertsonak-pakete-osoak-dira",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "taldea-trinkotzea",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "tree-bressenen-oinarrizko-arauak",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "txata",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			}
+		]
+	},
+	"eu-es": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Euskara - Espainia",
+		"pages": [
+			{
+				"slug": "amazonen-abiadura-handiko-erabakiak",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "asinkronoa",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "banakako-bilerak",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "bilerak",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "calm-businessen-lantokiko-komunikazioa-hobetzeko-estrategiak",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "cyranixen-software-lanerako-aholkuak",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "data-eta-ordu-formatuak",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packarden-11-arau-sinpleak",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "dave-packarden-hitzaldia-hewlett-packardeko-zuzendariei",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "egoera-adierazleak",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "elkarrekikotasuna",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "elon-musken-oinarrizko-arauak-teslan",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "employmeren-harrera-eta-txertatze-egiaztapen-zerrenda",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "errespetua",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "espazio-partekatuak",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "esther-derbyren-talde-arauak",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "eztabaidak",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "familia-ala-lankideak",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "feedbacka",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "get-the-picture-en-bilera-eraginkorretarako-oinarrizko-arauak",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "giffconstableren-talde-lanerako-akordio-adibidea",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "glosarioa",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "google-talde-arrakastatsu-baten-bost-gakoak",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "gure-balioak-zer-esan-nahi-duen-zoen-lan-egiteak",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "hackernewsen-proiektuak-kudeatzeko-praktikak",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "hausnarketa",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "jane-haskellen-lan-akordioak",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "jerry-perenchioren-bidearen-arauak",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "john-perry-barlowen-helduen-printzipioak",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "keinuak",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "kevin-kellyren-101-aholku-gehigarri",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "kode-irekiko-ekarle-pragmatikoa",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "kolaboratzaileak",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "komunikazioak",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "kontzentrazioa",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "kredentzialak",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "mccarthyren-oinarrizko-protokoloak",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "nabeel-s-qureshiren-printzipioak",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "nola-antolatzen-ditugun-lana-eta-taldeak-basecampen",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "ontasuna",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "ordutegiak",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "orientazioa",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "oso-pertsona-eraginkorren-7-ohiturak",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "patrick-newmanen-ingeniaritza-kudeaketarako-egiaztapen-zerrenda",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "paul-grahamen-egilearen-ordutegia-kudeatzailearen-ordutegia",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "posta-elektronikoa",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "proiektuak",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "saio-egun-baterako-agenda",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "segurtasuna",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "slava-akhmecheten-aurrerapen-berriak-bidaltzeko-modua",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "software-ingeniaritza-googlen",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "stediko-ingeniaritzaren-idatzi-gabeko-legeak",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "steve-jobs-eta-terrible-software-pertsonak-pakete-osoak-dira",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "taldea-trinkotzea",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "tree-bressenen-oinarrizko-arauak",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "txata",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
 			}
 		]
 	},
@@ -9125,6 +10295,240 @@
 			}
 		]
 	},
+	"fr-lu": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Français - Luxembourg",
+		"pages": [
+			{
+				"slug": "101-conseils-supplémentaires-de-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-règles-simples-de-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "accords-de-travail-de-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "asynchrone",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "bonté",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "code-de-la-route-de-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "cohésion",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "collaborateurs",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "comment-envoyer-des-points-d-avancement-de-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "comment-nous-organisons-notre-travail-et-nos-équipes-chez-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "communications",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "concentration",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "conseils-de-travail-logiciel-de-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "discours-de-dave-packard-aux-managers-de-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "discussions",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "e-mail",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "emploi-du-temps-du-créateur-emploi-du-temps-du-manager-de-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "espaces-partagés",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "exemple-d-accord-de-travail-d-équipe-de-giff-constable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "famille-ou-collègues",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "formats-de-date-et-heure",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "glossaire",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "horaires",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "identifiants",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "indicateurs-de-statut",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "ingénierie-logicielle-chez-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "le-contributeur-open-source-pragmatique",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "les-7-habitudes-des-gens-très-efficaces",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "les-cinq-clés-d-une-équipe-google-réussie",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "les-core-protocols-de-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "les-gens-sont-un-tout-de-steve-jobs",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "les-lois-non-écrites-de-l-ingénierie-chez-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "liste-de-contrôle-d-intégration-d-employment-hero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "liste-de-contrôle-du-management-technique-de-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "messagerie",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "normes-d-équipe-d-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "nos-valeurs-ce-que-signifie-travailler-chez-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "orientation",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "pratiques-de-gestion-de-projet-de-hacker-news",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "principes-adultes-de-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "principes-de-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "prise-de-décision-rapide-chez-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "programme-pour-une-journée-de-sessions",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "projets",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "respect",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "retours",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "règles-de-base-chez-tesla-par-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "règles-de-base-de-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "règles-de-base-pour-des-réunions-efficaces-de-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "réciprocité",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "réflexion",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "réunions",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "sécurité",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "signes",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "stratégies-pour-améliorer-la-communication-au-travail-de-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "tête-à-tête",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			}
+		]
+	},
 	"ga-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "Gaeilge",
@@ -9590,6 +10994,474 @@
 			{
 				"slug": "treoru",
 				"peer": "1099127b908e724e61bdee34c192f7ba"
+			}
+		]
+	},
+	"gd-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Gàidhlig",
+		"pages": [
+			{
+				"slug": "101-comhairlean-a-bharrachd-le-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-riaghailtean-simplidh-le-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "aiteachan-co-roinnte",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "an-neach-cuideachaidh-pragtaigeach-do-bhathar-fosgailte",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "ar-luachan-de-tha-e-a-ciallachadh-a-bhith-ag-obair-aig-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "briathrachan",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "cabadaich",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "clair-ama",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "clar-an-neach-dheanamh-clar-a-mhanaidseir-le-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "clar-gnothaich-airson-latha-de-sheiseanan",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "co-dhunaidhean-aig-astar-ard-le-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "co-obraichean",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "co-roinnte",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "coinneamhan",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "coinneamhan-aon-ri-aon",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "comhairle-obrach-bathar-bog-le-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "comharran-inbhe",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "conaltradh",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "cordaidhean-obrach-le-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "cruthan-cinn-latha-is-ama",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "deasbadan",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "dluthachadh",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "doighean-stiuireadh-phroiseactan-le-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "eisimpleir-de-chordadh-obrach-sgioba-le-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "eolachadh",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "fios-air-ais",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "focas",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "frema-agile-air-sgeile-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "gnathasan-sgioba-le-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "innleadaireachd-bathar-bog-aig-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "laghan-neo-sgriobhte-na-h-innleadaireachd-aig-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "liosta-sgrudaidh-stiuireadh-innleadaireachd-le-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "liosta-sgrudaidh-toiseachaidh-is-inntrigidh-le-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "mar-a-chuireas-sibh-fios-adhartais-le-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "mar-a-chuireas-sinn-air-doigh-obair-is-sgiobaidhean-aig-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "mathas",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "meorachadh",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "na-7-cleachdaidhean-aig-daoine-air-leth-eifeachdach",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "na-coig-iuchraichean-gu-sgioba-soirbheachail-aig-google",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "na-protacalan-bunaiteach-le-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "neo-shioncronach",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "oraid-dave-packard-do-mhanaidsearan-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "post-d",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "prionnsabalan-inbhich-le-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "prionnsabalan-le-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "proiseactan",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "riaghailtean-an-rathaid-le-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "riaghailtean-bunaiteach-aig-tesla-le-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "riaghailtean-bunaiteach-airson-coinneamhan-eifeachdach-le-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "riaghailtean-bunaiteach-le-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "ro-innleachdan-gus-conaltradh-aig-an-obair-a-leasachadh-le-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "sabhailteachd",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "soidhnigeadh",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "speis",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "teaghlach-no-co-obraichean",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "teisteanasan",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "tha-daoine-nam-pasganan-slana-le-steve-jobs-agus-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			}
+		]
+	},
+	"gd-gb": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Gàidhlig - Breatainn Mhòr",
+		"pages": [
+			{
+				"slug": "101-comhairlean-a-bharrachd-le-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-riaghailtean-simplidh-le-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "aiteachan-co-roinnte",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "an-neach-cuideachaidh-pragtaigeach-do-bhathar-fosgailte",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "ar-luachan-de-tha-e-a-ciallachadh-a-bhith-ag-obair-aig-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "briathrachan",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "cabadaich",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "clair-ama",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "clar-an-neach-dheanamh-clar-a-mhanaidseir-le-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "clar-gnothaich-airson-latha-de-sheiseanan",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "co-dhunaidhean-aig-astar-ard-le-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "co-obraichean",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "co-roinnte",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "coinneamhan",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "coinneamhan-aon-ri-aon",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "comhairle-obrach-bathar-bog-le-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "comharran-inbhe",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "conaltradh",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "cordaidhean-obrach-le-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "cruthan-cinn-latha-is-ama",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "deasbadan",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "dluthachadh",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "doighean-stiuireadh-phroiseactan-le-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "eisimpleir-de-chordadh-obrach-sgioba-le-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "eolachadh",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "fios-air-ais",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "focas",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "frema-agile-air-sgeile-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "gnathasan-sgioba-le-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "innleadaireachd-bathar-bog-aig-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "laghan-neo-sgriobhte-na-h-innleadaireachd-aig-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "liosta-sgrudaidh-stiuireadh-innleadaireachd-le-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "liosta-sgrudaidh-toiseachaidh-is-inntrigidh-le-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "mar-a-chuireas-sibh-fios-adhartais-le-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "mar-a-chuireas-sinn-air-doigh-obair-is-sgiobaidhean-aig-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "mathas",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "meorachadh",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "na-7-cleachdaidhean-aig-daoine-air-leth-eifeachdach",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "na-coig-iuchraichean-gu-sgioba-soirbheachail-aig-google",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "na-protacalan-bunaiteach-le-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "neo-shioncronach",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "oraid-dave-packard-do-mhanaidsearan-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "post-d",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "prionnsabalan-inbhich-le-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "prionnsabalan-le-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "proiseactan",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "riaghailtean-an-rathaid-le-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "riaghailtean-bunaiteach-aig-tesla-le-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "riaghailtean-bunaiteach-airson-coinneamhan-eifeachdach-le-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "riaghailtean-bunaiteach-le-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "ro-innleachdan-gus-conaltradh-aig-an-obair-a-leasachadh-le-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "sabhailteachd",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "soidhnigeadh",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "speis",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "teaghlach-no-co-obraichean",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "teisteanasan",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "tha-daoine-nam-pasganan-slana-le-steve-jobs-agus-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
 			}
 		]
 	},
@@ -10526,6 +12398,240 @@
 			{
 				"slug": "yarjejeniyoyin-aiki-na-jane-haskell",
 				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			}
+		]
+	},
+	"he-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "עברית",
+		"pages": [
+			{
+				"slug": "101-עצות-נוספות-מאת-קווין-קלי",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-כללים-פשוטים-מאת-דייב-פקארד",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "7-ההרגלים-של-אנשים-אפקטיביים-ביותר",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "אחד-על-אחד",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "איך-אנחנו-מארגנים-עבודה-וצוותים-ב-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "איך-לשלוח-עדכוני-התקדמות-מאת-סלאבה-אחמצ׳ט",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "אנשים-הם-חבילה-שלמה-מאת-סטיב-ג׳ובס-ו-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "אסטרטגיות-לשיפור-התקשורת-בעבודה-מאת-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "בטיחות",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "גיבוש-צוות",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "דואר-אלקטרוני",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "דוגמה-להסכם-עבודה-צוותי-מאת-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "דיונים",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "הדדיות",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "החוקים-הלא-כתובים-של-הנדסה-ב-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "הנדסת-תוכנה-בגוגל",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "הסכמי-עבודה-מאת-ג׳יין-האסקל",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "הערכים-שלנו-מה-זה-לעבוד-ב-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "הרשאות-גישה",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "התמצאות",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "חמשת-המפתחות-לצוות-מצליח-בגוגל",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "טוב-לב",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "כבוד",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "כללי-הדרך-מאת-ג׳רי-פרנצ׳יו",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "כללי-יסוד-בטסלה-מאת-אילון-מאסק",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "כללי-יסוד-לפגישות-יעילות-מאת-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "כללי-יסוד-מאת-טרי-ברסן",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "לוח-זמנים-של-יוצר-ושל-מנהל-מאת-פול-גרהם",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "לוחות-זמנים",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "מחווני-סטטוס",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "מילון-מונחים",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "מיקוד",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "מרחבים-משותפים",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "משוב",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "משפחה-או-עמיתים",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "נאום-דייב-פקארד-למנהלי-היולט-פקארד",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "נורמות-צוות-מאת-אסתר-דרבי",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "סדר-יום-ליום-של-מפגשים",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "סימני-ידיים",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "עבודה-אסינכרונית",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "עצות-לעבודת-תוכנה-מאת-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "עקרונות-לבגרות-מאת-ג׳ון-פרי-בארלו",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "עקרונות-מאת-נביל-קורשי",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "פגישות",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "פרוטוקולי-הליבה-מאת-מקארתי",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "פרויקטים",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "צ׳אט",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "קבלת-החלטות-במהירות-גבוהה-מאת-אמזון",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "רפלקציה",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "רשימת-תיוג-לניהול-הנדסה-מאת-פטריק-ניומן",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "רשימת-תיוג-לקליטת-עובדים-מאת-employment-hero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "שיטות-לניהול-פרויקטים-מאת-משתתפי-hacker-news",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "שיתוף-פעולה",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "תבניות-תאריך-ושעה",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "תורם-הקוד-הפתוח-הפרגמטי",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "תקשורת",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
 			}
 		]
 	},
@@ -14507,6 +16613,474 @@
 			}
 		]
 	},
+	"km-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "ខ្មែរ",
+		"pages": [
+			{
+				"slug": "កន្លែងរួម",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "ការគោរព",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "ការងារអសមកាល",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "ការចូលរួមគ្នាទៅវិញទៅមក",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "ការឆ្លុះបញ្ចាំង",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "ការជជែក",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "ការជួបគ្នាមួយទល់មួយ",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "ការតម្រង់ទិស",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "ការទំនាក់ទំនង",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "ការប្រជុំ",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "ការផ្ដោតអារម្មណ៍",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "ការពិភាក្សា",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "ការសម្រេចចិត្តល្បឿនលឿន-ដោយ-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "ការអនុវត្តគ្រប់គ្រងគម្រោង-ដោយ-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "កាលវិភាគ",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "កាលវិភាគអ្នកបង្កើត-កាលវិភាគអ្នកគ្រប់គ្រង",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "កិច្ចព្រមព្រៀងការងារ-ដោយ-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "ក្របខ័ណ្ឌ-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "គន្លឹះទាំង៥របស់ក្រុម-google-ជោគជ័យ",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "គម្រោង",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "គុណតម្លៃរបស់យើង-ការងារនៅ-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "គោលការណ៍-ដោយ-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "គោលការណ៍មនុស្សពេញវ័យ-ដោយ-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "គ្រួសារ-ឬ-មិត្តរួមការងារ",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "ចំណងក្រុម",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "ច្បាប់នៃផ្លូវ-ដោយ-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "ច្បាប់មិនបានសរសេរនៃវិស្វកម្មនៅ-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "ច្បាប់មូលដ្ឋាន-ដោយ-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "ច្បាប់មូលដ្ឋាននៅ-tesla-ដោយ-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "ច្បាប់មូលដ្ឋានសម្រាប់ការប្រជុំប្រកបដោយប្រសិទ្ធភាព",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "ច្បាប់សាមញ្ញ១១-ដោយ-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "ដំបូន្មានការងារសូហ្វវែរ-ដោយ-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "ដំបូន្មាន១០១បន្ថែម-ដោយ-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "ទម្រង់កាលបរិច្ឆេទនិងម៉ោង",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "ទម្លាប់ទាំង៧របស់មនុស្សដែលមានប្រសិទ្ធភាពខ្ពស់",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "បញ្ជីត្រួតពិនិត្យការគ្រប់គ្រងវិស្វកម្ម",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "បញ្ជីត្រួតពិនិត្យការទទួលបុគ្គលិកថ្មី",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "បទដ្ឋានក្រុម-ដោយ-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "ពិធីការស្នូល-ដោយ-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "ព័ត៌មានសម្ងាត់ចូលប្រើ",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "ភាពល្អ",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "មតិត្រឡប់",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "មនុស្សគឺជាកញ្ចប់រួម",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "យុទ្ធសាស្ត្រកែលម្អការទំនាក់ទំនងនៅកន្លែងធ្វើការ",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "របៀបផ្ញើរបាយការណ៍វឌ្ឍនភាព",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "របៀបរៀបចំការងារនិងក្រុមនៅ-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "របៀបវារៈសម្រាប់មួយថ្ងៃ",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "វិស្វកម្មសូហ្វវែរនៅ-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "សញ្ញាដៃ",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "សញ្ញាបង្ហាញស្ថានភាព",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "សទ្ទានុក្រម",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "សុន្ទរកថា-dave-packard-ទៅកាន់អ្នកគ្រប់គ្រង-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "សុវត្ថិភាព",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "អ៊ីមែល",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "អ្នករួមចំណែកកូដបើកចំហដោយជាក់ស្តែង",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "អ្នកសហការ",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "ឧទាហរណ៍កិច្ចព្រមព្រៀងការងារក្រុម",
+				"peer": "992c21fadc6b2b473238248345091992"
+			}
+		]
+	},
+	"km-kh": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "ខ្មែរ - កម្ពុជា",
+		"pages": [
+			{
+				"slug": "កន្លែងរួម",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "ការគោរព",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "ការងារអសមកាល",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "ការចូលរួមគ្នាទៅវិញទៅមក",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "ការឆ្លុះបញ្ចាំង",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "ការជជែក",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "ការជួបគ្នាមួយទល់មួយ",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "ការតម្រង់ទិស",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "ការទំនាក់ទំនង",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "ការប្រជុំ",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "ការផ្ដោតអារម្មណ៍",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "ការពិភាក្សា",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "ការសម្រេចចិត្តល្បឿនលឿន-ដោយ-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "ការអនុវត្តគ្រប់គ្រងគម្រោង-ដោយ-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "កាលវិភាគ",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "កាលវិភាគអ្នកបង្កើត-កាលវិភាគអ្នកគ្រប់គ្រង",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "កិច្ចព្រមព្រៀងការងារ-ដោយ-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "ក្របខ័ណ្ឌ-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "គន្លឹះទាំង៥របស់ក្រុម-google-ជោគជ័យ",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "គម្រោង",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "គុណតម្លៃរបស់យើង-ការងារនៅ-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "គោលការណ៍-ដោយ-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "គោលការណ៍មនុស្សពេញវ័យ-ដោយ-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "គ្រួសារ-ឬ-មិត្តរួមការងារ",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "ចំណងក្រុម",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "ច្បាប់នៃផ្លូវ-ដោយ-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "ច្បាប់មិនបានសរសេរនៃវិស្វកម្មនៅ-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "ច្បាប់មូលដ្ឋាន-ដោយ-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "ច្បាប់មូលដ្ឋាននៅ-tesla-ដោយ-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "ច្បាប់មូលដ្ឋានសម្រាប់ការប្រជុំប្រកបដោយប្រសិទ្ធភាព",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "ច្បាប់សាមញ្ញ១១-ដោយ-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "ដំបូន្មានការងារសូហ្វវែរ-ដោយ-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "ដំបូន្មាន១០១បន្ថែម-ដោយ-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "ទម្រង់កាលបរិច្ឆេទនិងម៉ោង",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "ទម្លាប់ទាំង៧របស់មនុស្សដែលមានប្រសិទ្ធភាពខ្ពស់",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "បញ្ជីត្រួតពិនិត្យការគ្រប់គ្រងវិស្វកម្ម",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "បញ្ជីត្រួតពិនិត្យការទទួលបុគ្គលិកថ្មី",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "បទដ្ឋានក្រុម-ដោយ-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "ពិធីការស្នូល-ដោយ-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "ព័ត៌មានសម្ងាត់ចូលប្រើ",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "ភាពល្អ",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "មតិត្រឡប់",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "មនុស្សគឺជាកញ្ចប់រួម",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "យុទ្ធសាស្ត្រកែលម្អការទំនាក់ទំនងនៅកន្លែងធ្វើការ",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "របៀបផ្ញើរបាយការណ៍វឌ្ឍនភាព",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "របៀបរៀបចំការងារនិងក្រុមនៅ-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "របៀបវារៈសម្រាប់មួយថ្ងៃ",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "វិស្វកម្មសូហ្វវែរនៅ-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "សញ្ញាដៃ",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "សញ្ញាបង្ហាញស្ថានភាព",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "សទ្ទានុក្រម",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "សុន្ទរកថា-dave-packard-ទៅកាន់អ្នកគ្រប់គ្រង-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "សុវត្ថិភាព",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "អ៊ីមែល",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "អ្នករួមចំណែកកូដបើកចំហដោយជាក់ស្តែង",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "អ្នកសហការ",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "ឧទាហរណ៍កិច្ចព្រមព្រៀងការងារក្រុម",
+				"peer": "992c21fadc6b2b473238248345091992"
+			}
+		]
+	},
 	"kn-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "ಕನ್ನಡ",
@@ -15443,6 +18017,474 @@
 			}
 		]
 	},
+	"kw-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Kernewek",
+		"pages": [
+			{
+				"slug": "101-konsel-moy-gans-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-reolys-es-gans-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "agan-talvosow-pandr-yw-ober-dhe-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "an-7-usadow-a-dus-uhel-effeythus",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "an-kevroher-pragmatek-fenten-ygor",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "an-lahys-anskrifys-a-ynjynnans-dhe-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "an-protokolyow-kres-gans-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "an-pymp-alwhedh-dhe-vagas-google-sewenys",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "areth-dave-packard-dhe-vistrysi-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "argh",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "arwodhow-dorn",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "asynkronek",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "dadhlow",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "daghter",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "dysklosyoryon-studh",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "ebost",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "ensampel-ynkres-ober-bagas-gans-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "fatel-dhe-dhannvon-nowodhow-avonsyans-gans-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "fatel-dhe-strechys-agan-ober-ha-bagasow-dhe-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "fog",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "furvow-dydhyas-ha-termyn",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "geryor",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "gwrians-dewisyow-ruth-uhel-gans-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "gwryansow",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "kehevelyans",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "kescows",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "kesoberysi",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "kesrann",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "kevrenn-bagas",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "konsel-ober-medhelweyth-gans-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "kuntellyow",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "kyfleythow",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "normow-bagas-gans-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "pennreolys-gans-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "pennreolys-tus-brassa-gans-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "reolys-an-fordh-gans-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "reolys-selys-dhe-tesla-gans-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "reolys-selys-gans-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "reolys-selys-rag-kuntellyow-effeythus-gans-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "rol-dhe-dhallethyans-gans-employmenthero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "rol-gwithoryon-rol-mistrysi-gans-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "rol-wruthyl-reyth-ynjynnans-gans-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "rolyans-rag-dydh-a-skonyow",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "rolyow",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "sawder",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "skaffolt-skaldys-a-ujeth-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "spasow-kesrannys",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "strateji-dhe-wellhe-kehevelyans-yn-gwaith-gans-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "ters-dhe-dre",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "teylu-po-kesoberysi",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "tus-yw-pakkyow-kowal-gans-steve-jobs",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "tybyans",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "unn-ha-unn",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "usadow-rewl-gwryansow-gans-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "ynjynnans-medhelweyth-dhe-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "ynkleudhans",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "ynkresyow-ober-gans-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			}
+		]
+	},
+	"kw-gb": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Kernewek - Breten Veur",
+		"pages": [
+			{
+				"slug": "101-konsel-moy-gans-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-reolys-es-gans-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "agan-talvosow-pandr-yw-ober-dhe-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "an-7-usadow-a-dus-uhel-effeythus",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "an-kevroher-pragmatek-fenten-ygor",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "an-lahys-anskrifys-a-ynjynnans-dhe-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "an-protokolyow-kres-gans-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "an-pymp-alwhedh-dhe-vagas-google-sewenys",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "areth-dave-packard-dhe-vistrysi-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "argh",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "arwodhow-dorn",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "asynkronek",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "dadhlow",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "daghter",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "dysklosyoryon-studh",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "ebost",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "ensampel-ynkres-ober-bagas-gans-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "fatel-dhe-dhannvon-nowodhow-avonsyans-gans-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "fatel-dhe-strechys-agan-ober-ha-bagasow-dhe-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "fog",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "furvow-dydhyas-ha-termyn",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "geryor",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "gwrians-dewisyow-ruth-uhel-gans-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "gwryansow",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "kehevelyans",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "kescows",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "kesoberysi",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "kesrann",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "kevrenn-bagas",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "konsel-ober-medhelweyth-gans-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "kuntellyow",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "kyfleythow",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "normow-bagas-gans-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "pennreolys-gans-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "pennreolys-tus-brassa-gans-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "reolys-an-fordh-gans-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "reolys-selys-dhe-tesla-gans-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "reolys-selys-gans-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "reolys-selys-rag-kuntellyow-effeythus-gans-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "rol-dhe-dhallethyans-gans-employmenthero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "rol-gwithoryon-rol-mistrysi-gans-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "rol-wruthyl-reyth-ynjynnans-gans-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "rolyans-rag-dydh-a-skonyow",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "rolyow",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "sawder",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "skaffolt-skaldys-a-ujeth-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "spasow-kesrannys",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "strateji-dhe-wellhe-kehevelyans-yn-gwaith-gans-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "ters-dhe-dre",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "teylu-po-kesoberysi",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "tus-yw-pakkyow-kowal-gans-steve-jobs",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "tybyans",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "unn-ha-unn",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "usadow-rewl-gwryansow-gans-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "ynjynnans-medhelweyth-dhe-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "ynkleudhans",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "ynkresyow-ober-gans-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			}
+		]
+	},
 	"lb-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "Lëtzebuergesch",
@@ -15908,6 +18950,474 @@
 			{
 				"slug": "zougangsdaten",
 				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			}
+		]
+	},
+	"lo-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "ລາວ",
+		"pages": [
+			{
+				"slug": "101-ຄຳແນະນຳເພີ່ມເຕີມ-ໂດຍ-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-ກົດງ່າຍໆ-ໂດຍ-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "ກອງປະຊຸມ",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "ກອບວຽກ-agile-ຂະໜາດໃຫຍ່-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "ການຕັດສິນໃຈຄວາມໄວສູງ-ໂດຍ-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "ການຕຶກຕອງ",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "ການປະຕິບັດການຈັດການໂຄງການ-ໂດຍ-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "ການປຶກສາຫາລື",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "ການມີສ່ວນຮ່ວມເຊິ່ງກັນແລະກັນ",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "ການສື່ສານ",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "ການສຸມໃຈ",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "ການສົນທະນາ",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "ການສ້າງຄວາມສາມັກຄີ",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "ການແນະນຳ",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "ກົດຂອງຖະໜົນ-ໂດຍ-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "ກົດທີ່ບໍ່ໄດ້ຂຽນຂອງວິສະວະກຳທີ່-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "ກົດພື້ນຖານ-ໂດຍ-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "ກົດພື້ນຖານທີ່-tesla-ໂດຍ-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "ກົດພື້ນຖານສຳລັບກອງປະຊຸມທີ່ມີປະສິດທິພາບ-ໂດຍ-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "ຂໍ້ຕົກລົງການເຮັດວຽກ-ໂດຍ-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "ຂໍ້ມູນຢັ້ງຢືນຕົວຕົນ",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "ຄວາມດີ",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "ຄວາມປອດໄພ",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "ຄວາມເຄົາລົບ",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "ຄອບຄົວຫຼືເພື່ອນຮ່ວມງານ",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "ຄຳຕິຊົມ",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "ຄຳປາໄສຂອງ-dave-packard-ເຖິງຜູ້ຈັດການ-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "ຄຳສັບ",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "ຄຳແນະນຳການເຮັດວຽກຊອບແວ-ໂດຍ-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "ຄຸນຄ່າຂອງເຮົາ-ການເຮັດວຽກທີ່-zoe-ໝາຍເຖິງຫຍັງ",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "ຄົນແມ່ນຊຸດລວມ-ໂດຍ-steve-jobs",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "ຍຸດທະສາດປັບປຸງການສື່ສານໃນບ່ອນເຮັດວຽກ-ໂດຍ-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "ຕາຕະລາງຜູ້ສ້າງ-ຕາຕະລາງຜູ້ຈັດການ-ໂດຍ-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "ຕາຕະລາງເວລາ",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "ຕົວຊີ້ບອກສະຖານະ",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "ຕົວຢ່າງຂໍ້ຕົກລົງການເຮັດວຽກຂອງທີມ-ໂດຍ-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "ນິໄສ-7-ຢ່າງຂອງຄົນທີ່ມີປະສິດທິພາບສູງ",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "ບໍ່ພ້ອມກັນ",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "ຜູ້ຮ່ວມພັດທະນາໂອເພນຊອດແບບປະຕິບັດຈິງ",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "ຜູ້ຮ່ວມມື",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "ພື້ນທີ່ຮ່ວມກັນ",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "ມາດຕະຖານທີມ-ໂດຍ-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "ລາຍການກວດສອບການຈັດການວິສະວະກຳ-ໂດຍ-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "ລາຍການກວດສອບການຕ້ອນຮັບພະນັກງານໃໝ່-ໂດຍ-employmenthero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "ວາລະສຳລັບໜຶ່ງມື້ຂອງກອງປະຊຸມ",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "ວິທີທີ່ເຮົາຈັດໂຄງສ້າງວຽກແລະທີມທີ່-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "ວິທີສົ່ງການອັບເດດຄວາມຄືບໜ້າ-ໂດຍ-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "ວິສະວະກຳຊອບແວທີ່-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "ສັນຍານມື",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "ຫຼັກການ-ໂດຍ-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "ຫຼັກການຜູ້ໃຫຍ່-ໂດຍ-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "ຫ້າກຸນແຈສູ່ທີມ-google-ທີ່ປະສົບຜົນສຳເລັດ",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "ອີເມວ",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "ຮູບແບບວັນທີເວລາ",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "ໂຄງການ",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "ໂປຣໂຕຄອນຫຼັກ-ໂດຍ-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "ໜຶ່ງຕໍ່ໜຶ່ງ",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			}
+		]
+	},
+	"lo-la": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "ລາວ - ລາວ",
+		"pages": [
+			{
+				"slug": "101-ຄຳແນະນຳເພີ່ມເຕີມ-ໂດຍ-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-ກົດງ່າຍໆ-ໂດຍ-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "ກອງປະຊຸມ",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "ກອບວຽກ-agile-ຂະໜາດໃຫຍ່-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "ການຕັດສິນໃຈຄວາມໄວສູງ-ໂດຍ-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "ການຕຶກຕອງ",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "ການປະຕິບັດການຈັດການໂຄງການ-ໂດຍ-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "ການປຶກສາຫາລື",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "ການມີສ່ວນຮ່ວມເຊິ່ງກັນແລະກັນ",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "ການສື່ສານ",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "ການສຸມໃຈ",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "ການສົນທະນາ",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "ການສ້າງຄວາມສາມັກຄີ",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "ການແນະນຳ",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "ກົດຂອງຖະໜົນ-ໂດຍ-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "ກົດທີ່ບໍ່ໄດ້ຂຽນຂອງວິສະວະກຳທີ່-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "ກົດພື້ນຖານ-ໂດຍ-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "ກົດພື້ນຖານທີ່-tesla-ໂດຍ-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "ກົດພື້ນຖານສຳລັບກອງປະຊຸມທີ່ມີປະສິດທິພາບ-ໂດຍ-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "ຂໍ້ຕົກລົງການເຮັດວຽກ-ໂດຍ-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "ຂໍ້ມູນຢັ້ງຢືນຕົວຕົນ",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "ຄວາມດີ",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "ຄວາມປອດໄພ",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "ຄວາມເຄົາລົບ",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "ຄອບຄົວຫຼືເພື່ອນຮ່ວມງານ",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "ຄຳຕິຊົມ",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "ຄຳປາໄສຂອງ-dave-packard-ເຖິງຜູ້ຈັດການ-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "ຄຳສັບ",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "ຄຳແນະນຳການເຮັດວຽກຊອບແວ-ໂດຍ-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "ຄຸນຄ່າຂອງເຮົາ-ການເຮັດວຽກທີ່-zoe-ໝາຍເຖິງຫຍັງ",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "ຄົນແມ່ນຊຸດລວມ-ໂດຍ-steve-jobs",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "ຍຸດທະສາດປັບປຸງການສື່ສານໃນບ່ອນເຮັດວຽກ-ໂດຍ-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "ຕາຕະລາງຜູ້ສ້າງ-ຕາຕະລາງຜູ້ຈັດການ-ໂດຍ-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "ຕາຕະລາງເວລາ",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "ຕົວຊີ້ບອກສະຖານະ",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "ຕົວຢ່າງຂໍ້ຕົກລົງການເຮັດວຽກຂອງທີມ-ໂດຍ-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "ນິໄສ-7-ຢ່າງຂອງຄົນທີ່ມີປະສິດທິພາບສູງ",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "ບໍ່ພ້ອມກັນ",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "ຜູ້ຮ່ວມພັດທະນາໂອເພນຊອດແບບປະຕິບັດຈິງ",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "ຜູ້ຮ່ວມມື",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "ພື້ນທີ່ຮ່ວມກັນ",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "ມາດຕະຖານທີມ-ໂດຍ-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "ລາຍການກວດສອບການຈັດການວິສະວະກຳ-ໂດຍ-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "ລາຍການກວດສອບການຕ້ອນຮັບພະນັກງານໃໝ່-ໂດຍ-employmenthero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "ວາລະສຳລັບໜຶ່ງມື້ຂອງກອງປະຊຸມ",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "ວິທີທີ່ເຮົາຈັດໂຄງສ້າງວຽກແລະທີມທີ່-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "ວິທີສົ່ງການອັບເດດຄວາມຄືບໜ້າ-ໂດຍ-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "ວິສະວະກຳຊອບແວທີ່-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "ສັນຍານມື",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "ຫຼັກການ-ໂດຍ-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "ຫຼັກການຜູ້ໃຫຍ່-ໂດຍ-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "ຫ້າກຸນແຈສູ່ທີມ-google-ທີ່ປະສົບຜົນສຳເລັດ",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "ອີເມວ",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "ຮູບແບບວັນທີເວລາ",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "ໂຄງການ",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "ໂປຣໂຕຄອນຫຼັກ-ໂດຍ-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "ໜຶ່ງຕໍ່ໜຶ່ງ",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
 			}
 		]
 	},
@@ -17315,6 +20825,240 @@
 			}
 		]
 	},
+	"ms-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Bahasa Melayu",
+		"pages": [
+			{
+				"slug": "101-nasihat-tambahan-daripada-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-peraturan-mudah-daripada-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "7-tabiat-orang-yang-sangat-berkesan",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "agenda-untuk-sehari-penuh-sesi",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "amalan-pengurusan-projek-daripada-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "cara-kami-menyusun-kerja-dan-pasukan-di-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "cara-menghantar-kemas-kini-kemajuan-daripada-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "contoh-perjanjian-kerja-pasukan-daripada-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "e-mel",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "format-tarikh-dan-masa",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "glosari",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "hormat",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "isyarat-tangan",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "jadual",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "jadual-pembuat-jadual-pengurus-daripada-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "kebaikan",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "kejuruteraan-perisian-di-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "keluarga-atau-rakan-sekerja",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "keselamatan",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "komunikasi",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "kredensial",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "lima-kunci-kejayaan-pasukan-google",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "maklum-balas",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "manusia-datang-sebagai-satu-pakej-daripada-steve-jobs-dan-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "membuat-keputusan-berkelajuan-tinggi-oleh-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "mesyuarat",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "nasihat-kerja-perisian-daripada-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "nilai-kami-maksud-bekerja-di-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "norma-pasukan-daripada-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "orientasi",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "pengeratan-hubungan",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "penunjuk-status",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "penyertaan-bersama",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "penyumbang-sumber-terbuka-yang-pragmatik",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "peraturan-asas-daripada-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "peraturan-asas-di-tesla-daripada-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "peraturan-asas-untuk-mesyuarat-berkesan-daripada-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "peraturan-jalan-raya-daripada-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "perbincangan",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "perjanjian-kerja-daripada-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "perjumpaan-empat-mata",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "prinsip-daripada-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "prinsip-orang-dewasa-daripada-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "projek",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "protokol-teras-daripada-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "rakan-kerjasama",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "rangka-kerja-agile-berskala-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "refleksi",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "ruang-bersama",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "sembang",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "senarai-semak-penerimaan-dan-induksi-pekerja-daripada-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "senarai-semak-pengurusan-kejuruteraan-daripada-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "strategi-menambah-baik-komunikasi-di-tempat-kerja-daripada-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "tak-segerak",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "tumpuan",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "ucapan-dave-packard-kepada-pengurus-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "undang-undang-tidak-bertulis-kejuruteraan-di-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			}
+		]
+	},
 	"mt-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "Malti",
@@ -17783,9 +21527,711 @@
 			}
 		]
 	},
+	"nb-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Norsk bokmål",
+		"pages": [
+			{
+				"slug": "101-flere-rad-av-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-enkle-regler-av-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "agenda-for-en-dag-med-okter",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "asynkront",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "chat",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "dato-og-tidsformater",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packards-tale-til-hewlett-packard-ledere",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "de-7-vanene-til-svaert-effektive-mennesker",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "de-fem-noklene-til-et-vellykket-google-team",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "de-uskrevne-lovene-for-ingeniorarbeid-hos-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "den-pragmatiske-open-source-bidragsyteren",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "diskusjoner",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "e-post",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "eksempel-pa-samarbeidsavtale-for-team-av-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "en-til-en-samtaler",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "familie-eller-kolleger",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "fellesomrader",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "fokus",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "gjensidighet",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "godhet",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "grunnregler-av-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "grunnregler-for-effektive-moter-av-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "handtegn",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "introduksjon",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "kjerneprotokollene-av-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "kjoreregler-hos-tesla-av-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "kommunikasjon",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "mennesker-er-pakkelosninger-av-steve-jobs-og-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "moter",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "ordliste",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "paloggingsinformasjon",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "praksiser-for-prosjektledelse-av-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "prinsipper-av-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "programvareutvikling-hos-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "prosjekter",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "rad-for-programvarearbeid-av-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "raske-beslutninger-av-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "refleksjon",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "respekt",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "samarbeidsavtaler-av-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "samarbeidspartnere",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "sikkerhet",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "sjekkliste-for-onboarding-og-introduksjon-av-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "sjekkliste-for-teknisk-ledelse-av-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "skaperens-timeplan-sjefens-timeplan-av-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "slik-organiserer-vi-arbeidet-og-teamene-vare-hos-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "slik-sender-du-statusoppdateringer-av-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "statusindikatorer",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "strategier-for-bedre-kommunikasjon-pa-arbeidsplassen-av-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "teambygging",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "teamnormer-av-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "tilbakemelding",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "timeplaner",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "vare-verdier-hva-det-vil-si-a-jobbe-hos-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "veiens-regler-av-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "voksenprinsipper-av-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			}
+		]
+	},
+	"nb-no": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Norsk bokmål - Norge",
+		"pages": [
+			{
+				"slug": "101-flere-rad-av-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-enkle-regler-av-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "agenda-for-en-dag-med-okter",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "asynkront",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "chat",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "dato-og-tidsformater",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packards-tale-til-hewlett-packard-ledere",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "de-7-vanene-til-svaert-effektive-mennesker",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "de-fem-noklene-til-et-vellykket-google-team",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "de-uskrevne-lovene-for-ingeniorarbeid-hos-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "den-pragmatiske-open-source-bidragsyteren",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "diskusjoner",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "e-post",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "eksempel-pa-samarbeidsavtale-for-team-av-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "en-til-en-samtaler",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "familie-eller-kolleger",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "fellesomrader",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "fokus",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "gjensidighet",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "godhet",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "grunnregler-av-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "grunnregler-for-effektive-moter-av-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "handtegn",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "introduksjon",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "kjerneprotokollene-av-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "kjoreregler-hos-tesla-av-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "kommunikasjon",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "mennesker-er-pakkelosninger-av-steve-jobs-og-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "moter",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "ordliste",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "paloggingsinformasjon",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "praksiser-for-prosjektledelse-av-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "prinsipper-av-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "programvareutvikling-hos-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "prosjekter",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "rad-for-programvarearbeid-av-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "raske-beslutninger-av-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "refleksjon",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "respekt",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "samarbeidsavtaler-av-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "samarbeidspartnere",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "sikkerhet",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "sjekkliste-for-onboarding-og-introduksjon-av-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "sjekkliste-for-teknisk-ledelse-av-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "skaperens-timeplan-sjefens-timeplan-av-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "slik-organiserer-vi-arbeidet-og-teamene-vare-hos-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "slik-sender-du-statusoppdateringer-av-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "statusindikatorer",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "strategier-for-bedre-kommunikasjon-pa-arbeidsplassen-av-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "teambygging",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "teamnormer-av-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "tilbakemelding",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "timeplaner",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "vare-verdier-hva-det-vil-si-a-jobbe-hos-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "veiens-regler-av-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "voksenprinsipper-av-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			}
+		]
+	},
 	"nl-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "Nederlands",
+		"pages": [
+			{
+				"slug": "101-aanvullende-adviezen-van-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-eenvoudige-regels-van-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "agenda-voor-een-dag-met-sessies",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "asynchroon",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "besluitvorming-met-hoge-snelheid-door-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "chat",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "checklist-voor-engineeringmanagement-door-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "communicatie",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "datum-en-tijdnotaties",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packard-toespraak-tot-hewlett-packard-managers",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "de-7-gewoonten-van-zeer-effectieve-mensen",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "de-kernprotocollen-van-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "de-ongeschreven-wetten-van-engineering-bij-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "de-pragmatische-open-source-bijdrager",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "de-vijf-sleutels-tot-een-succesvol-google-team",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "discussies",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "e-mail",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "een-op-een",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "familie-of-collega-s",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "feedback",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "focus",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "gebarentaal",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "gedeelde-ruimtes",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "goedheid",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "hoe-we-ons-werk-en-teams-structureren-bij-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "inloggegevens",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "makers-rooster-managers-rooster-door-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "mensen-zijn-pakketdeals-door-steve-jobs-en-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "onboarding-en-inwerkchecklist-door-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "onze-waarden-wat-het-betekent-om-bij-zoe-te-werken",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "orientatie",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "principes-door-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "projecten",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "projectmanagementpraktijken-door-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "reflectie",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "respect",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "roosters",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "samenwerkingspartners",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "software-engineering-bij-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "software-werkadvies-door-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "spelregels-bij-tesla-door-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "spelregels-door-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "spelregels-van-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "spelregels-voor-effectieve-vergaderingen-door-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "statusindicatoren",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "strategieen-om-communicatie-op-de-werkvloer-te-verbeteren-door-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "teambuilding",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "teamnormen-door-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "veiligheid",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "vergaderingen",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "volwassen-principes-door-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "voorbeeld-team-werkafspraken-door-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "voortgangsupdates-versturen-door-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "wederkerig",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "werkafspraken-door-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "woordenlijst",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			}
+		]
+	},
+	"nl-be": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Nederlands - België",
 		"pages": [
 			{
 				"slug": "101-aanvullende-adviezen-van-kevin-kelly",
@@ -18248,6 +22694,474 @@
 			{
 				"slug": "woordenlijst",
 				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			}
+		]
+	},
+	"no-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Norsk",
+		"pages": [
+			{
+				"slug": "101-flere-rad-av-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-enkle-regler-av-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "agenda-for-en-dag-med-okter",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "asynkront",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "chat",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "dato-og-tidsformater",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packards-tale-til-hewlett-packard-ledere",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "de-7-vanene-til-svaert-effektive-mennesker",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "de-fem-noklene-til-et-vellykket-google-team",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "de-uskrevne-lovene-for-ingeniorarbeid-hos-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "den-pragmatiske-open-source-bidragsyteren",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "diskusjoner",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "e-post",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "eksempel-pa-samarbeidsavtale-for-team-av-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "en-til-en-samtaler",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "familie-eller-kolleger",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "fellesomrader",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "fokus",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "gjensidighet",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "godhet",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "grunnregler-av-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "grunnregler-for-effektive-moter-av-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "handtegn",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "introduksjon",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "kjerneprotokollene-av-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "kjoreregler-hos-tesla-av-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "kommunikasjon",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "mennesker-er-pakkelosninger-av-steve-jobs-og-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "moter",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "ordliste",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "paloggingsinformasjon",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "praksiser-for-prosjektledelse-av-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "prinsipper-av-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "programvareutvikling-hos-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "prosjekter",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "rad-for-programvarearbeid-av-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "raske-beslutninger-av-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "refleksjon",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "respekt",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "samarbeidsavtaler-av-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "samarbeidspartnere",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "sikkerhet",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "sjekkliste-for-onboarding-og-introduksjon-av-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "sjekkliste-for-teknisk-ledelse-av-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "skaperens-timeplan-sjefens-timeplan-av-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "slik-organiserer-vi-arbeidet-og-teamene-vare-hos-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "slik-sender-du-statusoppdateringer-av-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "statusindikatorer",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "strategier-for-bedre-kommunikasjon-pa-arbeidsplassen-av-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "teambygging",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "teamnormer-av-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "tilbakemelding",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "timeplaner",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "vare-verdier-hva-det-vil-si-a-jobbe-hos-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "veiens-regler-av-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "voksenprinsipper-av-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			}
+		]
+	},
+	"no-no": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Norsk - Norge",
+		"pages": [
+			{
+				"slug": "101-flere-rad-av-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-enkle-regler-av-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "agenda-for-en-dag-med-okter",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "asynkront",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "chat",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "dato-og-tidsformater",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "dave-packards-tale-til-hewlett-packard-ledere",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "de-7-vanene-til-svaert-effektive-mennesker",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "de-fem-noklene-til-et-vellykket-google-team",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "de-uskrevne-lovene-for-ingeniorarbeid-hos-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "den-pragmatiske-open-source-bidragsyteren",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "diskusjoner",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "e-post",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "eksempel-pa-samarbeidsavtale-for-team-av-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "en-til-en-samtaler",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "familie-eller-kolleger",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "fellesomrader",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "fokus",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "gjensidighet",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "godhet",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "grunnregler-av-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "grunnregler-for-effektive-moter-av-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "handtegn",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "introduksjon",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "kjerneprotokollene-av-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "kjoreregler-hos-tesla-av-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "kommunikasjon",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "mennesker-er-pakkelosninger-av-steve-jobs-og-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "moter",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "ordliste",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "paloggingsinformasjon",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "praksiser-for-prosjektledelse-av-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "prinsipper-av-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "programvareutvikling-hos-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "prosjekter",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "rad-for-programvarearbeid-av-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "raske-beslutninger-av-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "refleksjon",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "respekt",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "samarbeidsavtaler-av-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "samarbeidspartnere",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "scaled-agile-framework-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "sikkerhet",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "sjekkliste-for-onboarding-og-introduksjon-av-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "sjekkliste-for-teknisk-ledelse-av-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "skaperens-timeplan-sjefens-timeplan-av-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "slik-organiserer-vi-arbeidet-og-teamene-vare-hos-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "slik-sender-du-statusoppdateringer-av-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "statusindikatorer",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "strategier-for-bedre-kommunikasjon-pa-arbeidsplassen-av-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "teambygging",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "teamnormer-av-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "tilbakemelding",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "timeplaner",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "vare-verdier-hva-det-vil-si-a-jobbe-hos-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "veiens-regler-av-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "voksenprinsipper-av-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
 			}
 		]
 	},
@@ -22697,6 +27611,474 @@
 			}
 		]
 	},
+	"sw-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Kiswahili",
+		"pages": [
+			{
+				"slug": "ajenda-ya-siku-ya-vikao",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "barua-pepe",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "desturi-za-timu-za-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "faharasa",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "familia-au-wafanyakazi-wenza",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "funguo-tano-za-timu-yenye-mafanikio-ya-google",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "gumzo",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "heshima",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "hotuba-ya-dave-packard-kwa-mameneja-wa-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "ishara-za-mikono",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "itifaki-za-msingi-za-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "jinsi-tunavyopanga-kazi-na-timu-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "jinsi-ya-kutuma-taarifa-za-maendeleo-za-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "kanuni-11-rahisi-za-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "kanuni-za-barabarani-za-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "kanuni-za-mikutano-yenye-ufanisi-za-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "kanuni-za-msingi-za-tesla-za-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "kanuni-za-msingi-za-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "kanuni-za-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "kanuni-za-utu-uzima-za-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "kazi-bila-kusubiriana",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "kufanya-maamuzi-kwa-kasi-ya-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "kujenga-mshikamano",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "maadili-yetu-maana-ya-kufanya-kazi-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "maeneo-ya-pamoja",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "majadiliano",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "makubaliano-ya-kazi-ya-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "mawasiliano",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "mazungumzo-ya-ana-kwa-ana",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "mbinu-za-usimamizi-wa-miradi-za-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "mchangiaji-wa-vitendo-wa-programu-huria",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "mfano-wa-makubaliano-ya-kazi-ya-timu-wa-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "mfumo-wa-agile-uliopanuliwa-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "mikakati-ya-kuboresha-mawasiliano-kazini-ya-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "mikutano",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "miradi",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "miundo-ya-tarehe-na-saa",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "mrejesho",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "orodha-ya-kupokea-wafanyakazi-wapya-ya-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "orodha-ya-ukaguzi-wa-usimamizi-wa-uhandisi-ya-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "ratiba",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "ratiba-ya-mtengenezaji-na-ratiba-ya-meneja-za-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "sheria-zisizoandikwa-za-uhandisi-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "tabia-7-za-watu-wenye-ufanisi-mkubwa",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "tafakari",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "uhandisi-wa-programu-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "umakini",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "usalama",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "ushauri-101-zaidi-wa-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "ushauri-wa-kazi-ya-programu-wa-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "ushiriki-wa-pamoja",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "utangulizi",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "viashiria-vya-hali",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "vitambulisho-vya-kuingia",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "washirika",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "watu-ni-furushi-kamili-za-steve-jobs-na-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "wema",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			}
+		]
+	},
+	"sw-tz": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Kiswahili - Tanzania",
+		"pages": [
+			{
+				"slug": "ajenda-ya-siku-ya-vikao",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "barua-pepe",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "desturi-za-timu-za-esther-derby",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "faharasa",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "familia-au-wafanyakazi-wenza",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "funguo-tano-za-timu-yenye-mafanikio-ya-google",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "gumzo",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "heshima",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "hotuba-ya-dave-packard-kwa-mameneja-wa-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "ishara-za-mikono",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "itifaki-za-msingi-za-mccarthy",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "jinsi-tunavyopanga-kazi-na-timu-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "jinsi-ya-kutuma-taarifa-za-maendeleo-za-slava-akhmechet",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "kanuni-11-rahisi-za-dave-packard",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "kanuni-za-barabarani-za-jerry-perenchio",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "kanuni-za-mikutano-yenye-ufanisi-za-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "kanuni-za-msingi-za-tesla-za-elon-musk",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "kanuni-za-msingi-za-tree-bressen",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "kanuni-za-nabeel-s-qureshi",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "kanuni-za-utu-uzima-za-john-perry-barlow",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "kazi-bila-kusubiriana",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "kufanya-maamuzi-kwa-kasi-ya-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "kujenga-mshikamano",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "maadili-yetu-maana-ya-kufanya-kazi-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "maeneo-ya-pamoja",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "majadiliano",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "makubaliano-ya-kazi-ya-jane-haskell",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "mawasiliano",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "mazungumzo-ya-ana-kwa-ana",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "mbinu-za-usimamizi-wa-miradi-za-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "mchangiaji-wa-vitendo-wa-programu-huria",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "mfano-wa-makubaliano-ya-kazi-ya-timu-wa-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "mfumo-wa-agile-uliopanuliwa-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "mikakati-ya-kuboresha-mawasiliano-kazini-ya-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "mikutano",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "miradi",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "miundo-ya-tarehe-na-saa",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "mrejesho",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "orodha-ya-kupokea-wafanyakazi-wapya-ya-employme",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "orodha-ya-ukaguzi-wa-usimamizi-wa-uhandisi-ya-patrick-newman",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "ratiba",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "ratiba-ya-mtengenezaji-na-ratiba-ya-meneja-za-paul-graham",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "sheria-zisizoandikwa-za-uhandisi-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "tabia-7-za-watu-wenye-ufanisi-mkubwa",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "tafakari",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "uhandisi-wa-programu-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "umakini",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "usalama",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "ushauri-101-zaidi-wa-kevin-kelly",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "ushauri-wa-kazi-ya-programu-wa-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "ushiriki-wa-pamoja",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "utangulizi",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "viashiria-vya-hali",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "vitambulisho-vya-kuingia",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "washirika",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "watu-ni-furushi-kamili-za-steve-jobs-na-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "wema",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			}
+		]
+	},
 	"ta-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "தமிழ்",
@@ -25037,6 +30419,474 @@
 			}
 		]
 	},
+	"uk-001": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Українська",
+		"pages": [
+			{
+				"slug": "101-додаткова-порада-від-кевіна-келлі",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-простих-правил-від-дейва-паккарда",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "7-звичок-надзвичайно-ефективних-людей",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "асинхронність",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "безпека",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "взаємність",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "глосарій",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "доброта",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "електронна-пошта",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "жести",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "зворотний-зв-язок",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "згуртування",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "зосередженість",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "зустрічі-один-на-один",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "командні-норми-від-естер-дербі",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "комунікації",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "люди-це-пакетна-пропозиція-від-стіва-джобса-та-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "масштабований-agile-фреймворк-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "наради",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "наші-цінності-що-означає-працювати-в-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "неписані-закони-інженерії-в-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "обговорення",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "облікові-дані",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "орієнтування",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "основні-правила-в-tesla-від-ілона-маска",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "основні-правила-від-трі-брессен",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "основні-правила-ефективних-нарад-від-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "основні-протоколи-від-маккарті",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "п-ять-ключів-до-успішної-команди-google",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "повага",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "поради-щодо-роботи-над-пз-від-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "порядок-денний-на-день-сесій",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "правила-дороги-від-джеррі-перенчіо",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "прагматичний-учасник-open-source",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "практики-управління-проєктами-від-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "приклад-командної-робочої-угоди-від-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "принципи-від-набіла-с-куреші",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "принципи-дорослої-людини-від-джона-перрі-барлоу",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "програмна-інженерія-в-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "промова-дейва-паккарда-перед-менеджерами-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "проєкти",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "рефлексія",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "робочі-угоди-від-джейн-гаскелл",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "родина-чи-колеги",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "розклад-творця-розклад-менеджера-від-пола-грема",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "розклади",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "співпраця",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "спільні-простори",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "стратегії-покращення-комунікації-на-роботі-від-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "формати-дати-й-часу",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "чат",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "чек-лист-адаптації-та-введення-в-посаду-від-employmenthero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "чек-лист-інженерного-менеджменту-від-патріка-ньюмана",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "швидке-ухвалення-рішень-від-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "як-ми-організовуємо-роботу-та-команди-в-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "як-надсилати-звіти-про-поступ-від-слави-ахмечета",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "індикатори-стану",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			}
+		]
+	},
+	"uk-ua": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "Українська - Україна",
+		"pages": [
+			{
+				"slug": "101-додаткова-порада-від-кевіна-келлі",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "11-простих-правил-від-дейва-паккарда",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "7-звичок-надзвичайно-ефективних-людей",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "асинхронність",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "безпека",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "взаємність",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "глосарій",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "доброта",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "електронна-пошта",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "жести",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "зворотний-зв-язок",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "згуртування",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "зосередженість",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "зустрічі-один-на-один",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "командні-норми-від-естер-дербі",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "комунікації",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "люди-це-пакетна-пропозиція-від-стіва-джобса-та-terrible-software",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "масштабований-agile-фреймворк-safe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "наради",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "наші-цінності-що-означає-працювати-в-zoe",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "неписані-закони-інженерії-в-stedi",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "обговорення",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "облікові-дані",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "орієнтування",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "основні-правила-в-tesla-від-ілона-маска",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "основні-правила-від-трі-брессен",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "основні-правила-ефективних-нарад-від-get-the-picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "основні-протоколи-від-маккарті",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			},
+			{
+				"slug": "п-ять-ключів-до-успішної-команди-google",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "повага",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "поради-щодо-роботи-над-пз-від-cyranix",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "порядок-денний-на-день-сесій",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "правила-дороги-від-джеррі-перенчіо",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "прагматичний-учасник-open-source",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "практики-управління-проєктами-від-hackernews",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "приклад-командної-робочої-угоди-від-giffconstable",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "принципи-від-набіла-с-куреші",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "принципи-дорослої-людини-від-джона-перрі-барлоу",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "програмна-інженерія-в-google",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "промова-дейва-паккарда-перед-менеджерами-hewlett-packard",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "проєкти",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "рефлексія",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "робочі-угоди-від-джейн-гаскелл",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "родина-чи-колеги",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "розклад-творця-розклад-менеджера-від-пола-грема",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "розклади",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "співпраця",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "спільні-простори",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "стратегії-покращення-комунікації-на-роботі-від-calm-business",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "формати-дати-й-часу",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "чат",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "чек-лист-адаптації-та-введення-в-посаду-від-employmenthero",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "чек-лист-інженерного-менеджменту-від-патріка-ньюмана",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "швидке-ухвалення-рішень-від-amazon",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "як-ми-організовуємо-роботу-та-команди-в-basecamp",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "як-надсилати-звіти-про-поступ-від-слави-ахмечета",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "індикатори-стану",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			}
+		]
+	},
 	"ur-001": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "اردو",
@@ -27146,6 +32996,240 @@
 	"zh-cn": {
 		"peer": "d73870196207e012a9ef0e2e18c50df8",
 		"label": "中文 - 中国",
+		"pages": [
+			{
+				"slug": "Basecamp如何组织工作和团队",
+				"peer": "d69d29daf33de0a3bb8dd10426f68967"
+			},
+			{
+				"slug": "Calm-Business的改善职场沟通策略",
+				"peer": "747097eb11274d23248f7f54ba5c1935"
+			},
+			{
+				"slug": "Cyranix的软件工作建议",
+				"peer": "98627140e8f82f2d38cfdeacf2740428"
+			},
+			{
+				"slug": "Employment-Hero的入职与引导清单",
+				"peer": "a3b547cf1147b22bcbc1e992f4ab962b"
+			},
+			{
+				"slug": "Giff-Constable的团队工作协议示例",
+				"peer": "992c21fadc6b2b473238248345091992"
+			},
+			{
+				"slug": "Hacker-News的项目管理实践",
+				"peer": "91207d32504913f5a82360f2ee5f7836"
+			},
+			{
+				"slug": "Stedi的工程不成文法则",
+				"peer": "998265c76f400489b1972a6f20d3ca94"
+			},
+			{
+				"slug": "一天会议的议程",
+				"peer": "b724e0b1737375e35c547113a7465f4a"
+			},
+			{
+				"slug": "一对一",
+				"peer": "fdddc7a73730d90c7013e3813a52e38c"
+			},
+			{
+				"slug": "专注",
+				"peer": "ee9588be560d3467861c24d01883be8f"
+			},
+			{
+				"slug": "亚马逊的高速决策",
+				"peer": "3ddd5fb58d359ef3b144396aab96fd3a"
+			},
+			{
+				"slug": "会议",
+				"peer": "300900e485a64a7b01aebd1e6af02a91"
+			},
+			{
+				"slug": "保罗-格雷厄姆的创造者日程与管理者日程",
+				"peer": "45cfe754e6c6d6770e2d50ef2c2129fb"
+			},
+			{
+				"slug": "入职指引",
+				"peer": "1099127b908e724e61bdee34c192f7ba"
+			},
+			{
+				"slug": "共享空间",
+				"peer": "51c12211545f5b0239538bc3b7724836"
+			},
+			{
+				"slug": "凭据",
+				"peer": "7cfced3a872d95d48b4646eb2865e039"
+			},
+			{
+				"slug": "凯文-凯利的101条额外建议",
+				"peer": "af2f080542e434a7e0d03717396f8a52"
+			},
+			{
+				"slug": "务实的开源贡献者",
+				"peer": "ab6fe33bb9899ab62c21f50ece65ae3b"
+			},
+			{
+				"slug": "协作者",
+				"peer": "6c50a9e65737bb06315b1bd97220bf95"
+			},
+			{
+				"slug": "反思",
+				"peer": "3534448681a1f9b29dc32e52d48f1b42"
+			},
+			{
+				"slug": "反馈",
+				"peer": "cdd4fe01e62b64c878ac1d469351214b"
+			},
+			{
+				"slug": "史蒂夫-乔布斯谈人是一揽子交易",
+				"peer": "33addb02984e8c9446be14ad0d146b63"
+			},
+			{
+				"slug": "团队凝聚",
+				"peer": "f5bca7fa1f415e646d75ddd3a9aa7dc0"
+			},
+			{
+				"slug": "埃丝特-德比的团队规范",
+				"peer": "a9489822e01cdc0972630ae1114f28bc"
+			},
+			{
+				"slug": "埃隆-马斯克的特斯拉基本规则",
+				"peer": "6749493f0e2fd45107bc848bd4333fb8"
+			},
+			{
+				"slug": "安全",
+				"peer": "b26444d41baebcbedf73aec74df15f24"
+			},
+			{
+				"slug": "家人还是同事",
+				"peer": "aad9b4bcf908b02ee65a264e38ee82b4"
+			},
+			{
+				"slug": "尊重",
+				"peer": "5e09e61493dd7670b1b79d579e05471d"
+			},
+			{
+				"slug": "帕特里克-纽曼的工程管理清单",
+				"peer": "98b30abc0ad68d9b00beb7ac4367cabb"
+			},
+			{
+				"slug": "异步",
+				"peer": "ad9fde8e0477307f5db946e3ab6f587e"
+			},
+			{
+				"slug": "我们的价值观-在ZOE工作意味着什么",
+				"peer": "600690ce37638b1ccd5bb24de2f8f58e"
+			},
+			{
+				"slug": "戴夫-帕卡德对惠普经理的演讲",
+				"peer": "fe6bb92886050dfc41afcc11ca231e34"
+			},
+			{
+				"slug": "戴夫-帕卡德的11条简单规则",
+				"peer": "1d87a6f660e5a82c1332a170228c13fa"
+			},
+			{
+				"slug": "手势",
+				"peer": "c88fdac775fa4e22547d176f59891690"
+			},
+			{
+				"slug": "斯拉瓦-阿赫梅切特谈如何发送进度更新",
+				"peer": "c26625a86ff129184eee108a14a22e89"
+			},
+			{
+				"slug": "日期时间格式",
+				"peer": "027f6c265cf0621e5377df709d88456d"
+			},
+			{
+				"slug": "日程",
+				"peer": "bb892d69d8d01ce46c72fd0c7a5b309c"
+			},
+			{
+				"slug": "术语表",
+				"peer": "d2331f2e1d101c9a7d62b06c1c08af12"
+			},
+			{
+				"slug": "杰里-佩伦奇奥的行事规则",
+				"peer": "02aacfdeb633b676455432171ea0f28f"
+			},
+			{
+				"slug": "沟通",
+				"peer": "1775d0618644b0b384450cf48c2a3ea8"
+			},
+			{
+				"slug": "特里-布雷森的基本规则",
+				"peer": "12b522f38b49a7af1ffaf2903d241c8d"
+			},
+			{
+				"slug": "状态指示",
+				"peer": "ed9aaff281a74be8d927511e6154f8e8"
+			},
+			{
+				"slug": "电子邮件",
+				"peer": "11b1dade7dafa2a143a3c925ed453249"
+			},
+			{
+				"slug": "相互",
+				"peer": "8edaf3f3b7446a3f2cc0587ab3f3ca4b"
+			},
+			{
+				"slug": "简-哈斯克尔的工作协议",
+				"peer": "2351648c80bf37ae77a0a8e6998c164f"
+			},
+			{
+				"slug": "约翰-佩里-巴洛的成人准则",
+				"peer": "9d2ad386db163dd147166f83321540ec"
+			},
+			{
+				"slug": "纳比尔-S-库雷希的原则",
+				"peer": "f5743395512564288f7a89f454df6b69"
+			},
+			{
+				"slug": "美好",
+				"peer": "7212e0065118849ccaf5a968be0f2ce5"
+			},
+			{
+				"slug": "聊天",
+				"peer": "5370efc7fb207f070a5f26d6175c2b9d"
+			},
+			{
+				"slug": "规模化敏捷框架-SAFe",
+				"peer": "a3ebbaf566fc6210015e4c25593cc71c"
+			},
+			{
+				"slug": "讨论",
+				"peer": "dee7069aed5a4a282fedd498047b35d3"
+			},
+			{
+				"slug": "谷歌成功团队的五个关键",
+				"peer": "20ccf4589969bde1244cade44cd45767"
+			},
+			{
+				"slug": "谷歌的软件工程",
+				"peer": "ac501231f604e558381709af8d848364"
+			},
+			{
+				"slug": "项目",
+				"peer": "ff6f97b44bf43695d6429022684d520d"
+			},
+			{
+				"slug": "高效会议的基本规则-来自Get-The-Picture",
+				"peer": "d616e377b2a8edf3bc4911b1570c267d"
+			},
+			{
+				"slug": "高效能人士的七个习惯",
+				"peer": "86d780fac9df048694b5b29c3d7da090"
+			},
+			{
+				"slug": "麦卡锡的核心协议",
+				"peer": "a934a70ce2b492e244f55c16ac3ee52c"
+			}
+		]
+	},
+	"zh-th": {
+		"peer": "d73870196207e012a9ef0e2e18c50df8",
+		"label": "中文 - 泰国",
 		"pages": [
 			{
 				"slug": "Basecamp如何组织工作和团队",
