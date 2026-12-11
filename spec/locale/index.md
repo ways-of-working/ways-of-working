@@ -88,6 +88,7 @@ shared globally.
 | `ro-ro` | Romanian (Romania) | Complete; Romanian translation, ASCII slugs |
 | `nl-nl` | Dutch (Netherlands) | Complete; Dutch translation, ASCII slugs |
 | `cs-cz` | Czech (Czechia) | Complete; Czech translation, ASCII slugs |
+| `cs-001` | Czech (world) | Complete; copy of cs-cz |
 | `sv-se` | Swedish (Sweden) | Complete; Swedish translation, ASCII slugs |
 | `pt-pt` | Portuguese (Portugal) | Complete; European Portuguese translation, ASCII slugs |
 | `hu-hu` | Hungarian (Hungary) | Complete; Hungarian translation, ASCII slugs |
@@ -295,6 +296,7 @@ and slug matching accepts any characters except `/`.
 - ro-ro: Romanian in a neutral, respectful register, ASCII slugs.
 - nl-nl: Dutch in a neutral, respectful register, ASCII slugs.
 - cs-cz: Czech in a neutral, respectful register, ASCII slugs.
+- cs-001: same text as cs-cz.
 - sv-se: Swedish in a neutral, respectful register, ASCII slugs.
 - pt-pt: European Portuguese in a neutral, respectful register, ASCII slugs.
 - hu-hu: Hungarian in a neutral, respectful register, ASCII slugs.
