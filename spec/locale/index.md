@@ -97,6 +97,7 @@ shared globally.
 | `bg-bg` | Bulgarian (Bulgaria) | Complete |
 | `bg-001` | Bulgarian (world) | Complete; copy of bg-bg |
 | `da-dk` | Danish (Denmark) | Complete |
+| `da-001` | Danish (world) | Complete; copy of da-dk |
 | `sk-sk` | Slovak (Slovakia) | Complete |
 | `fr-be` | Français (Belgique) | Complete; copy of fr-fr |
 | `hr-hr` | Hrvatski | Complete |
@@ -305,6 +306,7 @@ and slug matching accepts any characters except `/`.
 - bg-bg: Cyrillic script slugs (NFC).
 - bg-001: same text as bg-bg.
 - da-dk: ASCII slugs with diacritics stripped (æ→ae, ø→o, å→a).
+- da-001: same text as da-dk.
 - sk-sk: ASCII slugs with diacritics stripped (š→s, č→c, ž→z, ľ→l, ô→o, vowels with acute→base).
 - fr-be: same text and accented slugs as fr-fr.
 - hr-hr: ASCII slugs with diacritics stripped (č→c, ć→c, š→s, ž→z, đ→d).
