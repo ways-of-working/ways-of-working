@@ -109,6 +109,7 @@ shared globally.
 | `lv-lv` | Latviešu | Complete |
 | `el-cy` | Greek (Cyprus) | Complete |
 | `lb-lu` | Luxembourgish | Complete |
+| `lb-001` | Luxembourgish (world) | Complete; copy of lb-lu |
 | `mt-mt` | Maltese | Complete |
 | `ga-ie` | Irish | Complete |
 | `ga-001` | Irish (world) | Complete; copy of ga-ie |
@@ -322,6 +323,7 @@ and slug matching accepts any characters except `/`.
 - lv-lv: ASCII slugs with diacritics stripped (ā→a, č→c, ē→e, ģ→g, ī→i, ķ→k, ļ→l, ņ→n, š→s, ū→u, ž→z).
 - el-cy: Greek script slugs (NFC, with tonos), shared with el-gr.
 - lb-lu: Latin script slugs, lowercase ASCII with diacritics stripped (ä→a, ë→e, é→e).
+- lb-001: same text as lb-lu.
 - mt-mt: Latin script slugs, lowercase ASCII with diacritics stripped (ċ→c, ġ→g, ħ→h, ż→z).
 - ga-ie: Latin script slugs, lowercase ASCII with fadas stripped (á→a, é→e, í→i, ó→o, ú→u).
 - ga-001: same text as ga-ie.
