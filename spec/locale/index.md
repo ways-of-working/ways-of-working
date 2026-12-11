@@ -124,6 +124,7 @@ shared globally.
 | `bho-in` | Bhojpuri (India) | Complete; Bhojpuri (India) translation |
 | `bho-001` | Bhojpuri (world) | Complete; copy of bho-in |
 | `jv-001` | Javanese (world) | Complete; Javanese translation, Latin ASCII slugs |
+| `pa-001` | Punjabi (world) | Complete; Punjabi translation, Gurmukhi slugs |
 
 Planned order for new locales: en-gb-oxendict.
 
@@ -349,6 +350,7 @@ and slug matching accepts any characters except `/`.
 - bho-in: Bhojpuri in Devanagari, addressing the reader as रउआ; Devanagari slugs (e.g. `बइठक`, `शब्दावली`).
 - bho-001: same text as bho-in.
 - jv-001: Javanese (Basa Jawa) in Latin script, ngoko alus addressing the reader as panjenengan; ASCII slugs (e.g. `rapat`, `glosarium`).
+- pa-001: Punjabi (ਪੰਜਾਬੀ) in Gurmukhi script, formal ਤੁਸੀਂ addressing the reader; Gurmukhi slugs (e.g. `ਮੀਟਿੰਗਾਂ`, `ਸ਼ਬਦਾਵਲੀ`).
 - en-gb-oxendict: en-gb with Oxford -ize (organize, realize), keeping -yse (analyse).
 
 Keep proper nouns as written, whatever the locale.
