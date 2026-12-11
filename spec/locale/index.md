@@ -108,6 +108,7 @@ shared globally.
 | `lt-001` | Lithuanian (world) | Complete; copy of lt-lt |
 | `sl-si` | Slovenščina | Complete |
 | `lv-lv` | Latviešu | Complete |
+| `lv-001` | Latvian (world) | Complete; copy of lv-lv |
 | `el-cy` | Greek (Cyprus) | Complete |
 | `lb-lu` | Luxembourgish | Complete |
 | `lb-001` | Luxembourgish (world) | Complete; copy of lb-lu |
@@ -323,6 +324,7 @@ and slug matching accepts any characters except `/`.
 - lt-001: same text as lt-lt.
 - sl-si: ASCII slugs with diacritics stripped (č→c, š→s, ž→z).
 - lv-lv: ASCII slugs with diacritics stripped (ā→a, č→c, ē→e, ģ→g, ī→i, ķ→k, ļ→l, ņ→n, š→s, ū→u, ž→z).
+- lv-001: same text as lv-lv.
 - el-cy: Greek script slugs (NFC, with tonos), shared with el-gr.
 - lb-lu: Latin script slugs, lowercase ASCII with diacritics stripped (ä→a, ë→e, é→e).
 - lb-001: same text as lb-lu.
