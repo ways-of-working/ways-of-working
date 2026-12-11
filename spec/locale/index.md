@@ -102,6 +102,7 @@ shared globally.
 | `sk-sk` | Slovak (Slovakia) | Complete |
 | `fr-be` | Français (Belgique) | Complete; copy of fr-fr |
 | `hr-hr` | Hrvatski | Complete |
+| `hr-001` | Croatian (world) | Complete; copy of hr-hr |
 | `lt-lt` | Lietuvių | Complete |
 | `sl-si` | Slovenščina | Complete |
 | `lv-lv` | Latviešu | Complete |
@@ -313,6 +314,7 @@ and slug matching accepts any characters except `/`.
 - sk-sk: ASCII slugs with diacritics stripped (š→s, č→c, ž→z, ľ→l, ô→o, vowels with acute→base).
 - fr-be: same text and accented slugs as fr-fr.
 - hr-hr: ASCII slugs with diacritics stripped (č→c, ć→c, š→s, ž→z, đ→d).
+- hr-001: same text as hr-hr.
 - lt-lt: ASCII slugs with diacritics stripped (ą→a, č→c, ę→e, ė→e, į→i, š→s, ų→u, ū→u, ž→z).
 - sl-si: ASCII slugs with diacritics stripped (č→c, š→s, ž→z).
 - lv-lv: ASCII slugs with diacritics stripped (ā→a, č→c, ē→e, ģ→g, ī→i, ķ→k, ļ→l, ņ→n, š→s, ū→u, ž→z).
