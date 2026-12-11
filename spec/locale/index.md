@@ -94,6 +94,7 @@ shared globally.
 | `hu-hu` | Hungarian (Hungary) | Complete; Hungarian translation, ASCII slugs |
 | `de-at` | German (Austria) | Complete; copy of de-de |
 | `el-gr` | Greek (Greece) | Complete |
+| `el-001` | Greek (world) | Complete; copy of el-gr |
 | `bg-bg` | Bulgarian (Bulgaria) | Complete |
 | `bg-001` | Bulgarian (world) | Complete; copy of bg-bg |
 | `da-dk` | Danish (Denmark) | Complete |
@@ -303,6 +304,7 @@ and slug matching accepts any characters except `/`.
 - hu-hu: Hungarian in a neutral, respectful register, ASCII slugs.
 - de-at: same text and slugs as de-de.
 - el-gr: Greek script slugs (NFC, with tonos).
+- el-001: same text as el-gr.
 - bg-bg: Cyrillic script slugs (NFC).
 - bg-001: same text as bg-bg.
 - da-dk: ASCII slugs with diacritics stripped (æ→ae, ø→o, å→a).
